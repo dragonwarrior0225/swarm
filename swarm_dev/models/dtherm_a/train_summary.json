@@ -1,0 +1,120 @@
+{
+ "args": {
+  "feed": "thermal",
+  "when": "day",
+  "train": "data/gendf/*.pkl.gz",
+  "val": "data/gendf_val/*.pkl.gz",
+  "init": "models/therm_crowd_b/best.pt",
+  "out": "models/dtherm_a",
+  "iters": 6000,
+  "eval_every": 2000,
+  "bs": 48,
+  "lr": 0.0005,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "workers": 8,
+  "load_procs": 12,
+  "width": 2.5,
+  "ext": "",
+  "ext_val": "",
+  "ext_frac": 0.0,
+  "ext_h": "8,64",
+  "cache": "",
+  "crowd": "",
+  "crowd_frac": 0.0,
+  "seed": 0,
+  "val_any": 1,
+  "dump": 0
+ },
+ "best": 1552.6,
+ "history": [
+  {
+   "it": 0,
+   "score": 222.8,
+   "m": {
+    "day": {
+     "gt": 2466,
+     "hit": 238,
+     "fp": 152,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.097
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 2000,
+   "score": 1406.0,
+   "m": {
+    "day": {
+     "gt": 2466,
+     "hit": 1449,
+     "fp": 430,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.588
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 4000,
+   "score": 1552.5,
+   "m": {
+    "day": {
+     "gt": 2466,
+     "hit": 1610,
+     "fp": 575,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.653
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 6000,
+   "score": 1552.6,
+   "m": {
+    "day": {
+     "gt": 2466,
+     "hit": 1594,
+     "fp": 414,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.646
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  }
+ ]
+}

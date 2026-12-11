@@ -1,0 +1,45 @@
+sim train 52832 (thief 18127, other 34705) val 935 | external 0 (person 0, other 0) ext val 0 | loaded in 71s on cuda
+start (init weights) th 0.4: {"day": {"gt": 0, "hit": 0, "fp": 0, "badbox": 0, "frames": 0, "recall": 0.0}, "night": {"gt": 242, "hit": 34, "fp": 1370, "badbox": 0, "frames": 935, "recall": 0.14}} score -103.0 | external None
+it 2000 loss [0.419 0.297 0.317] 372s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.959 (232/242) fp 32/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.926 (224/242) fp 15/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.864 (209/242) fp 4/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.798 (193/242) fp 3/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.707 (171/242) fp 1/935
+   new best 222.5
+it 4000 loss [0.235 0.222 0.264] 732s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.946 (229/242) fp 57/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.897 (217/242) fp 18/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.839 (203/242) fp 6/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.74 (179/242) fp 1/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.62 (150/242) fp 0/935
+it 6000 loss [0.189 0.19  0.238] 1089s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.988 (239/242) fp 51/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.975 (236/242) fp 24/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.955 (231/242) fp 11/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.921 (223/242) fp 4/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.864 (209/242) fp 4/935
+   new best 233.6
+it 8000 loss [0.147 0.164 0.214] 1426s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.979 (237/242) fp 40/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.955 (231/242) fp 18/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.93 (225/242) fp 6/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.913 (221/242) fp 1/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.847 (205/242) fp 0/935
+it 10000 loss [0.119 0.145 0.196] 1762s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.979 (237/242) fp 24/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.971 (235/242) fp 11/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.959 (232/242) fp 2/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.921 (223/242) fp 0/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.872 (211/242) fp 0/935
+   new best 233.9
+it 12000 loss [0.105 0.136 0.186] 2091s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.979 (237/242) fp 23/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.971 (235/242) fp 10/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.938 (227/242) fp 0/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.913 (221/242) fp 0/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.868 (210/242) fp 0/935
+   new best 234.0
+/workspace/swarm_dev/train_ext.py:352: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/last.onnx", input_names=["x"], output_names=["y"],
+exported models/ext_ft_hb/last.onnx best score 234.0

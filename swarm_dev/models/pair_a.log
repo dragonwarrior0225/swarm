@@ -1,0 +1,8 @@
+crops 100894 (val 15805, night 49292) from 3105 seeds in 62s
+train identities 5394 (4690 with mates)
+val pairs 146276 (same 53108, night 63501)
+baseline re-ID cosine AUC day: 0.9610
+baseline re-ID cosine AUC night: 0.9366
+ep 0 615s loss 0.5327 val AUC {'day': 0.8515, 'night': 0.7874} new best
+ep 1 690s loss 0.4508 val AUC {'day': 0.8865, 'night': 0.8284} new best
+ep 2 767s loss 0.5198 val AUC {'day': 0.8932, 'night': 0.8293} new best

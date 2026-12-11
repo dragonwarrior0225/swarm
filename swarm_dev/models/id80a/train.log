@@ -1,0 +1,16 @@
+train 81686 crops (74666 rendered), val 2708, loaded in 16s
+identities: real 1341, rendered 1682
+it 1000 loss 4.425 126s {"day": {"look": 0.8963, "outfit": 0.8338, "joint": 0.8963, "pairs": 18599}, "night": {"look": 0.8461, "outfit": 0.802, "joint": 0.846, "pairs": 6074}}  new best
+it 2000 loss 3.805 219s {"day": {"look": 0.9228, "outfit": 0.9109, "joint": 0.9277, "pairs": 18599}, "night": {"look": 0.8816, "outfit": 0.8165, "joint": 0.8822, "pairs": 6074}}  new best
+it 3000 loss 3.373 402s {"day": {"look": 0.941, "outfit": 0.9396, "joint": 0.9468, "pairs": 18599}, "night": {"look": 0.9043, "outfit": 0.8612, "joint": 0.9044, "pairs": 6074}}  new best
+it 4000 loss 4.128 618s {"day": {"look": 0.9458, "outfit": 0.9428, "joint": 0.9512, "pairs": 18599}, "night": {"look": 0.912, "outfit": 0.8729, "joint": 0.9121, "pairs": 6074}}  new best
+it 5000 loss 2.984 826s {"day": {"look": 0.9585, "outfit": 0.9565, "joint": 0.9641, "pairs": 18599}, "night": {"look": 0.9194, "outfit": 0.8703, "joint": 0.9194, "pairs": 6074}}  new best
+it 6000 loss 2.811 1039s {"day": {"look": 0.9536, "outfit": 0.9573, "joint": 0.9622, "pairs": 18599}, "night": {"look": 0.9217, "outfit": 0.8947, "joint": 0.9223, "pairs": 6074}}  new best
+it 7000 loss 2.849 1254s {"day": {"look": 0.9616, "outfit": 0.9618, "joint": 0.9679, "pairs": 18599}, "night": {"look": 0.9217, "outfit": 0.8851, "joint": 0.9223, "pairs": 6074}}  new best
+it 8000 loss 2.548 1472s {"day": {"look": 0.9622, "outfit": 0.9637, "joint": 0.9694, "pairs": 18599}, "night": {"look": 0.9326, "outfit": 0.9061, "joint": 0.9331, "pairs": 6074}}  new best
+it 9000 loss 2.694 1696s {"day": {"look": 0.9641, "outfit": 0.9664, "joint": 0.9703, "pairs": 18599}, "night": {"look": 0.9293, "outfit": 0.9087, "joint": 0.9319, "pairs": 6074}}
+it 10000 loss 2.643 1918s {"day": {"look": 0.9668, "outfit": 0.9644, "joint": 0.9709, "pairs": 18599}, "night": {"look": 0.9288, "outfit": 0.9156, "joint": 0.9322, "pairs": 6074}}  new best
+it 11000 loss 2.627 2141s {"day": {"look": 0.9661, "outfit": 0.9695, "joint": 0.9736, "pairs": 18599}, "night": {"look": 0.9263, "outfit": 0.9105, "joint": 0.9296, "pairs": 6074}}  new best
+it 12000 loss 2.268 2361s {"day": {"look": 0.9621, "outfit": 0.9703, "joint": 0.9726, "pairs": 18599}, "night": {"look": 0.9335, "outfit": 0.9118, "joint": 0.9355, "pairs": 6074}}  new best
+it 13000 loss 1.976 2583s {"day": {"look": 0.9644, "outfit": 0.9678, "joint": 0.9718, "pairs": 18599}, "night": {"look": 0.9352, "outfit": 0.9155, "joint": 0.9382, "pairs": 6074}}  new best
+it 14000 loss 2.278 2805s {"day": {"look": 0.965, "outfit": 0.9714, "joint": 0.9743, "pairs": 18599}, "night": {"look": 0.9376, "outfit": 0.9189, "joint": 0.9406, "pairs": 6074}}  new best

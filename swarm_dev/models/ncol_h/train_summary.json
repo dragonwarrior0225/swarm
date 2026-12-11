@@ -1,0 +1,70 @@
+{
+ "args": {
+  "mode": "wide",
+  "feed": "colour",
+  "when": "night",
+  "train": "data/c61c/*.pkl.gz,data/c61d/*.pkl.gz,data/c62/*.pkl.gz",
+  "val": "data/c62_val/*.pkl.gz",
+  "init": "models/ncol_g0/best.pt",
+  "out": "models/ncol_h",
+  "iters": 10000,
+  "eval_every": 1000,
+  "bs": 64,
+  "lr": 0.001,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "hard": 0.25,
+  "hard_pool": 4000,
+  "fa_w": 2.0,
+  "thr": "0.6,0.7",
+  "workers": 10,
+  "load_procs": 16
+ },
+ "best": 420.0,
+ "history": [
+  {
+   "it": 0,
+   "score": 388.0
+  },
+  {
+   "it": 1000,
+   "score": 403.4
+  },
+  {
+   "it": 2000,
+   "score": 387.2
+  },
+  {
+   "it": 3000,
+   "score": 414.3
+  },
+  {
+   "it": 4000,
+   "score": 398.6
+  },
+  {
+   "it": 5000,
+   "score": 412.9
+  },
+  {
+   "it": 6000,
+   "score": 412.9
+  },
+  {
+   "it": 7000,
+   "score": 418.6
+  },
+  {
+   "it": 8000,
+   "score": 418.7
+  },
+  {
+   "it": 9000,
+   "score": 420.0
+  },
+  {
+   "it": 10000,
+   "score": 419.9
+  }
+ ]
+}

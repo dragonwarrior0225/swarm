@@ -1,0 +1,1 @@
+{"args": {"train": "data/c61b/*.pkl.gz,data/c61c/*.pkl.gz,data/c61d/*.pkl.gz", "val": "data/c62_val/*.pkl.gz", "out": "models/reid_f", "iters": 20000, "procs": 32, "lr": 0.001, "h": 128, "w": 64, "width": 32, "dim": 128, "P": 32, "K": 4, "eval_every": 1000}, "best_auc": 0.9378500000000001}

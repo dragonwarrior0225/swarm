@@ -1,0 +1,108 @@
+{
+ "args": {
+  "feed": "thermal",
+  "when": "night",
+  "train": "",
+  "val": "data/c62_val/*.pkl.gz",
+  "init": "",
+  "out": "models/ext_smoke",
+  "iters": 60,
+  "eval_every": 30,
+  "bs": 48,
+  "lr": 0.002,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "workers": 8,
+  "load_procs": 16,
+  "width": 2.5,
+  "ext": "ext/cache/hituav_train.pkl.gz",
+  "ext_val": "ext/cache/hituav_val.pkl.gz",
+  "ext_frac": 1.0,
+  "ext_h": "8,64",
+  "cache": "",
+  "seed": 0
+ },
+ "best": 0.0,
+ "history": [
+  {
+   "it": 0,
+   "score": 0.0,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 30,
+   "score": 0.0,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.0
+    }
+   },
+   "ext": {
+    "gt": 1165,
+    "hit": 0,
+    "recall": 0.0,
+    "fp": 0,
+    "frames": 290
+   }
+  },
+  {
+   "it": 60,
+   "score": -1.4000000000000001,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 0,
+     "fp": 14,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.0
+    }
+   },
+   "ext": {
+    "gt": 1165,
+    "hit": 0,
+    "recall": 0.0,
+    "fp": 0,
+    "frames": 290
+   }
+  }
+ ]
+}

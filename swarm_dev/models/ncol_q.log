@@ -1,0 +1,40 @@
+train 58589 frames from 2380 seeds (thief 31146, other 27443) val 2439 from 100 seeds, loaded in 223s on cuda
+start (init weights) score 425.6
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.598 (468/782) fp 576/2439  score 410.4
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.583 (456/782) fp 300/2439  score 426.0
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.565 (442/782) fp 164/2439  score 425.6
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.519 (406/782) fp 49/2439  score 401.1
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.457 (357/782) fp 20/2439  score 355.0
+it 1000 loss [1.225 0.545 0.406] 204s  hard pool 4000 (hardness >= 0.19)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.587 (459/782) fp 733/2439  score 385.7
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.574 (449/782) fp 374/2439  score 411.6
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.556 (435/782) fp 207/2439  score 414.3
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.515 (403/782) fp 66/2439  score 396.4
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.451 (353/782) fp 26/2439  score 350.4
+it 2000 loss [1.207 0.535 0.403] 383s  hard pool 4000 (hardness >= 0.22)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.604 (472/782) fp 674/2439  score 404.6
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.587 (459/782) fp 336/2439  score 425.4
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.559 (437/782) fp 183/2439  score 418.7
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.514 (402/782) fp 63/2439  score 395.7
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.45 (352/782) fp 18/2439  score 350.2
+it 3000 loss [1.189 0.53  0.403] 564s  hard pool 4000 (hardness >= 0.23)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.592 (463/782) fp 545/2439  score 408.5
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.584 (457/782) fp 290/2439  score 428.0
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.558 (436/782) fp 163/2439  score 419.7
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.517 (404/782) fp 53/2439  score 398.7
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.45 (352/782) fp 18/2439  score 350.2
+it 4000 loss [1.182 0.526 0.402] 769s  hard pool 4000 (hardness >= 0.24)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.593 (464/782) fp 648/2439  score 399.2
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.584 (457/782) fp 335/2439  score 423.5
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.564 (441/782) fp 192/2439  score 421.8
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.515 (403/782) fp 62/2439  score 396.8
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.454 (355/782) fp 20/2439  score 353.0
+it 5000 loss [1.185 0.525 0.403] 949s  hard pool 4000 (hardness >= 0.25)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.595 (465/782) fp 543/2439  score 410.7
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.581 (454/782) fp 277/2439  score 426.3
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.558 (436/782) fp 157/2439  score 420.3
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.512 (400/782) fp 53/2439  score 394.7
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.448 (350/782) fp 17/2439  score 348.3
+/workspace/swarm_dev/train62.py:364: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/ncol_q/model.onnx best score 425.6

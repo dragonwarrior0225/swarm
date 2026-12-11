@@ -1,0 +1,31 @@
+train 42491 frames from 744 seeds (thief 21474, other 21017) val 2037 from 60 seeds, loaded in 492s on cuda
+start (init weights) score 420.0
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.596 (466/782) fp 500/2037  score 416.0
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.578 (452/782) fp 252/2037  score 426.8
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.556 (435/782) fp 150/2037  score 420.0
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.514 (402/782) fp 50/2037  score 397.0
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.437 (342/782) fp 14/2037  score 340.6
+it 1000 loss [1.273 0.537 0.4  ] 579s  hard pool 4000 (hardness >= 0.19)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.582 (455/782) fp 594/2037  score 395.6
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.566 (443/782) fp 287/2037  score 414.3
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.554 (433/782) fp 157/2037  score 417.3
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.513 (401/782) fp 65/2037  score 394.5
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.451 (353/782) fp 21/2037  score 350.9
+it 2000 loss [1.243 0.525 0.398] 1138s  hard pool 4000 (hardness >= 0.22)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.573 (448/782) fp 398/2037  score 408.2
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.552 (432/782) fp 194/2037  score 412.6
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.531 (415/782) fp 124/2037  score 402.6
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.487 (381/782) fp 45/2037  score 376.5
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.427 (334/782) fp 13/2037  score 332.7
+it 3000 loss [1.234 0.522 0.397] 1339s  hard pool 4000 (hardness >= 0.23)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.578 (452/782) fp 345/2037  score 417.5
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.564 (441/782) fp 178/2037  score 423.2
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.541 (423/782) fp 101/2037  score 412.9
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.499 (390/782) fp 33/2037  score 386.7
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.427 (334/782) fp 11/2037  score 332.9
+it 4000 loss [1.235 0.522 0.397] 1502s  hard pool 4000 (hardness >= 0.24)
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.579 (453/782) fp 436/2037  score 409.4
+   th 0.35: day rec 0.0 (0/0) fp 0/0 night rec 0.565 (442/782) fp 221/2037  score 419.9
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.543 (425/782) fp 136/2037  score 411.4
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.501 (392/782) fp 40/2037  score 388.0
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.444 (347/782) fp 16/2037  score 345.4

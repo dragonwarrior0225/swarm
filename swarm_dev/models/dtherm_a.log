@@ -1,0 +1,27 @@
+crowd frames 0
+sim train 15683 (thief 11157, other 4526) val 2525 | external 0 (person 0, other 0) ext val 0 | loaded in 109s on cuda
+start (init weights) th 0.4: {"day": {"gt": 2466, "hit": 238, "fp": 152, "badbox": 0, "frames": 2525, "recall": 0.097}, "night": {"gt": 0, "hit": 0, "fp": 0, "badbox": 0, "frames": 0, "recall": 0.0}} score 222.8 | external None
+it 2000 loss [1.614 0.564 0.397] 367s
+   th 0.3: day rec 0.632 (1558/2466) fp 1207/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.4: day rec 0.588 (1449/2466) fp 430/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.5: day rec 0.536 (1322/2466) fp 139/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.6: day rec 0.473 (1166/2466) fp 42/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.7: day rec 0.395 (974/2466) fp 9/2525 night rec 0.0 (0/0) fp 0/0
+   new best 1406.0
+it 4000 loss [1.113 0.445 0.365] 726s
+   th 0.3: day rec 0.683 (1685/2466) fp 1665/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.4: day rec 0.653 (1610/2466) fp 575/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.5: day rec 0.608 (1500/2466) fp 202/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.6: day rec 0.555 (1369/2466) fp 65/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.7: day rec 0.482 (1188/2466) fp 16/2525 night rec 0.0 (0/0) fp 0/0
+   new best 1552.5
+it 6000 loss [0.979 0.418 0.355] 1084s
+   th 0.3: day rec 0.68 (1677/2466) fp 1312/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.4: day rec 0.646 (1594/2466) fp 414/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.5: day rec 0.603 (1487/2466) fp 136/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.6: day rec 0.554 (1367/2466) fp 44/2525 night rec 0.0 (0/0) fp 0/0
+   th 0.7: day rec 0.487 (1202/2466) fp 18/2525 night rec 0.0 (0/0) fp 0/0
+   new best 1552.6
+/workspace/swarm_dev/train_crowd.py:367: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/last.onnx", input_names=["x"], output_names=["y"],
+exported models/dtherm_a/last.onnx best score 1552.6

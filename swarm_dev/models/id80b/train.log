@@ -1,0 +1,18 @@
+train 81686 crops (74666 rendered), val 2708, loaded in 33s
+identities: real 1341, rendered 1682
+started from models/reid_g3/reid.pt | new: ['heads']
+it 1000 loss 3.279 266s {"day": {"look": 0.9644, "outfit": 0.8751, "joint": 0.9644, "pairs": 18599}, "night": {"look": 0.9491, "outfit": 0.7993, "joint": 0.9498, "pairs": 6074}}  new best
+it 2000 loss 3.002 485s {"day": {"look": 0.9662, "outfit": 0.9432, "joint": 0.9668, "pairs": 18599}, "night": {"look": 0.945, "outfit": 0.8687, "joint": 0.9454, "pairs": 6074}}
+it 3000 loss 2.631 707s {"day": {"look": 0.9639, "outfit": 0.9564, "joint": 0.9668, "pairs": 18599}, "night": {"look": 0.9465, "outfit": 0.9082, "joint": 0.9465, "pairs": 6074}}
+it 4000 loss 3.196 927s {"day": {"look": 0.9618, "outfit": 0.9588, "joint": 0.9666, "pairs": 18599}, "night": {"look": 0.9439, "outfit": 0.9147, "joint": 0.9446, "pairs": 6074}}
+it 5000 loss 2.761 1149s {"day": {"look": 0.9658, "outfit": 0.9639, "joint": 0.9707, "pairs": 18599}, "night": {"look": 0.9432, "outfit": 0.9135, "joint": 0.9443, "pairs": 6074}}  new best
+it 6000 loss 2.358 1369s {"day": {"look": 0.9665, "outfit": 0.966, "joint": 0.9719, "pairs": 18599}, "night": {"look": 0.9477, "outfit": 0.9225, "joint": 0.9484, "pairs": 6074}}  new best
+it 7000 loss 2.536 1591s {"day": {"look": 0.9634, "outfit": 0.9676, "joint": 0.9718, "pairs": 18599}, "night": {"look": 0.9506, "outfit": 0.9214, "joint": 0.9512, "pairs": 6074}}  new best
+it 8000 loss 2.324 1768s {"day": {"look": 0.9692, "outfit": 0.9726, "joint": 0.9765, "pairs": 18599}, "night": {"look": 0.9492, "outfit": 0.9294, "joint": 0.9509, "pairs": 6074}}  new best
+it 9000 loss 2.426 1996s {"day": {"look": 0.9696, "outfit": 0.9725, "joint": 0.9759, "pairs": 18599}, "night": {"look": 0.9498, "outfit": 0.9288, "joint": 0.9508, "pairs": 6074}}
+it 10000 loss 2.498 2222s {"day": {"look": 0.9697, "outfit": 0.973, "joint": 0.9765, "pairs": 18599}, "night": {"look": 0.9492, "outfit": 0.9285, "joint": 0.9506, "pairs": 6074}}
+it 11000 loss 2.429 2446s {"day": {"look": 0.9675, "outfit": 0.972, "joint": 0.9755, "pairs": 18599}, "night": {"look": 0.9488, "outfit": 0.9274, "joint": 0.9502, "pairs": 6074}}
+it 12000 loss 2.366 2675s {"day": {"look": 0.9684, "outfit": 0.972, "joint": 0.9756, "pairs": 18599}, "night": {"look": 0.9492, "outfit": 0.9282, "joint": 0.9506, "pairs": 6074}}
+/root/swarm_dev/id80.py:302: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(ex, torch.zeros(1, 3, H, W), f"{args.out}/id.onnx", input_names=["x"], output_names=["e", "logp"],
+exported

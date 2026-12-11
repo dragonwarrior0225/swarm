@@ -1,0 +1,142 @@
+{
+ "args": {
+  "feed": "colour",
+  "when": "day",
+  "train": "data/c62/*.pkl.gz,data/gendf/*.pkl.gz",
+  "val": "data/gendf_val/*.pkl.gz",
+  "init": "models/colour_day_e/best.pt",
+  "out": "models/cfar_a",
+  "iters": 8000,
+  "eval_every": 2000,
+  "bs": 64,
+  "lr": 0.001,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "workers": 8,
+  "load_procs": 12,
+  "width": 1.0,
+  "ext": "",
+  "ext_val": "",
+  "ext_frac": 0.0,
+  "ext_h": "8,64",
+  "cache": "",
+  "crowd": "",
+  "crowd_frac": 0.0,
+  "seed": 0,
+  "val_any": 1,
+  "dump": 0
+ },
+ "best": 1758.6,
+ "history": [
+  {
+   "it": 0,
+   "score": 1496.3,
+   "m": {
+    "day": {
+     "gt": 2289,
+     "hit": 1526,
+     "fp": 297,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.667
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 2000,
+   "score": 1702.2,
+   "m": {
+    "day": {
+     "gt": 2289,
+     "hit": 1746,
+     "fp": 438,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.763
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 4000,
+   "score": 1717.3,
+   "m": {
+    "day": {
+     "gt": 2289,
+     "hit": 1760,
+     "fp": 427,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.769
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 6000,
+   "score": 1756.8,
+   "m": {
+    "day": {
+     "gt": 2289,
+     "hit": 1800,
+     "fp": 432,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.786
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 8000,
+   "score": 1758.6,
+   "m": {
+    "day": {
+     "gt": 2289,
+     "hit": 1811,
+     "fp": 524,
+     "badbox": 0,
+     "frames": 2525,
+     "recall": 0.791
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  }
+ ]
+}

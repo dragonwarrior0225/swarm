@@ -1,0 +1,62 @@
+{
+ "args": {
+  "mode": "wide",
+  "feed": "colour",
+  "when": "day",
+  "train": "data/c61b/*.pkl.gz,data/c61c/*.pkl.gz,data/c62/*.pkl.gz",
+  "val": "data/c62_val/*.pkl.gz",
+  "init": "models/colour_day_f/best.pt",
+  "out": "models/colour_day_g",
+  "iters": 8000,
+  "eval_every": 1000,
+  "bs": 64,
+  "lr": 0.0006,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "hard": 0.25,
+  "hard_pool": 4000,
+  "fa_w": 2.0,
+  "thr": "0.6,0.7",
+  "workers": 12,
+  "load_procs": 20
+ },
+ "best": 2115.9,
+ "history": [
+  {
+   "it": 0,
+   "score": 2106.5
+  },
+  {
+   "it": 1000,
+   "score": 2079.5
+  },
+  {
+   "it": 2000,
+   "score": 2115.9
+  },
+  {
+   "it": 3000,
+   "score": 2091.1
+  },
+  {
+   "it": 4000,
+   "score": 2113.5
+  },
+  {
+   "it": 5000,
+   "score": 2102.4
+  },
+  {
+   "it": 6000,
+   "score": 2101.8
+  },
+  {
+   "it": 7000,
+   "score": 2104.8
+  },
+  {
+   "it": 8000,
+   "score": 2106.9
+  }
+ ]
+}
