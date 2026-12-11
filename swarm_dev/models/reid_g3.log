@@ -1,0 +1,9 @@
+crops 79474 (val 2708, night 40124) from 1711 seeds in 36s
+train identities 2802 in 1500 seeds (417 from real patrols)
+start (init) val {"day": {"auc": 0.9657, "same": 7144, "diff": 11455, "mates_below_same90": 0.09}, "night": {"auc": 0.9392, "same": 2579, "diff": 3495, "mates_below_same90": 0.168}}
+it 500 loss 2.402 195s val {"day": {"auc": 0.9642, "same": 7144, "diff": 11455, "mates_below_same90": 0.093}, "night": {"auc": 0.9387, "same": 2579, "diff": 3495, "mates_below_same90": 0.169}}
+it 1000 loss 2.345 345s val {"day": {"auc": 0.9664, "same": 7144, "diff": 11455, "mates_below_same90": 0.086}, "night": {"auc": 0.9399, "same": 2579, "diff": 3495, "mates_below_same90": 0.165}}  new best
+it 1500 loss 2.749 492s val {"day": {"auc": 0.9659, "same": 7144, "diff": 11455, "mates_below_same90": 0.09}, "night": {"auc": 0.9381, "same": 2579, "diff": 3495, "mates_below_same90": 0.167}}
+it 2000 loss 2.402 643s val {"day": {"auc": 0.9661, "same": 7144, "diff": 11455, "mates_below_same90": 0.088}, "night": {"auc": 0.9376, "same": 2579, "diff": 3495, "mates_below_same90": 0.166}}
+it 2500 loss 2.253 793s val {"day": {"auc": 0.9668, "same": 7144, "diff": 11455, "mates_below_same90": 0.087}, "night": {"auc": 0.9379, "same": 2579, "diff": 3495, "mates_below_same90": 0.167}}
+it 3000 loss 2.264 947s val {"day": {"auc": 0.9665, "same": 7144, "diff": 11455, "mates_below_same90": 0.089}, "night": {"auc": 0.9386, "same": 2579, "diff": 3495, "mates_below_same90": 0.167}}

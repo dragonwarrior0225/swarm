@@ -1,0 +1,64 @@
+{
+ "args": {
+  "mode": "zoom",
+  "feed": "colour",
+  "when": "night",
+  "train": "data/c61b/*.pkl.gz,data/c61c/*.pkl.gz,data/c61d/*.pkl.gz,data/c62/*.pkl.gz,data/genz/*.pkl.gz",
+  "val": "data/c62_val/*.pkl.gz,data/genz_val/*.pkl.gz",
+  "init": "models/zoom_h/best.pt",
+  "out": "models/zoom_n",
+  "iters": 8000,
+  "eval_every": 1000,
+  "bs": 64,
+  "lr": 0.0004,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "hard": 0.25,
+  "hard_pool": 4000,
+  "fa_w": 2.0,
+  "thr": "0.6,0.6",
+  "workers": 8,
+  "load_procs": 12,
+  "any_inside": false,
+  "min_area": 40.0
+ },
+ "best": 697.0,
+ "history": [
+  {
+   "it": 0,
+   "score": 681.0
+  },
+  {
+   "it": 1000,
+   "score": 669.0
+  },
+  {
+   "it": 2000,
+   "score": 666.0
+  },
+  {
+   "it": 3000,
+   "score": 686.0
+  },
+  {
+   "it": 4000,
+   "score": 692.0
+  },
+  {
+   "it": 5000,
+   "score": 692.0
+  },
+  {
+   "it": 6000,
+   "score": 694.0
+  },
+  {
+   "it": 7000,
+   "score": 694.0
+  },
+  {
+   "it": 8000,
+   "score": 697.0
+  }
+ ]
+}

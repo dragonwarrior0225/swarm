@@ -1,0 +1,1 @@
+{"dirs": "c40/thl_v100", "kind": "thermal", "tag": "dbg16", "width": 16, "depth": 2, "dim": 64, "folds": 2, "iters": 600, "lr": 0.001, "P": 48, "K": 4, "min_px": 20, "min_iou": 0.5, "embed": 0, "only_fold": -1, "eval_every": 300}

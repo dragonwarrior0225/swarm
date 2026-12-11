@@ -1,0 +1,199 @@
+{
+ "args": {
+  "mode": "wide",
+  "feed": "thermal",
+  "when": "night",
+  "train": "data/c61d/*.pkl.gz,data/c62/*.pkl.gz,data/gent/*.pkl.gz,data/gent2/*.pkl.gz",
+  "val": "data/c62_val/*.pkl.gz",
+  "init": "models/therm_w25/best.pt",
+  "out": "models/therm_x",
+  "iters": 14000,
+  "eval_every": 2000,
+  "bs": 48,
+  "lr": 0.001,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "workers": 6,
+  "load_procs": 6,
+  "width": 2.5
+ },
+ "best": 234.4,
+ "history": [
+  {
+   "it": 0,
+   "score": 234.4,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 236,
+     "fp": 16,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.975
+    }
+   }
+  },
+  {
+   "it": 2000,
+   "score": 211.0,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 213,
+     "fp": 20,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.88
+    }
+   }
+  },
+  {
+   "it": 4000,
+   "score": 217.5,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 219,
+     "fp": 15,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.905
+    }
+   }
+  },
+  {
+   "it": 6000,
+   "score": 226.8,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 229,
+     "fp": 22,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.946
+    }
+   }
+  },
+  {
+   "it": 8000,
+   "score": 225.8,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 227,
+     "fp": 12,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.938
+    }
+   }
+  },
+  {
+   "it": 10000,
+   "score": 224.9,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 226,
+     "fp": 11,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.934
+    }
+   }
+  },
+  {
+   "it": 12000,
+   "score": 226.8,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 228,
+     "fp": 12,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.942
+    }
+   }
+  },
+  {
+   "it": 14000,
+   "score": 226.9,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 242,
+     "hit": 228,
+     "fp": 11,
+     "badbox": 0,
+     "frames": 935,
+     "recall": 0.942
+    }
+   }
+  }
+ ]
+}

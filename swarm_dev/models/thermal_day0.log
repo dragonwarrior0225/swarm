@@ -1,0 +1,25 @@
+train 2071 frames from 102 seeds (thief 1382, other 689) val 585 from 24 seeds, loaded in 26s on cuda
+start (init weights) score -2.8
+   th 0.3: day rec 0.0 (0/0) fp 53/585 night rec 0.0 (0/0) fp 0/0  score -5.3
+   th 0.35: day rec 0.0 (0/0) fp 39/585 night rec 0.0 (0/0) fp 0/0  score -3.9
+   th 0.4: day rec 0.0 (0/0) fp 28/585 night rec 0.0 (0/0) fp 0/0  score -2.8
+   th 0.5: day rec 0.0 (0/0) fp 15/585 night rec 0.0 (0/0) fp 0/0  score -1.5
+   th 0.6: day rec 0.0 (0/0) fp 7/585 night rec 0.0 (0/0) fp 0/0  score -0.7
+it 500 loss [2.215 0.67  0.432] 133s  hard pool 2071 (hardness >= 0.02)
+   th 0.3: day rec 0.0 (0/0) fp 185/585 night rec 0.0 (0/0) fp 0/0  score -18.5
+   th 0.35: day rec 0.0 (0/0) fp 121/585 night rec 0.0 (0/0) fp 0/0  score -12.1
+   th 0.4: day rec 0.0 (0/0) fp 77/585 night rec 0.0 (0/0) fp 0/0  score -7.7
+   th 0.5: day rec 0.0 (0/0) fp 29/585 night rec 0.0 (0/0) fp 0/0  score -2.9
+   th 0.6: day rec 0.0 (0/0) fp 12/585 night rec 0.0 (0/0) fp 0/0  score -1.2
+it 1000 loss [1.188 0.463 0.395] 258s  hard pool 2071 (hardness >= 0.02)
+   th 0.3: day rec 0.0 (0/0) fp 240/585 night rec 0.0 (0/0) fp 0/0  score -24.0
+   th 0.35: day rec 0.0 (0/0) fp 158/585 night rec 0.0 (0/0) fp 0/0  score -15.8
+   th 0.4: day rec 0.0 (0/0) fp 105/585 night rec 0.0 (0/0) fp 0/0  score -10.5
+   th 0.5: day rec 0.0 (0/0) fp 45/585 night rec 0.0 (0/0) fp 0/0  score -4.5
+   th 0.6: day rec 0.0 (0/0) fp 17/585 night rec 0.0 (0/0) fp 0/0  score -1.7
+it 1500 loss [1.008 0.43  0.38 ] 383s  hard pool 2071 (hardness >= 0.02)
+   th 0.3: day rec 0.0 (0/0) fp 199/585 night rec 0.0 (0/0) fp 0/0  score -19.9
+   th 0.35: day rec 0.0 (0/0) fp 128/585 night rec 0.0 (0/0) fp 0/0  score -12.8
+   th 0.4: day rec 0.0 (0/0) fp 81/585 night rec 0.0 (0/0) fp 0/0  score -8.1
+   th 0.5: day rec 0.0 (0/0) fp 37/585 night rec 0.0 (0/0) fp 0/0  score -3.7
+   th 0.6: day rec 0.0 (0/0) fp 14/585 night rec 0.0 (0/0) fp 0/0  score -1.4

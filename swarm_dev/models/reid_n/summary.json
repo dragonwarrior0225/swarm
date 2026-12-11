@@ -1,0 +1,1 @@
+{"args": {"train": "data/c61b/*.pkl.gz,data/c61c/*.pkl.gz,data/c61d/*.pkl.gz", "val": "data/c62_val/*.pkl.gz", "out": "models/reid_n", "iters": 12000, "procs": 16, "lr": 0.0006, "h": 128, "w": 64, "width": 32, "dim": 128, "P": 32, "K": 4, "eval_every": 1000, "init": "models/reid_f/reid.pt", "when": "night"}, "best_auc": 0.8995}

@@ -1,0 +1,45 @@
+train 52832 (thief 18127, other 34705) val 935 loaded in 1283s on cuda
+start (init weights) th 0.4: {"day": {"gt": 0, "hit": 0, "fp": 0, "badbox": 0, "frames": 0, "recall": 0.0}, "night": {"gt": 242, "hit": 0, "fp": 0, "badbox": 0, "frames": 935, "recall": 0.0}} score 0.0
+it 2000 loss [3.629 0.961 0.399] 652s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.934 (226/242) badbox 0 fp 172/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.913 (221/242) badbox 0 fp 89/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.868 (210/242) badbox 0 fp 36/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.802 (194/242) badbox 0 fp 15/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.682 (165/242) badbox 0 fp 2/935
+   new best 212.1
+it 4000 loss [0.376 0.309 0.303] 1283s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.971 (235/242) badbox 0 fp 86/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.955 (231/242) badbox 0 fp 38/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.93 (225/242) badbox 0 fp 10/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.872 (211/242) badbox 0 fp 2/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.802 (194/242) badbox 0 fp 0/935
+   new best 227.2
+it 6000 loss [0.274 0.249 0.269] 1885s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.967 (234/242) badbox 0 fp 52/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.942 (228/242) badbox 0 fp 22/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.901 (218/242) badbox 0 fp 5/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.835 (202/242) badbox 0 fp 1/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.756 (183/242) badbox 0 fp 0/935
+it 8000 loss [0.224 0.212 0.244] 2291s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.983 (238/242) badbox 0 fp 62/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.979 (237/242) badbox 0 fp 32/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.95 (230/242) badbox 0 fp 17/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.934 (226/242) badbox 0 fp 6/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.847 (205/242) badbox 0 fp 1/935
+   new best 233.8
+it 10000 loss [0.171 0.177 0.218] 2726s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.988 (239/242) badbox 0 fp 46/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.975 (236/242) badbox 0 fp 22/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.959 (232/242) badbox 0 fp 10/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.921 (223/242) badbox 0 fp 4/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.876 (212/242) badbox 0 fp 2/935
+it 12000 loss [0.142 0.156 0.2  ] 3194s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.983 (238/242) badbox 0 fp 48/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.975 (236/242) badbox 0 fp 16/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.942 (228/242) badbox 0 fp 7/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.897 (217/242) badbox 0 fp 3/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.864 (209/242) badbox 0 fp 1/935
+   new best 234.4
+/workspace/swarm_dev/train_gpu2.py:240: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/therm_w25/model.onnx best score 234.4

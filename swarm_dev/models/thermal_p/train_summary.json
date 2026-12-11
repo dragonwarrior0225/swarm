@@ -1,0 +1,52 @@
+{
+ "args": {
+  "mode": "wide",
+  "feed": "thermal",
+  "when": "night",
+  "train": "data/c61b/*.pkl.gz,data/c61c/*.pkl.gz,data/c61d/*.pkl.gz,data/c62/*.pkl.gz,data/gprone/*.pkl.gz",
+  "val": "data/c62_val/*.pkl.gz",
+  "init": "models/thermal_g/best.pt",
+  "out": "models/thermal_p",
+  "iters": 5000,
+  "eval_every": 1000,
+  "bs": 64,
+  "lr": 0.0005,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "hard": 0.25,
+  "hard_pool": 4000,
+  "fa_w": 2.0,
+  "thr": "0.6,0.7",
+  "workers": 12,
+  "load_procs": 24,
+  "any_inside": false,
+  "min_area": 40.0
+ },
+ "best": 231.5,
+ "history": [
+  {
+   "it": 0,
+   "score": 230.1
+  },
+  {
+   "it": 1000,
+   "score": 226.7
+  },
+  {
+   "it": 2000,
+   "score": 231.5
+  },
+  {
+   "it": 3000,
+   "score": 228.0
+  },
+  {
+   "it": 4000,
+   "score": 228.9
+  },
+  {
+   "it": 5000,
+   "score": 229.9
+  }
+ ]
+}

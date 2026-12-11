@@ -1,0 +1,62 @@
+{
+ "args": {
+  "mode": "zoom",
+  "feed": "colour",
+  "when": "all",
+  "train": "data/c61b/*.pkl.gz,data/c61c/*.pkl.gz,data/c61d/*.pkl.gz",
+  "val": "data/c61b_val/*.pkl.gz,data/c61d_val/*.pkl.gz",
+  "init": "models/zoom_f/best.pt",
+  "out": "models/zoom_g0",
+  "iters": 8000,
+  "eval_every": 1000,
+  "bs": 64,
+  "lr": 0.002,
+  "crop": "256,320",
+  "neg_keep": 0.6,
+  "hard": 0.25,
+  "hard_pool": 4000,
+  "fa_w": 2.0,
+  "thr": "0.6,0.7",
+  "workers": 10,
+  "load_procs": 16
+ },
+ "best": 433.0,
+ "history": [
+  {
+   "it": 0,
+   "score": 417.0
+  },
+  {
+   "it": 1000,
+   "score": 395.0
+  },
+  {
+   "it": 2000,
+   "score": 371.0
+  },
+  {
+   "it": 3000,
+   "score": 416.0
+  },
+  {
+   "it": 4000,
+   "score": 428.0
+  },
+  {
+   "it": 5000,
+   "score": 430.0
+  },
+  {
+   "it": 6000,
+   "score": 416.0
+  },
+  {
+   "it": 7000,
+   "score": 431.0
+  },
+  {
+   "it": 8000,
+   "score": 433.0
+  }
+ ]
+}

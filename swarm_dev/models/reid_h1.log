@@ -1,0 +1,30 @@
+crops 100648 (val 2708, night 49165) from 3087 seeds in 45s
+train identities 5872 in 2834 seeds (4190 from real patrols)
+start (init) val {"day": {"auc": 0.9664, "same": 7144, "diff": 11455, "mates_below_same90": 0.086}, "night": {"auc": 0.9399, "same": 2579, "diff": 3495, "mates_below_same90": 0.165}}
+it 500 loss 2.510 165s val {"day": {"auc": 0.9668, "same": 7144, "diff": 11455, "mates_below_same90": 0.088}, "night": {"auc": 0.9389, "same": 2579, "diff": 3495, "mates_below_same90": 0.158}}
+it 1000 loss 2.602 264s val {"day": {"auc": 0.9654, "same": 7144, "diff": 11455, "mates_below_same90": 0.089}, "night": {"auc": 0.938, "same": 2579, "diff": 3495, "mates_below_same90": 0.163}}
+it 1500 loss 2.387 375s val {"day": {"auc": 0.9644, "same": 7144, "diff": 11455, "mates_below_same90": 0.081}, "night": {"auc": 0.9408, "same": 2579, "diff": 3495, "mates_below_same90": 0.149}}
+it 2000 loss 2.446 490s val {"day": {"auc": 0.9664, "same": 7144, "diff": 11455, "mates_below_same90": 0.081}, "night": {"auc": 0.9416, "same": 2579, "diff": 3495, "mates_below_same90": 0.161}}  new best
+it 2500 loss 2.266 602s val {"day": {"auc": 0.9676, "same": 7144, "diff": 11455, "mates_below_same90": 0.08}, "night": {"auc": 0.9421, "same": 2579, "diff": 3495, "mates_below_same90": 0.14}}  new best
+it 3000 loss 2.179 717s val {"day": {"auc": 0.967, "same": 7144, "diff": 11455, "mates_below_same90": 0.074}, "night": {"auc": 0.9456, "same": 2579, "diff": 3495, "mates_below_same90": 0.129}}  new best
+it 3500 loss 2.156 823s val {"day": {"auc": 0.9679, "same": 7144, "diff": 11455, "mates_below_same90": 0.073}, "night": {"auc": 0.9433, "same": 2579, "diff": 3495, "mates_below_same90": 0.138}}
+it 4000 loss 2.362 937s val {"day": {"auc": 0.9656, "same": 7144, "diff": 11455, "mates_below_same90": 0.083}, "night": {"auc": 0.9431, "same": 2579, "diff": 3495, "mates_below_same90": 0.133}}
+it 4500 loss 1.932 1050s val {"day": {"auc": 0.968, "same": 7144, "diff": 11455, "mates_below_same90": 0.073}, "night": {"auc": 0.9434, "same": 2579, "diff": 3495, "mates_below_same90": 0.136}}
+it 5000 loss 2.281 1164s val {"day": {"auc": 0.968, "same": 7144, "diff": 11455, "mates_below_same90": 0.079}, "night": {"auc": 0.9453, "same": 2579, "diff": 3495, "mates_below_same90": 0.132}}  new best
+it 5500 loss 2.069 1276s val {"day": {"auc": 0.967, "same": 7144, "diff": 11455, "mates_below_same90": 0.075}, "night": {"auc": 0.9478, "same": 2579, "diff": 3495, "mates_below_same90": 0.125}}  new best
+it 6000 loss 2.027 1387s val {"day": {"auc": 0.9693, "same": 7144, "diff": 11455, "mates_below_same90": 0.065}, "night": {"auc": 0.9452, "same": 2579, "diff": 3495, "mates_below_same90": 0.132}}
+it 6500 loss 1.934 1497s val {"day": {"auc": 0.9693, "same": 7144, "diff": 11455, "mates_below_same90": 0.069}, "night": {"auc": 0.9463, "same": 2579, "diff": 3495, "mates_below_same90": 0.125}}  new best
+it 7000 loss 2.117 1612s val {"day": {"auc": 0.9691, "same": 7144, "diff": 11455, "mates_below_same90": 0.062}, "night": {"auc": 0.9452, "same": 2579, "diff": 3495, "mates_below_same90": 0.126}}
+it 7500 loss 1.909 1723s val {"day": {"auc": 0.969, "same": 7144, "diff": 11455, "mates_below_same90": 0.068}, "night": {"auc": 0.9459, "same": 2579, "diff": 3495, "mates_below_same90": 0.13}}
+it 8000 loss 2.336 1835s val {"day": {"auc": 0.9695, "same": 7144, "diff": 11455, "mates_below_same90": 0.062}, "night": {"auc": 0.9446, "same": 2579, "diff": 3495, "mates_below_same90": 0.14}}
+it 8500 loss 2.161 1946s val {"day": {"auc": 0.9694, "same": 7144, "diff": 11455, "mates_below_same90": 0.067}, "night": {"auc": 0.9449, "same": 2579, "diff": 3495, "mates_below_same90": 0.128}}
+it 9000 loss 2.305 2059s val {"day": {"auc": 0.9696, "same": 7144, "diff": 11455, "mates_below_same90": 0.065}, "night": {"auc": 0.9453, "same": 2579, "diff": 3495, "mates_below_same90": 0.133}}
+it 9500 loss 1.921 2169s val {"day": {"auc": 0.9709, "same": 7144, "diff": 11455, "mates_below_same90": 0.062}, "night": {"auc": 0.9468, "same": 2579, "diff": 3495, "mates_below_same90": 0.126}}  new best
+it 10000 loss 1.981 2281s val {"day": {"auc": 0.9691, "same": 7144, "diff": 11455, "mates_below_same90": 0.068}, "night": {"auc": 0.9468, "same": 2579, "diff": 3495, "mates_below_same90": 0.123}}
+it 10500 loss 2.131 2394s val {"day": {"auc": 0.9697, "same": 7144, "diff": 11455, "mates_below_same90": 0.065}, "night": {"auc": 0.9468, "same": 2579, "diff": 3495, "mates_below_same90": 0.123}}
+it 11000 loss 1.960 2506s val {"day": {"auc": 0.97, "same": 7144, "diff": 11455, "mates_below_same90": 0.065}, "night": {"auc": 0.9463, "same": 2579, "diff": 3495, "mates_below_same90": 0.121}}
+it 11500 loss 2.291 2616s val {"day": {"auc": 0.97, "same": 7144, "diff": 11455, "mates_below_same90": 0.064}, "night": {"auc": 0.9462, "same": 2579, "diff": 3495, "mates_below_same90": 0.128}}
+it 12000 loss 1.738 2731s val {"day": {"auc": 0.9696, "same": 7144, "diff": 11455, "mates_below_same90": 0.066}, "night": {"auc": 0.9464, "same": 2579, "diff": 3495, "mates_below_same90": 0.127}}
+/root/swarm_dev/reid72.py:231: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(emb, torch.zeros(1, 3, H, W), f"{args.out}/reid.onnx", input_names=["x"], output_names=["e"],
+exported

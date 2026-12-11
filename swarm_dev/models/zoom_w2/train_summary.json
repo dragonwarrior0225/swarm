@@ -1,0 +1,65 @@
+{
+ "args": {
+  "mode": "zoom",
+  "feed": "colour",
+  "when": "all",
+  "train": "data/c61c/*.pkl.gz,data/c61d/*.pkl.gz,data/c62/*.pkl.gz,data/genz/*.pkl.gz",
+  "val": "data/c62_val/*.pkl.gz,data/genz_val/*.pkl.gz",
+  "init": "",
+  "out": "models/zoom_w2",
+  "iters": 12000,
+  "eval_every": 1500,
+  "bs": 48,
+  "lr": 0.0015,
+  "crop": "256,320",
+  "neg_keep": 0.6,
+  "width": 2.0,
+  "hard": 0.25,
+  "hard_pool": 4000,
+  "fa_w": 2.0,
+  "thr": "0.6,0.6",
+  "workers": 10,
+  "load_procs": 6,
+  "any_inside": false,
+  "min_area": 40.0
+ },
+ "best": 1577.0,
+ "history": [
+  {
+   "it": 0,
+   "score": 0.0
+  },
+  {
+   "it": 1500,
+   "score": 828.0
+  },
+  {
+   "it": 3000,
+   "score": 982.0
+  },
+  {
+   "it": 4500,
+   "score": 1185.0
+  },
+  {
+   "it": 6000,
+   "score": 1392.0
+  },
+  {
+   "it": 7500,
+   "score": 1441.0
+  },
+  {
+   "it": 9000,
+   "score": 1576.0
+  },
+  {
+   "it": 10500,
+   "score": 1573.0
+  },
+  {
+   "it": 12000,
+   "score": 1577.0
+  }
+ ]
+}

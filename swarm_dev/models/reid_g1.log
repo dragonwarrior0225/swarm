@@ -1,0 +1,7 @@
+crops 12341 (val 2708, night 5792) from 403 seeds in 7s
+train identities 359 in 192 seeds
+start (init) val {"day": {"auc": 0.9605, "same": 7144, "diff": 11455, "mates_below_same90": 0.095}, "night": {"auc": 0.9306, "same": 2579, "diff": 3495, "mates_below_same90": 0.19}}
+it 500 loss 2.434 172s val {"day": {"auc": 0.9558, "same": 7144, "diff": 11455, "mates_below_same90": 0.126}, "night": {"auc": 0.9334, "same": 2579, "diff": 3495, "mates_below_same90": 0.17}}
+it 1000 loss 2.241 322s val {"day": {"auc": 0.9561, "same": 7144, "diff": 11455, "mates_below_same90": 0.125}, "night": {"auc": 0.9291, "same": 2579, "diff": 3495, "mates_below_same90": 0.188}}
+it 1500 loss 2.058 461s val {"day": {"auc": 0.9479, "same": 7144, "diff": 11455, "mates_below_same90": 0.151}, "night": {"auc": 0.9235, "same": 2579, "diff": 3495, "mates_below_same90": 0.197}}
+it 2000 loss 1.910 609s val {"day": {"auc": 0.9493, "same": 7144, "diff": 11455, "mates_below_same90": 0.151}, "night": {"auc": 0.9246, "same": 2579, "diff": 3495, "mates_below_same90": 0.209}}

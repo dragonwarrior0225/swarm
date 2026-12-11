@@ -1,0 +1,47 @@
+train 85683 (thief 53738, other 31945) val 935 loaded in 1157s on cuda
+start (init weights) th 0.4: {"day": {"gt": 0, "hit": 0, "fp": 0, "badbox": 0, "frames": 0, "recall": 0.0}, "night": {"gt": 242, "hit": 236, "fp": 16, "badbox": 0, "frames": 935, "recall": 0.975}} score 234.4
+it 2000 loss [0.287 0.253 0.237] 473s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.901 (218/242) badbox 0 fp 57/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.88 (213/242) badbox 0 fp 20/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.826 (200/242) badbox 0 fp 7/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.764 (185/242) badbox 0 fp 5/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.711 (172/242) badbox 0 fp 1/935
+it 4000 loss [0.255 0.239 0.229] 904s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.946 (229/242) badbox 0 fp 37/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.905 (219/242) badbox 0 fp 15/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.864 (209/242) badbox 0 fp 6/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.831 (201/242) badbox 0 fp 3/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.789 (191/242) badbox 0 fp 1/935
+it 6000 loss [0.231 0.222 0.219] 1335s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.967 (234/242) badbox 0 fp 42/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.946 (229/242) badbox 0 fp 22/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.901 (218/242) badbox 0 fp 9/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.86 (208/242) badbox 0 fp 3/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.826 (200/242) badbox 0 fp 0/935
+it 8000 loss [0.199 0.203 0.204] 1778s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.959 (232/242) badbox 0 fp 25/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.938 (227/242) badbox 0 fp 12/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.917 (222/242) badbox 0 fp 5/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.86 (208/242) badbox 0 fp 2/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.831 (201/242) badbox 0 fp 1/935
+it 10000 loss [0.176 0.187 0.192] 2221s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.963 (233/242) badbox 0 fp 24/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.934 (226/242) badbox 0 fp 11/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.909 (220/242) badbox 0 fp 4/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.872 (211/242) badbox 0 fp 2/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.814 (197/242) badbox 0 fp 0/935
+it 12000 loss [0.157 0.177 0.184] 2630s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.95 (230/242) badbox 0 fp 29/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.942 (228/242) badbox 0 fp 12/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.917 (222/242) badbox 0 fp 4/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.876 (212/242) badbox 0 fp 4/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.843 (204/242) badbox 0 fp 0/935
+it 14000 loss [0.155 0.173 0.181] 3049s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.955 (231/242) badbox 0 fp 21/935
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.942 (228/242) badbox 0 fp 11/935
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.913 (221/242) badbox 0 fp 3/935
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.872 (211/242) badbox 0 fp 2/935
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.822 (199/242) badbox 0 fp 1/935
+/workspace/swarm_dev/train_gpu2.py:240: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/therm_x/model.onnx best score 234.4

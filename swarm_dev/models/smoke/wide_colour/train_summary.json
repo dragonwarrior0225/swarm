@@ -1,0 +1,88 @@
+{
+ "args": {
+  "mode": "wide",
+  "feed": "colour",
+  "when": "day",
+  "train": "data/c61b_val/*.pkl.gz",
+  "val": "data/c61b_val/*.pkl.gz",
+  "init": "models/colour_day_d/best.pt",
+  "out": "models/smoke/wide_colour",
+  "iters": 200,
+  "eval_every": 100,
+  "bs": 64,
+  "lr": 0.002,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "workers": 6,
+  "load_procs": 8
+ },
+ "best": 463.8,
+ "history": [
+  {
+   "it": 0,
+   "score": 374.3,
+   "m": {
+    "day": {
+     "gt": 660,
+     "hit": 412,
+     "fp": 377,
+     "badbox": 0,
+     "frames": 4662,
+     "recall": 0.624
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 100,
+   "score": 454.6,
+   "m": {
+    "day": {
+     "gt": 660,
+     "hit": 492,
+     "fp": 374,
+     "badbox": 0,
+     "frames": 4662,
+     "recall": 0.745
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  },
+  {
+   "it": 200,
+   "score": 463.8,
+   "m": {
+    "day": {
+     "gt": 660,
+     "hit": 499,
+     "fp": 352,
+     "badbox": 0,
+     "frames": 4662,
+     "recall": 0.756
+    },
+    "night": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    }
+   }
+  }
+ ]
+}

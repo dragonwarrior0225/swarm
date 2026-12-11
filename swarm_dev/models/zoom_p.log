@@ -1,0 +1,19 @@
+train 50610 frames from 1650 seeds (thief 29210, other 21400) val 3448 from 90 seeds, loaded in 199s on cuda
+start (init weights) score 1525.0
+   thr 0.5/0.6: day hit 883/965 fa 15 (dog 0 box 12 none 3) miss 68 of 1684 | night hit 701/1001 fa 10 (dog 0 box 9 none 1) miss 291 of 1764  score 1534.0
+   thr 0.55/0.65: day hit 872/965 fa 11 (dog 0 box 8 none 3) miss 83 of 1684 | night hit 664/1001 fa 6 (dog 0 box 5 none 1) miss 332 of 1764  score 1502.0
+   thr 0.6/0.6: day hit 854/965 fa 5 (dog 0 box 5 none 0) miss 107 of 1684 | night hit 701/1001 fa 10 (dog 0 box 9 none 1) miss 291 of 1764  score 1525.0
+   thr 0.65/0.75: day hit 831/965 fa 5 (dog 0 box 5 none 0) miss 130 of 1684 | night hit 576/1001 fa 5 (dog 0 box 5 none 0) miss 421 of 1764  score 1387.0
+   thr 0.7/0.8: day hit 809/965 fa 2 (dog 0 box 2 none 0) miss 155 of 1684 | night hit 516/1001 fa 4 (dog 0 box 4 none 0) miss 482 of 1764  score 1313.0
+it 1000 loss [0.807 0.388 0.46 ] 663s  hard pool 4000 (hardness >= 0.13)
+   thr 0.5/0.6: day hit 884/965 fa 17 (dog 0 box 15 none 2) miss 66 of 1684 | night hit 701/1001 fa 14 (dog 0 box 14 none 0) miss 288 of 1764  score 1523.0
+   thr 0.55/0.65: day hit 872/965 fa 12 (dog 0 box 11 none 1) miss 82 of 1684 | night hit 666/1001 fa 9 (dog 0 box 9 none 0) miss 328 of 1764  score 1496.0
+   thr 0.6/0.6: day hit 855/965 fa 5 (dog 0 box 5 none 0) miss 106 of 1684 | night hit 701/1001 fa 14 (dog 0 box 14 none 0) miss 288 of 1764  score 1518.0
+   thr 0.65/0.75: day hit 831/965 fa 4 (dog 0 box 4 none 0) miss 131 of 1684 | night hit 567/1001 fa 6 (dog 0 box 6 none 0) miss 430 of 1764  score 1378.0
+   thr 0.7/0.8: day hit 792/965 fa 4 (dog 0 box 4 none 0) miss 170 of 1684 | night hit 515/1001 fa 3 (dog 0 box 3 none 0) miss 485 of 1764  score 1293.0
+it 2000 loss [0.922 0.405 0.463] 1224s  hard pool 4000 (hardness >= 0.16)
+   thr 0.5/0.6: day hit 878/965 fa 10 (dog 0 box 10 none 0) miss 78 of 1684 | night hit 662/1001 fa 9 (dog 0 box 9 none 0) miss 331 of 1764  score 1502.0
+   thr 0.55/0.65: day hit 864/965 fa 4 (dog 0 box 4 none 0) miss 98 of 1684 | night hit 635/1001 fa 9 (dog 0 box 9 none 0) miss 358 of 1764  score 1473.0
+   thr 0.6/0.6: day hit 843/965 fa 2 (dog 0 box 2 none 0) miss 121 of 1684 | night hit 662/1001 fa 9 (dog 0 box 9 none 0) miss 331 of 1764  score 1483.0
+   thr 0.65/0.75: day hit 818/965 fa 2 (dog 0 box 2 none 0) miss 146 of 1684 | night hit 530/1001 fa 4 (dog 0 box 4 none 0) miss 468 of 1764  score 1336.0
+   thr 0.7/0.8: day hit 786/965 fa 1 (dog 0 box 1 none 0) miss 179 of 1684 | night hit 475/1001 fa 3 (dog 0 box 3 none 0) miss 524 of 1764  score 1253.0

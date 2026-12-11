@@ -1,0 +1,88 @@
+{
+ "args": {
+  "mode": "zoom",
+  "feed": "colour",
+  "when": "all",
+  "train": "data/c61b_val/*.pkl.gz",
+  "val": "data/c61b_val/*.pkl.gz",
+  "init": "models/zoom_d/best.pt",
+  "out": "models/smoke/zoom_colour",
+  "iters": 200,
+  "eval_every": 100,
+  "bs": 64,
+  "lr": 0.002,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "workers": 6,
+  "load_procs": 8
+ },
+ "best": 182,
+ "history": [
+  {
+   "it": 0,
+   "score": 142,
+   "m": {
+    "day": {
+     "gt": 161,
+     "hit": 110,
+     "fp": 21,
+     "badbox": 8,
+     "frames": 1024,
+     "recall": 0.683
+    },
+    "night": {
+     "gt": 96,
+     "hit": 78,
+     "fp": 16,
+     "badbox": 1,
+     "frames": 786,
+     "recall": 0.812
+    }
+   }
+  },
+  {
+   "it": 100,
+   "score": 176,
+   "m": {
+    "day": {
+     "gt": 161,
+     "hit": 136,
+     "fp": 26,
+     "badbox": 3,
+     "frames": 1024,
+     "recall": 0.845
+    },
+    "night": {
+     "gt": 96,
+     "hit": 86,
+     "fp": 14,
+     "badbox": 3,
+     "frames": 786,
+     "recall": 0.896
+    }
+   }
+  },
+  {
+   "it": 200,
+   "score": 182,
+   "m": {
+    "day": {
+     "gt": 161,
+     "hit": 143,
+     "fp": 25,
+     "badbox": 5,
+     "frames": 1024,
+     "recall": 0.888
+    },
+    "night": {
+     "gt": 96,
+     "hit": 86,
+     "fp": 14,
+     "badbox": 3,
+     "frames": 786,
+     "recall": 0.896
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+crops 77374 (val 2708, night 39207) from 1711 seeds in 12s
+train identities 2802 in 1500 seeds
+start (init) val {"day": {"auc": 0.5811, "same": 7144, "diff": 11455, "mates_below_same90": 0.848}, "night": {"auc": 0.647, "same": 2579, "diff": 3495, "mates_below_same90": 0.819}}
+it 1000 loss 3.540 350s val {"day": {"auc": 0.8971, "same": 7144, "diff": 11455, "mates_below_same90": 0.313}, "night": {"auc": 0.8724, "same": 2579, "diff": 3495, "mates_below_same90": 0.337}}  new best
+it 2000 loss 2.913 744s val {"day": {"auc": 0.9171, "same": 7144, "diff": 11455, "mates_below_same90": 0.241}, "night": {"auc": 0.8764, "same": 2579, "diff": 3495, "mates_below_same90": 0.334}}  new best
+it 3000 loss 2.859 1154s val {"day": {"auc": 0.9338, "same": 7144, "diff": 11455, "mates_below_same90": 0.187}, "night": {"auc": 0.8961, "same": 2579, "diff": 3495, "mates_below_same90": 0.262}}  new best
+it 4000 loss 2.558 1560s val {"day": {"auc": 0.9499, "same": 7144, "diff": 11455, "mates_below_same90": 0.15}, "night": {"auc": 0.9106, "same": 2579, "diff": 3495, "mates_below_same90": 0.258}}  new best
+it 5000 loss 2.184 1982s val {"day": {"auc": 0.9427, "same": 7144, "diff": 11455, "mates_below_same90": 0.173}, "night": {"auc": 0.9073, "same": 2579, "diff": 3495, "mates_below_same90": 0.257}}
+it 6000 loss 2.588 2388s val {"day": {"auc": 0.9586, "same": 7144, "diff": 11455, "mates_below_same90": 0.117}, "night": {"auc": 0.9175, "same": 2579, "diff": 3495, "mates_below_same90": 0.227}}  new best
+it 7000 loss 2.216 2805s val {"day": {"auc": 0.9498, "same": 7144, "diff": 11455, "mates_below_same90": 0.146}, "night": {"auc": 0.9335, "same": 2579, "diff": 3495, "mates_below_same90": 0.177}}  new best
+it 8000 loss 2.522 3234s val {"day": {"auc": 0.9502, "same": 7144, "diff": 11455, "mates_below_same90": 0.137}, "night": {"auc": 0.9235, "same": 2579, "diff": 3495, "mates_below_same90": 0.201}}

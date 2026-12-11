@@ -1,0 +1,88 @@
+{
+ "args": {
+  "mode": "wide",
+  "feed": "thermal",
+  "when": "night",
+  "train": "data/c61b_val/*.pkl.gz",
+  "val": "data/c61b_val/*.pkl.gz",
+  "init": "models/thermal_c/best.pt",
+  "out": "models/smoke/wide_thermal",
+  "iters": 200,
+  "eval_every": 100,
+  "bs": 64,
+  "lr": 0.002,
+  "crop": "256,320",
+  "neg_keep": 0.5,
+  "workers": 6,
+  "load_procs": 8
+ },
+ "best": 237.1,
+ "history": [
+  {
+   "it": 0,
+   "score": 210.5,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 255,
+     "hit": 219,
+     "fp": 85,
+     "badbox": 0,
+     "frames": 2057,
+     "recall": 0.859
+    }
+   }
+  },
+  {
+   "it": 100,
+   "score": 227.3,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 255,
+     "hit": 238,
+     "fp": 107,
+     "badbox": 0,
+     "frames": 2057,
+     "recall": 0.933
+    }
+   }
+  },
+  {
+   "it": 200,
+   "score": 237.1,
+   "m": {
+    "day": {
+     "gt": 0,
+     "hit": 0,
+     "fp": 0,
+     "badbox": 0,
+     "frames": 0,
+     "recall": 0.0
+    },
+    "night": {
+     "gt": 255,
+     "hit": 243,
+     "fp": 59,
+     "badbox": 0,
+     "frames": 2057,
+     "recall": 0.953
+    }
+   }
+  }
+ ]
+}

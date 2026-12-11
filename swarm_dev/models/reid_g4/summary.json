@@ -1,0 +1,1 @@
+{"args": {"crops": "crops/gen/*.npz,crops/tr2/*.npz,crops/tr3/*.npz", "out": "models/reid_g4", "init": "", "iters": 6000, "lr": 0.0002, "P": 32, "K": 4, "attr_w": 3.0, "eval_every": 500, "real_share": 0.4, "init_full": "models/reid_g3/full.pt", "width": 32, "depth": 2, "val_mod": 7, "val_crops": "crops/tr/*.npz", "min_h": 0.0}, "best_auc": 0.9547}

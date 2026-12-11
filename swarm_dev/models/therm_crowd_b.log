@@ -1,0 +1,30 @@
+crowd frames 42121
+sim train 52832 (thief 18127, other 34705) val 935 | external 0 (person 0, other 0) ext val 0 | loaded in 331s on cuda
+start (init weights) th 0.4: {"day": {"gt": 0, "hit": 0, "fp": 0, "badbox": 0, "frames": 0, "recall": 0.0}, "night": {"gt": 242, "hit": 236, "fp": 16, "badbox": 0, "frames": 935, "recall": 0.975}} score 234.4 | external None
+it 2000 loss [0.276 0.242 0.285] 379s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.979 (237/242) fp 78/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.963 (233/242) fp 26/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.934 (226/242) fp 10/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.901 (218/242) fp 5/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.826 (200/242) fp 2/935
+it 4000 loss [0.233 0.221 0.267] 741s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.979 (237/242) fp 80/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.975 (236/242) fp 24/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.942 (228/242) fp 8/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.855 (207/242) fp 2/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.806 (195/242) fp 2/935
+it 6000 loss [0.202 0.203 0.253] 1116s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.988 (239/242) fp 51/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.971 (235/242) fp 15/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.95 (230/242) fp 8/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.905 (219/242) fp 3/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.851 (206/242) fp 2/935
+it 8000 loss [0.191 0.195 0.245] 1493s
+   th 0.3: day rec 0.0 (0/0) fp 0/0 night rec 0.979 (237/242) fp 41/935
+   th 0.4: day rec 0.0 (0/0) fp 0/0 night rec 0.971 (235/242) fp 17/935
+   th 0.5: day rec 0.0 (0/0) fp 0/0 night rec 0.946 (229/242) fp 7/935
+   th 0.6: day rec 0.0 (0/0) fp 0/0 night rec 0.893 (216/242) fp 3/935
+   th 0.7: day rec 0.0 (0/0) fp 0/0 night rec 0.835 (202/242) fp 1/935
+/workspace/swarm_dev/train_crowd.py:366: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/last.onnx", input_names=["x"], output_names=["y"],
+exported models/therm_crowd_b/last.onnx best score 234.4

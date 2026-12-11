@@ -1,0 +1,1 @@
+{"args": {"data": "data/thid/*.json", "out": "models/thid_a", "iters": 8000, "lr": 0.001, "P": 48, "K": 4, "attr_w": 1.0, "eval_every": 1000, "width": 32, "depth": 2, "dim": 64, "val_mod": 6, "min_h": 26, "inside_only": 0, "eval_only": ""}, "best": 0.9212, "final": null}
