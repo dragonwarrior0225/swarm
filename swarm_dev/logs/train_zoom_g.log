@@ -1,0 +1,73 @@
+train 65500 frames from 1928 seeds (thief 27415, other 38085) val 2212 from 60 seeds, loaded in 426s on cuda
+start (init weights) score 873.0
+   thr 0.5/0.6: day hit 658/726 fa 9 (dog 0 box 9 none 0) miss 59 of 1318 | night hit 285/407 fa 4 (dog 0 box 3 none 1) miss 118 of 894  score 917.0
+   thr 0.55/0.65: day hit 650/726 fa 8 (dog 0 box 8 none 0) miss 68 of 1318 | night hit 270/407 fa 2 (dog 0 box 1 none 1) miss 135 of 894  score 900.0
+   thr 0.6/0.7: day hit 636/726 fa 7 (dog 0 box 7 none 0) miss 83 of 1318 | night hit 255/407 fa 2 (dog 0 box 1 none 1) miss 150 of 894  score 873.0
+   thr 0.65/0.75: day hit 620/726 fa 6 (dog 0 box 6 none 0) miss 100 of 1318 | night hit 242/407 fa 1 (dog 0 box 1 none 0) miss 164 of 894  score 848.0
+   thr 0.7/0.8: day hit 599/726 fa 2 (dog 0 box 2 none 0) miss 125 of 1318 | night hit 223/407 fa 1 (dog 0 box 1 none 0) miss 183 of 894  score 816.0
+it 1000 loss [0.661 0.322 0.46 ] 587s  hard pool 4000 (hardness >= 0.11)
+   thr 0.5/0.6: day hit 668/726 fa 11 (dog 0 box 11 none 0) miss 47 of 1318 | night hit 283/407 fa 4 (dog 0 box 3 none 1) miss 120 of 894  score 921.0
+   thr 0.55/0.65: day hit 657/726 fa 10 (dog 0 box 10 none 0) miss 59 of 1318 | night hit 270/407 fa 3 (dog 0 box 2 none 1) miss 134 of 894  score 901.0
+   thr 0.6/0.7: day hit 645/726 fa 7 (dog 0 box 7 none 0) miss 74 of 1318 | night hit 257/407 fa 3 (dog 0 box 2 none 1) miss 147 of 894  score 882.0
+   thr 0.65/0.75: day hit 631/726 fa 6 (dog 0 box 6 none 0) miss 89 of 1318 | night hit 240/407 fa 2 (dog 0 box 1 none 1) miss 165 of 894  score 855.0
+   thr 0.7/0.8: day hit 610/726 fa 4 (dog 0 box 4 none 0) miss 112 of 1318 | night hit 220/407 fa 2 (dog 0 box 1 none 1) miss 185 of 894  score 818.0
+   new best 882.0
+it 2000 loss [0.783 0.339 0.462] 1055s  hard pool 4000 (hardness >= 0.14)
+   thr 0.5/0.6: day hit 658/726 fa 14 (dog 0 box 14 none 0) miss 54 of 1318 | night hit 276/407 fa 4 (dog 0 box 3 none 1) miss 127 of 894  score 898.0
+   thr 0.55/0.65: day hit 649/726 fa 10 (dog 0 box 10 none 0) miss 67 of 1318 | night hit 264/407 fa 2 (dog 0 box 1 none 1) miss 141 of 894  score 889.0
+   thr 0.6/0.7: day hit 640/726 fa 6 (dog 0 box 6 none 0) miss 80 of 1318 | night hit 250/407 fa 2 (dog 0 box 1 none 1) miss 155 of 894  score 874.0
+   thr 0.65/0.75: day hit 624/726 fa 3 (dog 0 box 3 none 0) miss 99 of 1318 | night hit 233/407 fa 1 (dog 0 box 1 none 0) miss 173 of 894  score 849.0
+   thr 0.7/0.8: day hit 597/726 fa 0 (dog 0 box 0 none 0) miss 129 of 1318 | night hit 213/407 fa 1 (dog 0 box 1 none 0) miss 193 of 894  score 808.0
+it 3000 loss [0.804 0.34  0.462] 1602s  hard pool 4000 (hardness >= 0.16)
+   thr 0.5/0.6: day hit 662/726 fa 9 (dog 0 box 9 none 0) miss 55 of 1318 | night hit 284/407 fa 4 (dog 0 box 3 none 1) miss 119 of 894  score 920.0
+   thr 0.55/0.65: day hit 656/726 fa 9 (dog 0 box 9 none 0) miss 61 of 1318 | night hit 269/407 fa 4 (dog 0 box 3 none 1) miss 134 of 894  score 899.0
+   thr 0.6/0.7: day hit 643/726 fa 6 (dog 0 box 6 none 0) miss 77 of 1318 | night hit 258/407 fa 2 (dog 0 box 2 none 0) miss 147 of 894  score 885.0
+   thr 0.65/0.75: day hit 629/726 fa 5 (dog 0 box 5 none 0) miss 92 of 1318 | night hit 237/407 fa 1 (dog 0 box 1 none 0) miss 169 of 894  score 854.0
+   thr 0.7/0.8: day hit 605/726 fa 2 (dog 0 box 2 none 0) miss 119 of 1318 | night hit 215/407 fa 1 (dog 0 box 1 none 0) miss 191 of 894  score 814.0
+   new best 885.0
+it 4000 loss [0.804 0.339 0.461] 2125s  hard pool 4000 (hardness >= 0.16)
+   thr 0.5/0.6: day hit 667/726 fa 9 (dog 0 box 9 none 0) miss 50 of 1318 | night hit 287/407 fa 5 (dog 0 box 4 none 1) miss 115 of 894  score 926.0
+   thr 0.55/0.65: day hit 659/726 fa 6 (dog 0 box 6 none 0) miss 61 of 1318 | night hit 274/407 fa 2 (dog 0 box 1 none 1) miss 131 of 894  score 917.0
+   thr 0.6/0.7: day hit 650/726 fa 5 (dog 0 box 5 none 0) miss 71 of 1318 | night hit 261/407 fa 2 (dog 0 box 1 none 1) miss 144 of 894  score 897.0
+   thr 0.65/0.75: day hit 631/726 fa 3 (dog 0 box 3 none 0) miss 92 of 1318 | night hit 244/407 fa 1 (dog 0 box 1 none 0) miss 162 of 894  score 867.0
+   thr 0.7/0.8: day hit 608/726 fa 2 (dog 0 box 2 none 0) miss 116 of 1318 | night hit 224/407 fa 1 (dog 0 box 1 none 0) miss 182 of 894  score 826.0
+   new best 897.0
+it 5000 loss [0.796 0.339 0.462] 2559s  hard pool 4000 (hardness >= 0.17)
+   thr 0.5/0.6: day hit 666/726 fa 8 (dog 0 box 8 none 0) miss 52 of 1318 | night hit 288/407 fa 5 (dog 0 box 4 none 1) miss 114 of 894  score 928.0
+   thr 0.55/0.65: day hit 657/726 fa 7 (dog 0 box 7 none 0) miss 62 of 1318 | night hit 278/407 fa 3 (dog 0 box 2 none 1) miss 126 of 894  score 915.0
+   thr 0.6/0.7: day hit 642/726 fa 7 (dog 0 box 7 none 0) miss 77 of 1318 | night hit 266/407 fa 2 (dog 0 box 2 none 0) miss 139 of 894  score 890.0
+   thr 0.65/0.75: day hit 624/726 fa 4 (dog 0 box 4 none 0) miss 98 of 1318 | night hit 247/407 fa 1 (dog 0 box 1 none 0) miss 159 of 894  score 861.0
+   thr 0.7/0.8: day hit 604/726 fa 1 (dog 0 box 1 none 0) miss 121 of 1318 | night hit 228/407 fa 1 (dog 0 box 1 none 0) miss 178 of 894  score 828.0
+it 6000 loss [0.794 0.338 0.461] 2947s  hard pool 4000 (hardness >= 0.17)
+   thr 0.5/0.6: day hit 667/726 fa 10 (dog 0 box 9 none 1) miss 50 of 1318 | night hit 284/407 fa 3 (dog 0 box 2 none 1) miss 120 of 894  score 925.0
+   thr 0.55/0.65: day hit 659/726 fa 8 (dog 0 box 7 none 1) miss 60 of 1318 | night hit 272/407 fa 2 (dog 0 box 1 none 1) miss 133 of 894  score 911.0
+   thr 0.6/0.7: day hit 645/726 fa 8 (dog 0 box 7 none 1) miss 74 of 1318 | night hit 260/407 fa 1 (dog 0 box 1 none 0) miss 146 of 894  score 887.0
+   thr 0.65/0.75: day hit 628/726 fa 4 (dog 0 box 3 none 1) miss 95 of 1318 | night hit 242/407 fa 1 (dog 0 box 1 none 0) miss 164 of 894  score 860.0
+   thr 0.7/0.8: day hit 603/726 fa 2 (dog 0 box 2 none 0) miss 121 of 1318 | night hit 214/407 fa 1 (dog 0 box 1 none 0) miss 192 of 894  score 811.0
+it 7000 loss [0.782 0.332 0.46 ] 3366s  hard pool 4000 (hardness >= 0.17)
+   thr 0.5/0.6: day hit 662/726 fa 8 (dog 0 box 8 none 0) miss 56 of 1318 | night hit 295/407 fa 2 (dog 0 box 1 none 1) miss 110 of 894  score 937.0
+   thr 0.55/0.65: day hit 653/726 fa 7 (dog 0 box 7 none 0) miss 66 of 1318 | night hit 282/407 fa 2 (dog 0 box 1 none 1) miss 123 of 894  score 917.0
+   thr 0.6/0.7: day hit 642/726 fa 7 (dog 0 box 7 none 0) miss 77 of 1318 | night hit 263/407 fa 1 (dog 0 box 1 none 0) miss 143 of 894  score 889.0
+   thr 0.65/0.75: day hit 625/726 fa 3 (dog 0 box 3 none 0) miss 98 of 1318 | night hit 251/407 fa 1 (dog 0 box 1 none 0) miss 155 of 894  score 868.0
+   thr 0.7/0.8: day hit 605/726 fa 1 (dog 0 box 1 none 0) miss 120 of 1318 | night hit 230/407 fa 1 (dog 0 box 1 none 0) miss 176 of 894  score 831.0
+it 8000 loss [0.79  0.338 0.459] 3764s  hard pool 4000 (hardness >= 0.17)
+   thr 0.5/0.6: day hit 664/726 fa 7 (dog 0 box 7 none 0) miss 55 of 1318 | night hit 288/407 fa 2 (dog 0 box 1 none 1) miss 117 of 894  score 934.0
+   thr 0.55/0.65: day hit 654/726 fa 6 (dog 0 box 6 none 0) miss 66 of 1318 | night hit 277/407 fa 2 (dog 0 box 1 none 1) miss 128 of 894  score 915.0
+   thr 0.6/0.7: day hit 643/726 fa 5 (dog 0 box 5 none 0) miss 78 of 1318 | night hit 261/407 fa 1 (dog 0 box 1 none 0) miss 145 of 894  score 892.0
+   thr 0.65/0.75: day hit 623/726 fa 3 (dog 0 box 3 none 0) miss 100 of 1318 | night hit 249/407 fa 1 (dog 0 box 1 none 0) miss 157 of 894  score 864.0
+   thr 0.7/0.8: day hit 606/726 fa 1 (dog 0 box 1 none 0) miss 119 of 1318 | night hit 227/407 fa 1 (dog 0 box 1 none 0) miss 179 of 894  score 829.0
+it 9000 loss [0.787 0.336 0.46 ] 4055s  hard pool 4000 (hardness >= 0.17)
+   thr 0.5/0.6: day hit 662/726 fa 9 (dog 0 box 8 none 1) miss 56 of 1318 | night hit 288/407 fa 2 (dog 0 box 1 none 1) miss 117 of 894  score 928.0
+   thr 0.55/0.65: day hit 649/726 fa 6 (dog 0 box 6 none 0) miss 71 of 1318 | night hit 273/407 fa 2 (dog 0 box 1 none 1) miss 132 of 894  score 906.0
+   thr 0.6/0.7: day hit 642/726 fa 6 (dog 0 box 6 none 0) miss 78 of 1318 | night hit 260/407 fa 1 (dog 0 box 1 none 0) miss 146 of 894  score 888.0
+   thr 0.65/0.75: day hit 624/726 fa 3 (dog 0 box 3 none 0) miss 99 of 1318 | night hit 247/407 fa 1 (dog 0 box 1 none 0) miss 159 of 894  score 863.0
+   thr 0.7/0.8: day hit 598/726 fa 1 (dog 0 box 1 none 0) miss 127 of 1318 | night hit 224/407 fa 1 (dog 0 box 1 none 0) miss 182 of 894  score 818.0
+it 10000 loss [0.788 0.336 0.46 ] 4298s  hard pool 4000 (hardness >= 0.17)
+   thr 0.5/0.6: day hit 664/726 fa 10 (dog 0 box 9 none 1) miss 53 of 1318 | night hit 284/407 fa 3 (dog 0 box 2 none 1) miss 120 of 894  score 922.0
+   thr 0.55/0.65: day hit 656/726 fa 9 (dog 0 box 8 none 1) miss 62 of 1318 | night hit 273/407 fa 2 (dog 0 box 1 none 1) miss 132 of 894  score 907.0
+   thr 0.6/0.7: day hit 643/726 fa 6 (dog 0 box 6 none 0) miss 77 of 1318 | night hit 262/407 fa 1 (dog 0 box 1 none 0) miss 144 of 894  score 891.0
+   thr 0.65/0.75: day hit 625/726 fa 3 (dog 0 box 3 none 0) miss 98 of 1318 | night hit 248/407 fa 1 (dog 0 box 1 none 0) miss 158 of 894  score 865.0
+   thr 0.7/0.8: day hit 601/726 fa 2 (dog 0 box 2 none 0) miss 123 of 1318 | night hit 223/407 fa 1 (dog 0 box 1 none 0) miss 183 of 894  score 818.0
+/root/swarm_dev/train62.py:360: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/zoom_g/model.onnx best score 897.0

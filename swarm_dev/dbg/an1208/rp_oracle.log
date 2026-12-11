@@ -1,0 +1,2 @@
+### base:   ALL    flights  880 men 1058 | replay: missed   45 FA  17 =   62 mistakes {'repeat': 12, 'no_object': 4, 'wrong_class': 1} | real flight: missed   44 FA  14 =   58
+### oracle:   ALL    flights  880 men 1058 | replay: missed   45 FA  17 =   62 mistakes {'repeat': 12, 'no_object': 4, 'wrong_class': 1} | real flight: missed   44 FA  14 =   58

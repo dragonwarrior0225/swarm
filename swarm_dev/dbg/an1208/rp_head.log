@@ -1,0 +1,4 @@
+### [] k223:  missed   45 FA  17 =   62 mistakes {'repeat': 12, 'no_object': 4, 'wrong_class': 1} | 
+### [SP_N_HEAD=1] k223:  missed   53 FA  13 =   66 mistakes {'repeat': 9, 'no_object': 3, 'wrong_class': 1} | 
+### [SP_N_COUNT=1] k223:  missed   43 FA  20 =   63 mistakes {'repeat': 15, 'no_object': 4, 'wrong_class': 1} | 
+### [SP_N_HEAD=1,SP_N_COUNT=1] k223:  missed   51 FA  15 =   66 mistakes {'repeat': 11, 'no_object': 3, 'wrong_class': 1} | 

@@ -1,0 +1,166 @@
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 593, in <module>
+    main(sys.argv[1:])
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 589, in main
+    keep(judge(int(seed)))
+         ^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 580, in judge
+    return check(seed)
+           ^^^^^^^^^^^
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 113, in check
+    env, _obs = make_env_with_initial_obs(solar_patrol_task(seed=int(seed), sim_dt=SIM_DT), wrap_runtime=_Unseen)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/utils/env_factory.py", line 158, in make_env_with_initial_obs
+    obs, _ = env.reset(seed=task.map_seed)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/core/moving_drone.py", line 1556, in reset
+    self.family_runtime.spawn_task_world(self)
+  File "/root/swarm/swarm/challenge_families/solar_patrol/family.py", line 198, in spawn_task_world
+    part.reset(env, env._solar)
+  File "/root/swarm/swarm/challenge_families/solar_patrol/theft.py", line 813, in reset
+    story = write(ep.seed, site)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/challenge_families/solar_patrol/theft.py", line 312, in write
+    first_table = int(rng.choice(tables))
+                      ^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 866, in numpy.random._generator.Generator.choice
+ValueError: a cannot be empty unless no samples are taken
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 593, in <module>
+    main(sys.argv[1:])
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 589, in main
+    keep(judge(int(seed)))
+         ^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 580, in judge
+    return check(seed)
+           ^^^^^^^^^^^
+  File "/root/swarm/swarm/challenge_families/solar_patrol/reference_pilot.py", line 113, in check
+    env, _obs = make_env_with_initial_obs(solar_patrol_task(seed=int(seed), sim_dt=SIM_DT), wrap_runtime=_Unseen)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/utils/env_factory.py", line 158, in make_env_with_initial_obs
+    obs, _ = env.reset(seed=task.map_seed)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/core/moving_drone.py", line 1556, in reset
+    self.family_runtime.spawn_task_world(self)
+  File "/root/swarm/swarm/challenge_families/solar_patrol/family.py", line 198, in spawn_task_world
+    part.reset(env, env._solar)
+  File "/root/swarm/swarm/challenge_families/solar_patrol/theft.py", line 813, in reset
+    story = write(ep.seed, site)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/root/swarm/swarm/challenge_families/solar_patrol/theft.py", line 312, in write
+    first_table = int(rng.choice(tables))
+                      ^^^^^^^^^^^^^^^^^^
+  File "numpy/random/_generator.pyx", line 866, in numpy.random._generator.Generator.choice
+ValueError: a cannot be empty unless no samples are taken
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+Terminated

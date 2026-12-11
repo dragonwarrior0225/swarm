@@ -1,0 +1,19 @@
+train 1190 (thief 309, other 881) val 1810 loaded in 40s on cuda
+start (init weights) th 0.4: {"day": {"gt": 161, "hit": 110, "fp": 21, "badbox": 8, "frames": 1024, "recall": 0.683}, "night": {"gt": 96, "hit": 78, "fp": 16, "badbox": 1, "frames": 786, "recall": 0.812}} score 142.0
+it 100 loss [1.102 0.443 0.484] 122s
+   th 0.3: day rec 0.894 (144/161) badbox 10 fp 36/1024 night rec 0.927 (89/96) badbox 5 fp 22/786
+   th 0.4: day rec 0.845 (136/161) badbox 3 fp 26/1024 night rec 0.896 (86/96) badbox 3 fp 14/786
+   th 0.5: day rec 0.776 (125/161) badbox 1 fp 22/1024 night rec 0.802 (77/96) badbox 3 fp 10/786
+   th 0.6: day rec 0.665 (107/161) badbox 0 fp 17/1024 night rec 0.719 (69/96) badbox 1 fp 8/786
+   th 0.7: day rec 0.516 (83/161) badbox 0 fp 9/1024 night rec 0.625 (60/96) badbox 1 fp 5/786
+   new best 176.0
+it 200 loss [0.921 0.409 0.483] 492s
+   th 0.3: day rec 0.932 (150/161) badbox 6 fp 36/1024 night rec 0.938 (90/96) badbox 3 fp 22/786
+   th 0.4: day rec 0.888 (143/161) badbox 5 fp 25/1024 night rec 0.896 (86/96) badbox 3 fp 14/786
+   th 0.5: day rec 0.814 (131/161) badbox 2 fp 23/1024 night rec 0.833 (80/96) badbox 2 fp 11/786
+   th 0.6: day rec 0.708 (114/161) badbox 0 fp 20/1024 night rec 0.812 (78/96) badbox 2 fp 8/786
+   th 0.7: day rec 0.565 (91/161) badbox 0 fp 13/1024 night rec 0.729 (70/96) badbox 1 fp 5/786
+   new best 182.0
+/root/swarm_dev/train_gpu.py:239: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/smoke/zoom_colour/model.onnx best score 182

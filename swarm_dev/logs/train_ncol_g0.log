@@ -1,0 +1,58 @@
+train 11130 (thief 4102, other 7028) val 1883 loaded in 30s on cuda
+start (init weights) th 0.4: {"day": {"gt": 0, "hit": 0, "fp": 0, "badbox": 0, "frames": 0, "recall": 0.0}, "night": {"gt": 794, "hit": 22, "fp": 92, "badbox": 0, "frames": 1883, "recall": 0.028}} score 12.8
+it 500 loss [1.921 0.717 0.438] 190s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.242 (192/794) badbox 0 fp 349/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.205 (163/794) badbox 0 fp 74/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.169 (134/794) badbox 0 fp 10/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.126 (100/794) badbox 0 fp 1/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.081 (64/794) badbox 0 fp 0/1883
+   new best 155.6
+it 1000 loss [1.495 0.612 0.423] 358s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.295 (234/794) badbox 0 fp 465/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.249 (198/794) badbox 0 fp 98/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.218 (173/794) badbox 0 fp 16/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.165 (131/794) badbox 0 fp 0/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.107 (85/794) badbox 0 fp 0/1883
+   new best 188.2
+it 1500 loss [1.378 0.584 0.416] 536s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.282 (224/794) badbox 0 fp 620/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.236 (187/794) badbox 0 fp 134/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.191 (152/794) badbox 0 fp 33/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.146 (116/794) badbox 0 fp 6/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.089 (71/794) badbox 0 fp 1/1883
+it 2000 loss [1.304 0.565 0.415] 678s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.304 (241/794) badbox 0 fp 628/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.262 (208/794) badbox 0 fp 142/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.228 (181/794) badbox 0 fp 24/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.173 (137/794) badbox 0 fp 4/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.122 (97/794) badbox 0 fp 1/1883
+   new best 193.8
+it 2500 loss [1.24  0.554 0.409] 791s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.348 (276/794) badbox 0 fp 696/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.3 (238/794) badbox 0 fp 165/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.264 (210/794) badbox 0 fp 44/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.225 (179/794) badbox 0 fp 6/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.151 (120/794) badbox 0 fp 0/1883
+   new best 221.5
+it 3000 loss [1.181 0.533 0.404] 915s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.355 (282/794) badbox 0 fp 708/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.315 (250/794) badbox 0 fp 169/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.276 (219/794) badbox 0 fp 44/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.23 (183/794) badbox 0 fp 7/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.165 (131/794) badbox 0 fp 1/1883
+   new best 233.1
+it 3500 loss [1.171 0.531 0.404] 1052s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.354 (281/794) badbox 0 fp 783/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.311 (247/794) badbox 0 fp 200/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.27 (214/794) badbox 0 fp 55/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.233 (185/794) badbox 0 fp 12/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.165 (131/794) badbox 0 fp 0/1883
+it 4000 loss [1.139 0.522 0.401] 1164s
+   th 0.3: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.356 (283/794) badbox 0 fp 709/1883
+   th 0.4: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.31 (246/794) badbox 0 fp 181/1883
+   th 0.5: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.272 (216/794) badbox 0 fp 42/1883
+   th 0.6: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.237 (188/794) badbox 0 fp 11/1883
+   th 0.7: day rec 0.0 (0/0) badbox 0 fp 0/0 night rec 0.169 (134/794) badbox 0 fp 0/1883
+/root/swarm_dev/train_gpu.py:239: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/ncol_g0/model.onnx best score 233.1

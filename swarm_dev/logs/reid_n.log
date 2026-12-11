@@ -1,0 +1,17 @@
+crops: train 11969 (night 11969) val 406 in 244s
+identities 1763 in 776 seeds
+it 1000 loss 2.283 458s  val {"night": {"auc": 0.8874, "same": 1730, "diff": 1563, "mate_below_same95": 0.468}}  new best
+it 2000 loss 1.519 663s  val {"night": {"auc": 0.8757, "same": 1730, "diff": 1563, "mate_below_same95": 0.567}}
+it 3000 loss 1.661 876s  val {"night": {"auc": 0.8848, "same": 1730, "diff": 1563, "mate_below_same95": 0.509}}
+it 4000 loss 1.703 1082s  val {"night": {"auc": 0.8905, "same": 1730, "diff": 1563, "mate_below_same95": 0.478}}  new best
+it 5000 loss 1.753 1281s  val {"night": {"auc": 0.8853, "same": 1730, "diff": 1563, "mate_below_same95": 0.457}}
+it 6000 loss 1.757 1488s  val {"night": {"auc": 0.8854, "same": 1730, "diff": 1563, "mate_below_same95": 0.486}}
+it 7000 loss 1.418 1695s  val {"night": {"auc": 0.8944, "same": 1730, "diff": 1563, "mate_below_same95": 0.476}}  new best
+it 8000 loss 1.374 1902s  val {"night": {"auc": 0.8908, "same": 1730, "diff": 1563, "mate_below_same95": 0.464}}
+it 9000 loss 1.544 2108s  val {"night": {"auc": 0.8995, "same": 1730, "diff": 1563, "mate_below_same95": 0.441}}  new best
+it 10000 loss 1.413 2314s  val {"night": {"auc": 0.8924, "same": 1730, "diff": 1563, "mate_below_same95": 0.475}}
+it 11000 loss 1.185 2513s  val {"night": {"auc": 0.8942, "same": 1730, "diff": 1563, "mate_below_same95": 0.47}}
+it 12000 loss 1.428 2715s  val {"night": {"auc": 0.895, "same": 1730, "diff": 1563, "mate_below_same95": 0.47}}
+/root/swarm_dev/reid63.py:204: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(net, torch.zeros(1, 3, H, W), f"{args.out}/reid.onnx", input_names=["x"], output_names=["e"],
+exported

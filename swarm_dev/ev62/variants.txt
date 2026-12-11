@@ -1,0 +1,12 @@
+v19 /root/swarm_dev/v19/drone_agent.py
+v20L /root/swarm_dev/v20L/drone_agent.py
+v20Z /root/swarm_dev/v20Z/drone_agent.py
+v20W /root/swarm_dev/v20W/drone_agent.py
+v20G /root/swarm_dev/v20G/drone_agent.py
+v21 /root/swarm_dev/v21/drone_agent.py
+v25 /root/swarm_dev/v25/drone_agent.py
+v26 /root/swarm_dev/v26/drone_agent.py
+v27 /root/swarm_dev/v27/drone_agent.py
+v30 /root/swarm_dev/v30/drone_agent.py
+v31 /root/swarm_dev/v31/drone_agent.py
+v40 /root/swarm_dev/v40/drone_agent.py

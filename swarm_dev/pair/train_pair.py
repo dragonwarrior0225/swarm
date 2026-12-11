@@ -1,0 +1,148 @@
+"""Pairwise same-man verification on close-up crops: two crops (128x64) through a shared backbone into 8x4 feature
+maps, compared region by region (concat, |a-b|, a*b) -> P(same). Trained on the same man >= 3 s apart vs his crew
+mates (the agent's hard case) plus other-seed men; validated on held-out seeds against the current re-ID embedding.
+  python pair/train_pair.py --out models/pair_a [--epochs 12]"""
+import argparse, glob, json, os, time, zlib, math, random
+import numpy as np, cv2, torch, torch.nn as nn, torch.nn.functional as F
+ap = argparse.ArgumentParser()
+ap.add_argument("--out", required=True); ap.add_argument("--epochs", type=int, default=12)
+ap.add_argument("--pairs", type=int, default=60000, help="training pairs per epoch")
+ap.add_argument("--bs", type=int, default=128); ap.add_argument("--lr", type=float, default=1e-3); ap.add_argument("--width", type=int, default=32)
+ap.add_argument("--crops", default="crops/hr5/*.npz,crops/tr/*.npz,crops/tr2/*.npz,crops/tr3/*.npz,crops/tr4/*.npz,crops/gen/*.npz")
+args = ap.parse_args()
+os.makedirs(args.out, exist_ok=True)
+random.seed(0); np.random.seed(0); torch.manual_seed(0)
+dev = "cuda"
+H, W = 128, 64
+t0 = time.time()
+X, meta = [], []
+for f in sorted({f for p in args.crops.split(",") for f in glob.glob("/root/swarm_dev/" + p)}):
+    try:
+        d = np.load(f); m = json.loads(str(d["meta"]))
+    except Exception:
+        continue
+    if not len(m): continue
+    c = d["crops"]
+    if c.shape[1] != H:
+        c = np.stack([cv2.resize(x, (W, H), interpolation=cv2.INTER_AREA) for x in c])
+    X.append(c); meta.extend(m)
+X = np.concatenate(X)
+seed = np.array([str(m["seed"]) for m in meta]); man = np.array([m["man"] for m in meta]); night = np.array([bool(m["night"]) for m in meta])
+step = np.array([m["step"] for m in meta]); src = np.array([m.get("src", "") for m in meta])
+val = np.array([zlib.crc32(s.encode()) % 7 == 0 for s in seed])
+print(f"crops {len(X)} (val {val.sum()}, night {night.sum()}) from {len(set(seed))} seeds in {time.time() - t0:.0f}s", flush=True)
+def groups(sel):
+    ids, by_seed = {}, {}
+    for i in np.flatnonzero(sel):
+        ids.setdefault((seed[i], man[i]), []).append(i)
+    for k in ids: by_seed.setdefault(k[0], []).append(k)
+    return ids, by_seed
+tr_ids, tr_by_seed = groups(~val)
+tr_keys = [k for k, v in tr_ids.items() if len(v) >= 2]
+crew_keys = [k for k in tr_keys if len(tr_by_seed[k[0]]) >= 2]
+print(f"train identities {len(tr_keys)} ({len(crew_keys)} with mates)", flush=True)
+def sample_pairs(n):
+    A, B, Y = [], [], []
+    for _ in range(n):
+        r = random.random()
+        k = random.choice(crew_keys if r < 0.85 else tr_keys)
+        a = random.choice(tr_ids[k])
+        if random.random() < 0.5:
+            far = [i for i in tr_ids[k] if abs(step[i] - step[a]) >= 30 and i != a] or [i for i in tr_ids[k] if i != a]
+            b = random.choice(far); y = 1
+        else:
+            mates = [m for m in tr_by_seed[k[0]] if m != k]
+            if mates and random.random() < 0.85:
+                b = random.choice(tr_ids[random.choice(mates)])
+            else:
+                b = random.choice(tr_ids[random.choice(tr_keys)])
+            y = 0
+        A.append(a); B.append(b); Y.append(y)
+    return np.array(A), np.array(B), np.array(Y, dtype=np.float32)
+# validation pairs: same man >= 3 s apart vs crew mates, held-out seeds (as reid72's val)
+va_ids, va_by_seed = groups(val)
+VA, VB, VY, VN = [], [], [], []
+rng = random.Random(1)
+for k, v in va_ids.items():
+    mates = [m for m in va_by_seed[k[0]] if m != k]
+    for i in v:
+        for j in v:
+            if i < j and abs(step[i] - step[j]) >= 30 and rng.random() < 0.3:
+                VA.append(i); VB.append(j); VY.append(1); VN.append(night[i])
+        for m in mates:
+            for j in va_ids[m]:
+                if i < j and rng.random() < 0.3:
+                    VA.append(i); VB.append(j); VY.append(0); VN.append(night[i])
+VA, VB, VY, VN = map(np.array, (VA, VB, VY, VN))
+print(f"val pairs {len(VY)} (same {int(VY.sum())}, night {int(VN.sum())})", flush=True)
+def auc(score, y):
+    order = np.argsort(score); r = np.empty(len(score)); r[order] = np.arange(1, len(score) + 1)
+    pos = y == 1; n1, n0 = pos.sum(), (~pos).sum()
+    return float((r[pos].sum() - n1 * (n1 + 1) / 2) / max(1, n1 * n0))
+# baseline: the agent's current re-ID embedding
+import onnxruntime as ort
+base = ort.InferenceSession("/root/swarm_dev/pkg/v98b/model_reid.onnx", providers=["CPUExecutionProvider"])
+used = np.unique(np.concatenate([VA, VB]))
+emb = {}
+for i in range(0, len(used), 256):
+    idx = used[i:i + 256]
+    x = X[idx].astype(np.float32).transpose(0, 3, 1, 2) / 255.0
+    e = np.concatenate([base.run(None, {"x": x[j:j + 1]})[0] for j in range(len(idx))])
+    for a, v in zip(idx, e): emb[int(a)] = v / max(1e-6, np.linalg.norm(v))
+bs = np.array([float(emb[int(a)] @ emb[int(b)]) for a, b in zip(VA, VB)])
+for nm, s in (("day", ~VN), ("night", VN)):
+    print(f"baseline re-ID cosine AUC {nm}: {auc(bs[s], VY[s]):.4f}", flush=True)
+
+class Back(nn.Module):
+    def __init__(self, w):
+        super().__init__()
+        def blk(i, o, s): return nn.Sequential(nn.Conv2d(i, o, 3, s, 1, bias=False), nn.BatchNorm2d(o), nn.ReLU(inplace=True))
+        self.f = nn.Sequential(blk(3, w, 1), blk(w, w, 2), blk(w, 2 * w, 1), blk(2 * w, 2 * w, 2), blk(2 * w, 4 * w, 1),
+                               blk(4 * w, 4 * w, 2), blk(4 * w, 8 * w, 1), blk(8 * w, 8 * w, 2))   # 128x64 -> 8x4
+    def forward(self, x): return self.f(x)
+class Pair(nn.Module):
+    def __init__(self, w):
+        super().__init__()
+        self.b = Back(w); c = 8 * w
+        self.h = nn.Sequential(nn.Conv2d(4 * c, 2 * c, 1), nn.BatchNorm2d(2 * c), nn.ReLU(inplace=True),
+                               nn.Conv2d(2 * c, c, 3, 1, 1), nn.BatchNorm2d(c), nn.ReLU(inplace=True), nn.AdaptiveMaxPool2d(1))
+        self.o = nn.Linear(c, 1)
+    def forward(self, a, b):
+        fa, fb = self.b(a), self.b(b)
+        z = torch.cat([fa + fb, (fa - fb).abs(), fa * fb, torch.maximum(fa, fb)], 1)
+        return self.o(self.h(z).flatten(1))[:, 0]
+net = Pair(args.width).to(dev)
+opt = torch.optim.AdamW(net.parameters(), lr=args.lr, weight_decay=2e-4)
+steps = args.epochs * math.ceil(args.pairs / args.bs)
+sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=steps, pct_start=0.1)
+Xg = torch.from_numpy(X).to(dev)    # uint8, resident on the GPU (2.5 GB)
+def batch_imgs(idx, aug):
+    x = Xg[torch.as_tensor(np.asarray(idx), device=dev)].permute(0, 3, 1, 2).float() / 255.0
+    if aug:
+        x = (x * torch.empty(len(idx), 1, 1, 1, device=dev).uniform_(0.7, 1.4) + torch.empty(len(idx), 1, 1, 1, device=dev).uniform_(-0.06, 0.06)).clamp(0, 1)
+        flip = torch.rand(len(idx), device=dev) < 0.5; x[flip] = x[flip].flip(3)
+    return x
+def evaluate():
+    net.eval(); out = []
+    with torch.no_grad():
+        for i in range(0, len(VY), 512):
+            out.append(net(batch_imgs(VA[i:i + 512], False), batch_imgs(VB[i:i + 512], False)).float().cpu().numpy())
+    net.train(); s = np.concatenate(out)
+    return {nm: round(auc(s[m], VY[m]), 4) for nm, m in (("day", ~VN), ("night", VN))}
+best = -1
+for ep in range(args.epochs):
+    A, B, Y = sample_pairs(args.pairs)
+    Yt = torch.from_numpy(Y).to(dev)
+    for i in range(0, len(Y), args.bs):
+        a = batch_imgs(A[i:i + args.bs], True); b = batch_imgs(B[i:i + args.bs], True)
+        if random.random() < 0.5: a, b = b, a
+        loss = F.binary_cross_entropy_with_logits(net(a, b), Yt[i:i + args.bs])
+        opt.zero_grad(); loss.backward(); opt.step(); sched.step()
+    res = evaluate(); score = res["day"] + res["night"]
+    tag = ""
+    if score > best:
+        best = score; tag = " new best"; torch.save(net.state_dict(), f"{args.out}/best.pt")
+    print(f"ep {ep} {time.time() - t0:.0f}s loss {loss.item():.4f} val AUC {res}{tag}", flush=True)
+net.load_state_dict(torch.load(f"{args.out}/best.pt")); net.eval().cpu()
+torch.onnx.export(net, (torch.zeros(1, 3, H, W), torch.zeros(1, 3, H, W)), f"{args.out}/pair.onnx", input_names=["a", "b"], output_names=["logit"], opset_version=17, dynamo=False)
+print("exported", flush=True)

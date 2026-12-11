@@ -1,0 +1,11 @@
+v223 (defaults)
+  dark   flights  152 men  238 | replay: missed    8 FA   3 =   11 mistakes {'no_object': 1, 'repeat': 2} | real flight: missed    7 FA   2 =    9
+  moon   flights  548 men  820 | replay: missed   37 FA  14 =   51 mistakes {'repeat': 10, 'no_object': 3, 'wrong_class': 1} | real flight: missed   37 FA  12 =   49
+  empty  flights  180 men    0 | replay: missed    0 FA   0 =    0 mistakes {} | real flight: missed    0 FA   0 =    0
+  ALL    flights  880 men 1058 | replay: missed   45 FA  17 =   62 mistakes {'repeat': 12, 'no_object': 4, 'wrong_class': 1} | real flight: missed   44 FA  14 =   58
+  missed men by their most frequent blocker: {'score': 17, 'taken:track': 10, 'held': 8, 'small': 5, 'fence': 3, 'taken:again': 2}
+  flights where the replay gives the real flight's result: 873 of 880
+
+real	0m29.025s
+user	2m16.092s
+sys	0m2.989s

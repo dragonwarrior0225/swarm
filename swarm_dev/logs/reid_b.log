@@ -1,0 +1,10 @@
+crops: train 20436 val 678 in 83s
+it 500 loss 2.523 110s  val {"day": {"auc": 0.852, "same": 911, "diff": 651, "diff_above_same95": 0.367}, "night": {"auc": 0.785, "same": 1825, "diff": 4316, "diff_above_same95": 0.235}}
+it 1000 loss 2.460 128s  val {"day": {"auc": 0.889, "same": 911, "diff": 651, "diff_above_same95": 0.521}, "night": {"auc": 0.793, "same": 1825, "diff": 4316, "diff_above_same95": 0.223}}
+it 1500 loss 2.402 145s  val {"day": {"auc": 0.907, "same": 911, "diff": 651, "diff_above_same95": 0.611}, "night": {"auc": 0.793, "same": 1825, "diff": 4316, "diff_above_same95": 0.242}}
+it 2000 loss 2.374 161s  val {"day": {"auc": 0.915, "same": 911, "diff": 651, "diff_above_same95": 0.618}, "night": {"auc": 0.795, "same": 1825, "diff": 4316, "diff_above_same95": 0.231}}
+it 2500 loss 2.075 178s  val {"day": {"auc": 0.915, "same": 911, "diff": 651, "diff_above_same95": 0.622}, "night": {"auc": 0.816, "same": 1825, "diff": 4316, "diff_above_same95": 0.309}}
+it 3000 loss 2.065 194s  val {"day": {"auc": 0.922, "same": 911, "diff": 651, "diff_above_same95": 0.633}, "night": {"auc": 0.812, "same": 1825, "diff": 4316, "diff_above_same95": 0.297}}
+/root/swarm_dev/reid.py:143: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(net, torch.zeros(1, 3, H, W), f"{args.out}/reid.onnx", input_names=["x"], output_names=["e"], opset_version=17, dynamo=False)
+exported

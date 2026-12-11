@@ -1,0 +1,10 @@
+crops: train 25116 val 678 in 158s
+it 500 loss 3.257 189s  val {"day": {"auc": 0.807, "same": 911, "diff": 651, "diff_above_same95": 0.112}, "night": {"auc": 0.764, "same": 1825, "diff": 4316, "diff_above_same95": 0.233}}
+it 1000 loss 2.873 215s  val {"day": {"auc": 0.868, "same": 911, "diff": 651, "diff_above_same95": 0.352}, "night": {"auc": 0.804, "same": 1825, "diff": 4316, "diff_above_same95": 0.284}}
+it 1500 loss 2.618 237s  val {"day": {"auc": 0.911, "same": 911, "diff": 651, "diff_above_same95": 0.565}, "night": {"auc": 0.803, "same": 1825, "diff": 4316, "diff_above_same95": 0.345}}
+it 2000 loss 3.299 263s  val {"day": {"auc": 0.882, "same": 911, "diff": 651, "diff_above_same95": 0.479}, "night": {"auc": 0.758, "same": 1825, "diff": 4316, "diff_above_same95": 0.216}}
+it 2500 loss 2.205 299s  val {"day": {"auc": 0.896, "same": 911, "diff": 651, "diff_above_same95": 0.567}, "night": {"auc": 0.802, "same": 1825, "diff": 4316, "diff_above_same95": 0.31}}
+it 3000 loss 2.301 338s  val {"day": {"auc": 0.91, "same": 911, "diff": 651, "diff_above_same95": 0.616}, "night": {"auc": 0.832, "same": 1825, "diff": 4316, "diff_above_same95": 0.389}}
+it 3500 loss 2.342 374s  val {"day": {"auc": 0.918, "same": 911, "diff": 651, "diff_above_same95": 0.575}, "night": {"auc": 0.812, "same": 1825, "diff": 4316, "diff_above_same95": 0.34}}
+it 4000 loss 2.425 409s  val {"day": {"auc": 0.909, "same": 911, "diff": 651, "diff_above_same95": 0.544}, "night": {"auc": 0.824, "same": 1825, "diff": 4316, "diff_above_same95": 0.354}}
+it 4500 loss 2.031 449s  val {"day": {"auc": 0.932, "same": 911, "diff": 651, "diff_above_same95": 0.657}, "night": {"auc": 0.811, "same": 1825, "diff": 4316, "diff_above_same95": 0.338}}

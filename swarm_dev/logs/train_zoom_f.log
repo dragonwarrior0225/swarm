@@ -1,0 +1,104 @@
+train 47970 (thief 17843, other 30127) val 1810 loaded in 306s on cuda
+start (init weights) th 0.4: {"day": {"gt": 161, "hit": 141, "fp": 23, "badbox": 5, "frames": 1024, "recall": 0.876}, "night": {"gt": 96, "hit": 88, "fp": 13, "badbox": 3, "frames": 786, "recall": 0.917}} score 185.0
+it 500 loss [0.894 0.389 0.474] 194s
+   th 0.3: day rec 0.882 (142/161) badbox 9 fp 41/1024 night rec 0.906 (87/96) badbox 6 fp 20/786
+   th 0.4: day rec 0.87 (140/161) badbox 6 fp 24/1024 night rec 0.885 (85/96) badbox 2 fp 12/786
+   th 0.5: day rec 0.807 (130/161) badbox 4 fp 20/1024 night rec 0.854 (82/96) badbox 2 fp 9/786
+   th 0.6: day rec 0.72 (116/161) badbox 2 fp 15/1024 night rec 0.812 (78/96) badbox 1 fp 7/786
+   th 0.7: day rec 0.571 (92/161) badbox 0 fp 12/1024 night rec 0.729 (70/96) badbox 0 fp 4/786
+it 1000 loss [0.903 0.387 0.474] 499s
+   th 0.3: day rec 0.863 (139/161) badbox 11 fp 26/1024 night rec 0.927 (89/96) badbox 3 fp 24/786
+   th 0.4: day rec 0.832 (134/161) badbox 5 fp 21/1024 night rec 0.927 (89/96) badbox 2 fp 15/786
+   th 0.5: day rec 0.807 (130/161) badbox 2 fp 17/1024 night rec 0.844 (81/96) badbox 0 fp 11/786
+   th 0.6: day rec 0.665 (107/161) badbox 1 fp 15/1024 night rec 0.76 (73/96) badbox 0 fp 7/786
+   th 0.7: day rec 0.491 (79/161) badbox 0 fp 10/1024 night rec 0.635 (61/96) badbox 0 fp 2/786
+it 1500 loss [0.89  0.385 0.473] 819s
+   th 0.3: day rec 0.888 (143/161) badbox 8 fp 36/1024 night rec 0.927 (89/96) badbox 4 fp 21/786
+   th 0.4: day rec 0.857 (138/161) badbox 8 fp 23/1024 night rec 0.917 (88/96) badbox 2 fp 15/786
+   th 0.5: day rec 0.839 (135/161) badbox 5 fp 18/1024 night rec 0.906 (87/96) badbox 2 fp 10/786
+   th 0.6: day rec 0.758 (122/161) badbox 3 fp 16/1024 night rec 0.833 (80/96) badbox 1 fp 9/786
+   th 0.7: day rec 0.634 (102/161) badbox 1 fp 12/1024 night rec 0.771 (74/96) badbox 0 fp 5/786
+it 2000 loss [0.844 0.37  0.474] 1219s
+   th 0.3: day rec 0.857 (138/161) badbox 11 fp 27/1024 night rec 0.938 (90/96) badbox 5 fp 21/786
+   th 0.4: day rec 0.839 (135/161) badbox 8 fp 22/1024 night rec 0.938 (90/96) badbox 1 fp 15/786
+   th 0.5: day rec 0.826 (133/161) badbox 4 fp 18/1024 night rec 0.885 (85/96) badbox 0 fp 11/786
+   th 0.6: day rec 0.745 (120/161) badbox 2 fp 12/1024 night rec 0.823 (79/96) badbox 0 fp 5/786
+   th 0.7: day rec 0.565 (91/161) badbox 0 fp 8/1024 night rec 0.729 (70/96) badbox 0 fp 2/786
+it 2500 loss [0.829 0.367 0.47 ] 1569s
+   th 0.3: day rec 0.851 (137/161) badbox 13 fp 44/1024 night rec 0.927 (89/96) badbox 6 fp 28/786
+   th 0.4: day rec 0.839 (135/161) badbox 8 fp 27/1024 night rec 0.927 (89/96) badbox 3 fp 19/786
+   th 0.5: day rec 0.807 (130/161) badbox 6 fp 23/1024 night rec 0.917 (88/96) badbox 2 fp 16/786
+   th 0.6: day rec 0.764 (123/161) badbox 3 fp 18/1024 night rec 0.865 (83/96) badbox 1 fp 9/786
+   th 0.7: day rec 0.708 (114/161) badbox 2 fp 14/1024 night rec 0.792 (76/96) badbox 1 fp 5/786
+it 3000 loss [0.792 0.365 0.47 ] 1936s
+   th 0.3: day rec 0.882 (142/161) badbox 9 fp 27/1024 night rec 0.938 (90/96) badbox 4 fp 18/786
+   th 0.4: day rec 0.851 (137/161) badbox 8 fp 22/1024 night rec 0.917 (88/96) badbox 2 fp 12/786
+   th 0.5: day rec 0.832 (134/161) badbox 4 fp 16/1024 night rec 0.875 (84/96) badbox 2 fp 9/786
+   th 0.6: day rec 0.733 (118/161) badbox 3 fp 11/1024 night rec 0.823 (79/96) badbox 1 fp 7/786
+   th 0.7: day rec 0.584 (94/161) badbox 2 fp 10/1024 night rec 0.771 (74/96) badbox 0 fp 6/786
+it 3500 loss [0.785 0.347 0.47 ] 2284s
+   th 0.3: day rec 0.882 (142/161) badbox 14 fp 40/1024 night rec 0.938 (90/96) badbox 5 fp 32/786
+   th 0.4: day rec 0.87 (140/161) badbox 11 fp 28/1024 night rec 0.938 (90/96) badbox 3 fp 20/786
+   th 0.5: day rec 0.851 (137/161) badbox 9 fp 23/1024 night rec 0.917 (88/96) badbox 2 fp 16/786
+   th 0.6: day rec 0.82 (132/161) badbox 6 fp 19/1024 night rec 0.885 (85/96) badbox 1 fp 10/786
+   th 0.7: day rec 0.733 (118/161) badbox 3 fp 15/1024 night rec 0.823 (79/96) badbox 0 fp 8/786
+it 4000 loss [0.763 0.349 0.467] 2523s
+   th 0.3: day rec 0.863 (139/161) badbox 10 fp 25/1024 night rec 0.917 (88/96) badbox 4 fp 20/786
+   th 0.4: day rec 0.839 (135/161) badbox 7 fp 23/1024 night rec 0.885 (85/96) badbox 2 fp 15/786
+   th 0.5: day rec 0.801 (129/161) badbox 5 fp 20/1024 night rec 0.833 (80/96) badbox 2 fp 11/786
+   th 0.6: day rec 0.708 (114/161) badbox 2 fp 17/1024 night rec 0.802 (77/96) badbox 0 fp 8/786
+   th 0.7: day rec 0.615 (99/161) badbox 0 fp 12/1024 night rec 0.698 (67/96) badbox 0 fp 5/786
+it 4500 loss [0.747 0.341 0.467] 2790s
+   th 0.3: day rec 0.882 (142/161) badbox 8 fp 28/1024 night rec 0.938 (90/96) badbox 3 fp 19/786
+   th 0.4: day rec 0.87 (140/161) badbox 6 fp 21/1024 night rec 0.927 (89/96) badbox 2 fp 17/786
+   th 0.5: day rec 0.863 (139/161) badbox 5 fp 19/1024 night rec 0.917 (88/96) badbox 2 fp 13/786
+   th 0.6: day rec 0.82 (132/161) badbox 2 fp 16/1024 night rec 0.885 (85/96) badbox 1 fp 9/786
+   th 0.7: day rec 0.689 (111/161) badbox 1 fp 10/1024 night rec 0.823 (79/96) badbox 0 fp 8/786
+it 5000 loss [0.72  0.335 0.464] 3163s
+   th 0.3: day rec 0.888 (143/161) badbox 10 fp 31/1024 night rec 0.938 (90/96) badbox 3 fp 19/786
+   th 0.4: day rec 0.882 (142/161) badbox 7 fp 22/1024 night rec 0.917 (88/96) badbox 2 fp 14/786
+   th 0.5: day rec 0.863 (139/161) badbox 7 fp 20/1024 night rec 0.917 (88/96) badbox 1 fp 11/786
+   th 0.6: day rec 0.795 (128/161) badbox 3 fp 16/1024 night rec 0.844 (81/96) badbox 0 fp 9/786
+   th 0.7: day rec 0.702 (113/161) badbox 2 fp 13/1024 night rec 0.792 (76/96) badbox 0 fp 7/786
+it 5500 loss [0.707 0.323 0.465] 3596s
+   th 0.3: day rec 0.901 (145/161) badbox 11 fp 32/1024 night rec 0.958 (92/96) badbox 3 fp 23/786
+   th 0.4: day rec 0.901 (145/161) badbox 7 fp 22/1024 night rec 0.948 (91/96) badbox 3 fp 16/786
+   th 0.5: day rec 0.87 (140/161) badbox 5 fp 21/1024 night rec 0.927 (89/96) badbox 2 fp 14/786
+   th 0.6: day rec 0.826 (133/161) badbox 2 fp 17/1024 night rec 0.896 (86/96) badbox 2 fp 10/786
+   th 0.7: day rec 0.745 (120/161) badbox 1 fp 15/1024 night rec 0.844 (81/96) badbox 1 fp 8/786
+   new best 188.0
+it 6000 loss [0.706 0.332 0.461] 4014s
+   th 0.3: day rec 0.901 (145/161) badbox 10 fp 38/1024 night rec 0.948 (91/96) badbox 3 fp 24/786
+   th 0.4: day rec 0.888 (143/161) badbox 6 fp 25/1024 night rec 0.938 (90/96) badbox 3 fp 17/786
+   th 0.5: day rec 0.876 (141/161) badbox 5 fp 20/1024 night rec 0.938 (90/96) badbox 2 fp 13/786
+   th 0.6: day rec 0.832 (134/161) badbox 4 fp 17/1024 night rec 0.896 (86/96) badbox 2 fp 11/786
+   th 0.7: day rec 0.745 (120/161) badbox 1 fp 14/1024 night rec 0.833 (80/96) badbox 2 fp 8/786
+it 6500 loss [0.684 0.322 0.462] 4421s
+   th 0.3: day rec 0.901 (145/161) badbox 8 fp 36/1024 night rec 0.948 (91/96) badbox 3 fp 20/786
+   th 0.4: day rec 0.888 (143/161) badbox 6 fp 22/1024 night rec 0.938 (90/96) badbox 3 fp 15/786
+   th 0.5: day rec 0.87 (140/161) badbox 5 fp 20/1024 night rec 0.927 (89/96) badbox 2 fp 12/786
+   th 0.6: day rec 0.82 (132/161) badbox 3 fp 17/1024 night rec 0.906 (87/96) badbox 2 fp 11/786
+   th 0.7: day rec 0.758 (122/161) badbox 1 fp 13/1024 night rec 0.833 (80/96) badbox 2 fp 8/786
+it 7000 loss [0.677 0.324 0.46 ] 4677s
+   th 0.3: day rec 0.907 (146/161) badbox 7 fp 32/1024 night rec 0.958 (92/96) badbox 3 fp 21/786
+   th 0.4: day rec 0.907 (146/161) badbox 5 fp 22/1024 night rec 0.938 (90/96) badbox 3 fp 16/786
+   th 0.5: day rec 0.87 (140/161) badbox 5 fp 20/1024 night rec 0.927 (89/96) badbox 3 fp 12/786
+   th 0.6: day rec 0.845 (136/161) badbox 2 fp 17/1024 night rec 0.917 (88/96) badbox 1 fp 9/786
+   th 0.7: day rec 0.764 (123/161) badbox 1 fp 11/1024 night rec 0.844 (81/96) badbox 0 fp 8/786
+   new best 190.0
+it 7500 loss [0.676 0.319 0.462] 4892s
+   th 0.3: day rec 0.907 (146/161) badbox 7 fp 32/1024 night rec 0.958 (92/96) badbox 4 fp 22/786
+   th 0.4: day rec 0.907 (146/161) badbox 5 fp 22/1024 night rec 0.927 (89/96) badbox 4 fp 14/786
+   th 0.5: day rec 0.876 (141/161) badbox 5 fp 20/1024 night rec 0.917 (88/96) badbox 3 fp 12/786
+   th 0.6: day rec 0.857 (138/161) badbox 2 fp 17/1024 night rec 0.906 (87/96) badbox 2 fp 10/786
+   th 0.7: day rec 0.764 (123/161) badbox 1 fp 13/1024 night rec 0.833 (80/96) badbox 2 fp 8/786
+it 8000 loss [0.671 0.322 0.463] 5102s
+   th 0.3: day rec 0.907 (146/161) badbox 7 fp 32/1024 night rec 0.979 (94/96) badbox 2 fp 22/786
+   th 0.4: day rec 0.907 (146/161) badbox 5 fp 22/1024 night rec 0.948 (91/96) badbox 2 fp 15/786
+   th 0.5: day rec 0.876 (141/161) badbox 5 fp 20/1024 night rec 0.938 (90/96) badbox 1 fp 12/786
+   th 0.6: day rec 0.857 (138/161) badbox 2 fp 17/1024 night rec 0.917 (88/96) badbox 1 fp 11/786
+   th 0.7: day rec 0.783 (126/161) badbox 1 fp 14/1024 night rec 0.844 (81/96) badbox 1 fp 8/786
+   new best 193.0
+/root/swarm_dev/train_gpu.py:239: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/zoom_f/model.onnx best score 193

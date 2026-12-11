@@ -1,0 +1,702 @@
+"""Swarm Sentinel agent: a full patrol that looks ahead with the thermal camera and reports the people it finds.
+
+Flight: lanes 25 m apart, planned from the fence in the site map, flown facing the direction of travel at about
+17 m over the ground. The gimbal looks 45 degrees down, so each frame sees a band from about 12 m to 34 m ahead,
+and colour and thermal frames alternate: colour for the coverage under and around the lane, thermal to find people
+by day and by night. The ground under the drone is estimated from the laser points measured ahead of it.
+
+Confirmation: a candidate is never reported from the wide frame. The agent zooms on it (3x by day, 7x with night
+vision at night) and a third network, model_zoom.onnx, must find a person at the centre of the close-up; the report is
+then boxed on the zoom image, where the person is large and his box is tight.
+
+Detection: two small CenterNet-style networks find people, dogs, vehicles and birds: model_night.onnx in thermal
+frames at night, model_day.onnx in colour frames by day (by day a thief is barely visible in thermal). Day or night is
+read on the climb out: the ground sensor reaches 16 m by day but only 8 m at night.
+Each person detection is placed on the ground through the camera's geometry and joined to a track. A track is
+reported once it has been seen in at least two frames with a confident score, stands inside the fence, and is not
+within reach of a man already reported, so a man is never reported twice.
+"""
+
+import math
+import os
+
+import numpy as np
+
+ACTION_DIM = 24
+MAX_HORIZONTAL_MPS = 5.0
+CRUISE_HEIGHT_M = 17.0
+LANE_SPACING_M = 25.0
+TILT_DEG = float(os.environ.get("SP_DTILT", -45.0))          # by day, and on the climb
+NIGHT_TILT_DEG = float(os.environ.get("SP_NTILT", -45.0))    # at night: thermal sees people far off
+FENCE_INSET_M = 4.0
+LEG_MARGIN_M = 1.5
+CORNER_STEP_M = 3.0
+SAMPLE_M = 1.0
+WAYPOINT_M = 2.0
+BRAKE_MPS2 = 1.5
+HOME_MARGIN_S = 30.0
+# the patrol lasts 390 s and the first sweep ends near 240 s; thieves keep arriving until 236 s, so the time left goes
+# on a second sweep across the first one's lanes, cut short by the trip home
+SECOND_PASS = os.environ.get("SP_SECOND", "1") == "1"
+MAX_PASSES = int(os.environ.get("SP_PASSES", "8"))           # sweeps flown in all, while time allows
+SECOND_MIN_S = float(os.environ.get("SP_SECMIN", 15.0))                                     # not worth starting with less flying time than this
+TURN_GAIN = 2.0
+GROUND_PCT = 30.0
+
+# detection and reporting
+CLASSES = ("person", "dog", "vehicle", "bird")
+STRIDE = 4
+DET_THRESH = float(os.environ.get("SP_DET", 0.25))      # a candidate
+# a report needs this score in the frame it is made on, and this mean over the track: (night, day)
+REPORT_SCORE = (float(os.environ.get("SP_REP_N", 0.5)), float(os.environ.get("SP_REP_D", 0.5)))
+TRACK_SCORE = (float(os.environ.get("SP_TRK_N", 0.4)), float(os.environ.get("SP_TRK_D", 0.45)))
+# by day the wide lens sees far up the frame, where a detection lands 10-40 m off on the ground: use only the
+# lower part of the frame, where it lands within a few metres
+DAY_MIN_V = float(os.environ.get("SP_MINV", 0.33))
+DAY_GROUND_M = 10.0                                      # a ground reading this far (and in range) means daylight
+DECIDE_HEIGHT_M = 15.0                                   # climbed this high without one: night
+MIN_HITS = int(os.environ.get("SP_HITS", 2))
+GATE_M = 3.5                                             # a detection joins a track this close
+REPORTED_GATE_M = 5.0                                    # no new report this close to a man already reported
+FENCE_SLACK_M = 2.0                                      # a man placed this far outside the fence may still be inside
+MAX_REPORTS = 20
+MAX_REPORT_HAG_M = float(os.environ.get("SP_HAG", 21.0))   # the rules void a report from a frame above 24 m
+MIN_REPORT_HAG_M = 12.0                                    # below this at cruise, the ground estimate has failed
+THERMAL_VFOV_DEG = 2.0 * math.degrees(math.atan(math.tan(math.radians(22.5)) * 512 / math.hypot(640, 512)))
+COLOUR_VFOV_DEG = 2.0 * math.degrees(math.atan(math.tan(math.radians(41.0)) * 480 / math.hypot(640, 480)))
+
+POSITION, HEADING, HEIGHT, TILT, TIME_LEFT = slice(0, 2), 3, 7, 8, 9
+LASER_PT, LASER_STATUS, GROUND, PHASE, FEED, FRAME_AGE = slice(15, 18), 18, 19, 23, 24, 25
+LASER_NORMAL, OUT_OF_RANGE_M = 0, 60.0
+DOCKED, FLYING = 0, 2
+GIMBAL, THERMAL, NIGHT_MODE = 4, 5, 6
+REPORT, REPORT_CLASS, REPORT_IMAGE, REPORT_BOX = 14, 15, 16, slice(17, 21)
+NIGHT_VISION, ZOOM, ZOOM_LENS, ZOOM_BOX = 7, 8, 9, slice(10, 14)
+ZOOM_LENS_STATE, ZOOM_AGE, ZOOMS_LEFT = 28, 29, 30
+CAND_SCORE = float(os.environ.get("SP_CAND", 0.35))     # a wide detection this strong is worth a zoom
+ZOOM_SCORE = float(os.environ.get("SP_ZOOM", 0.6))      # the zoom network's score that confirms a person by day
+NIGHT_ZOOM_SCORE = float(os.environ.get("SP_NZOOM", 0.70))  # ... and at night (valid night reports scored 0.71-0.97)
+# two close-ups of one track that each half agree confirm him: (each at least, mean by day, mean at night)
+FUSE = os.environ.get("SP_FUSE", "1") == "1"
+FUSE_EACH, FUSE_MEAN = 0.45, (0.62, 0.55)
+FUSE_APART_DECISIONS = 20                                # the two close-ups at least 2 s apart
+FUSE_INSIDE_M = 1.5                                      # ... of a man this far inside the fence
+DOG_VETO = 0.5                                           # a close-up of the track that saw a dog this sure
+REZOOM_SCORE = 0.40                                      # a track whose best close-up scored this earns more looks
+MAX_ZOOMS_SURE = int(os.environ.get("SP_ZPT2", 4))
+REZOOM_DECISIONS = 30                                    # at least 3 s between looks at one track
+DOCK_EXCLUDE_M = float(os.environ.get("SP_DOCKX", 7.0))  # thieves stay 8 m from the dock, dogs 6 m
+# the same man again: a lone reported man is held in a disc that grows at his speed since he was last seen
+SPEED_DISC = os.environ.get("SP_SDISC", "1") == "1"
+WALK_MPS, RUN_MPS, RUNNER_MPS = 1.8, 6.0, 2.5
+SPEED_DISC_MAX_S, SPEED_DISC_MAX_SHARE = 90.0, 0.6
+# a man seen in the same wide frame as a reported man, this far from him, is another man
+COVIS = os.environ.get("SP_COVIS", "1") == "1"
+COVIS_M, COVIS_SCORE = float(os.environ.get("SP_COVIS_M", 6.0)), 0.5
+MAX_ZOOMS_PER_TRACK = int(os.environ.get("SP_ZPT", 2))
+ZOOM_WAIT_DECISIONS = 8                                  # a close-up not back after this many decisions is lost
+# a thief walks or runs off between passes: a second report this near an earlier one is far likelier to be the same
+# man again than a second thief (24 seeds: all 14 repeats lay within 35 m, 3 of 7 second thieves did)
+REPEAT_GATE_M = float(os.environ.get("SP_REPEAT", 35.0))
+CENTRE_SHARE = 0.25                                      # a confirmed person stands this near the zoom's centre
+TAKE_OFF, RETURN_HOME = 21, 22
+
+
+# ------------------------------------------------------------------------------------------------ route planning
+
+def _inside(fence, points):
+    a, b = fence, np.roll(fence, -1, axis=0)
+    x, y = points[:, :1], points[:, 1:]
+    with np.errstate(divide="ignore", invalid="ignore"):
+        cross = ((a[:, 1] > y) != (b[:, 1] > y)) & (x < a[:, 0] + (y - a[:, 1]) * (b[:, 0] - a[:, 0]) / (b[:, 1] - a[:, 1]))
+    return cross.sum(axis=1) % 2 == 1
+
+
+def _edge_distance(fence, points):
+    a = fence
+    ab = np.roll(fence, -1, axis=0) - a
+    rel = points[:, None, :] - a[None, :, :]
+    t = np.clip((rel * ab).sum(axis=2) / (ab * ab).sum(axis=1), 0.0, 1.0)
+    return np.min(np.linalg.norm(rel - t[..., None] * ab, axis=2), axis=1)
+
+
+def _clear(fence, points, margin):
+    return _inside(fence, points) & (_edge_distance(fence, points) >= margin)
+
+
+def _lanes(fence, heading_deg):
+    h = math.radians(heading_deg)
+    along, across = np.array([math.sin(h), math.cos(h)]), np.array([math.cos(h), -math.sin(h)])
+    lo, hi = (fence @ along).min(), (fence @ along).max()
+    t = np.arange(lo, hi + SAMPLE_M, SAMPLE_M)
+    low, high = (fence @ across).min(), (fence @ across).max()
+    count = max(1, math.ceil((high - low) / LANE_SPACING_M))
+    waypoints = []
+    for k, c in enumerate(low + (np.arange(count) + 0.5) * (high - low) / count):
+        points = c * across + t[:, None] * along
+        keep = np.concatenate([[False], _clear(fence, points, FENCE_INSET_M), [False]])
+        starts, ends = np.flatnonzero(keep[1:] & ~keep[:-1]), np.flatnonzero(~keep[1:] & keep[:-1]) - 1
+        runs = [(points[s], points[e]) for s, e in zip(starts, ends) if e > s]
+        if k % 2:
+            runs = [(e, s) for s, e in reversed(runs)]
+        waypoints += [p for run in runs for p in run]
+    return np.array(waypoints).reshape(-1, 2)
+
+
+def _line_clear(fence, a, b):
+    a, b = np.asarray(a, dtype=np.float64), np.asarray(b, dtype=np.float64)
+    n = max(2, int(np.hypot(*(b - a)) / SAMPLE_M) + 1)
+    return bool(np.all(_clear(fence, np.linspace(a, b, n), LEG_MARGIN_M)))
+
+
+def _legs_clear(fence, route):
+    path = np.vstack([[0.0, 0.0], route])
+    return all(_line_clear(fence, a, b) for a, b in zip(path[:-1], path[1:]))
+
+
+def _shortest(routes):
+    return min(routes, key=lambda r: float(np.hypot(*np.diff(np.vstack([[0.0, 0.0], r]), axis=0).T).sum()),
+               default=np.zeros((0, 2)))
+
+
+def _inner_corners(fence):
+    steps = CORNER_STEP_M * np.array([[math.cos(k * math.pi / 4), math.sin(k * math.pi / 4)] for k in range(8)])
+    corners = []
+    for corner in fence:
+        tries = corner + steps
+        tries = tries[_clear(fence, tries, LEG_MARGIN_M)]
+        if len(tries):
+            corners.append(tries[np.argmax(_edge_distance(fence, tries))])
+    return corners
+
+
+def _way_round(a, b, corners, clear):
+    nodes = [a, b, *corners]
+    best, came, done = {0: 0.0}, {}, set()
+    while True:
+        waiting = [i for i in best if i not in done]
+        if not waiting:
+            return None
+        i = min(waiting, key=best.get)
+        if i == 1:
+            chain = []
+            while i:
+                chain.append(nodes[i])
+                i = came[i]
+            return chain[::-1]
+        done.add(i)
+        for j in range(1, len(nodes)):
+            length = best[i] + float(np.hypot(*(nodes[j] - nodes[i])))
+            if j not in done and length < best.get(j, math.inf) and clear(nodes[i], nodes[j]):
+                best[j], came[j] = length, i
+
+
+def _joined(route, corners, clear):
+    path, here = [], np.zeros(2)
+    for point in route:
+        if not clear(here, point):
+            way = _way_round(here, point, corners, clear)
+            if way is None:
+                return None
+            path += way[:-1]
+        path.append(point)
+        here = point
+    return np.array(path)
+
+
+def plan_route(fence):
+    """The shortest lane sweep over twelve headings from the dock, going round the fence's bends where it must."""
+    sweeps = [route for heading in range(0, 180, 15) for lanes in [_lanes(fence, heading)]
+              for route in (lanes, lanes[::-1]) if len(route)]
+    best = _shortest([route for route in sweeps if _legs_clear(fence, route)])
+    if len(best):
+        return best
+    corners, known = _inner_corners(fence), {}
+
+    def clear(a, b):
+        key = (*np.round(a, 3), *np.round(b, 3))
+        if key not in known:
+            known[key] = _line_clear(fence, a, b)
+        return known[key]
+
+    return _shortest([way for way in (_joined(route, corners, clear) for route in sweeps) if way is not None])
+
+
+# ------------------------------------------------------------------------------------------------ terrain
+
+class Terrain:
+    """Ground heights above the dock from the laser points met ahead, read back when the drone flies over them."""
+
+    def __init__(self):
+        self.pts = np.zeros((0, 3))
+        self.last = 0.0
+
+    def add(self, p):
+        self.pts = np.vstack([self.pts, p[None]])[-400:]
+
+    def at(self, xy, radius=6.0, reach=25.0, update=True):
+        """The lower of a low share of the readings close by and a plane fitted to those around."""
+        if not len(self.pts):
+            return self.last
+        d = np.hypot(*(self.pts[:, :2] - xy).T)
+        guesses = []
+        near = d < radius
+        if near.sum() >= 2:
+            guesses.append(float(np.percentile(self.pts[near, 2], GROUND_PCT)))
+        around = d < reach
+        if around.sum() >= 5:
+            p = self.pts[around]
+            w = np.exp(-d[around] / 10.0)
+            A = np.column_stack([np.ones(len(p)), p[:, 0] - xy[0], p[:, 1] - xy[1]]) * w[:, None]
+            coef, *_ = np.linalg.lstsq(A, p[:, 2] * w, rcond=None)
+            guesses.append(float(coef[0]))
+        value = min(guesses) if guesses else self.last
+        if update:
+            self.last = value
+        return value
+
+
+# ------------------------------------------------------------------------------------------------ detection
+
+class Detector:
+    """The ONNX detector, or nothing when the model or onnxruntime is missing."""
+
+    def __init__(self, name):
+        self.session = None
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), name)
+        try:
+            import onnxruntime as ort
+            so = ort.SessionOptions()
+            so.intra_op_num_threads = 2
+            so.inter_op_num_threads = 1
+            self.session = ort.InferenceSession(path, so, providers=["CPUExecutionProvider"])
+        except Exception:  # noqa: BLE001 - a patrol without the detector still flies and searches
+            self.session = None
+
+    def __call__(self, image):
+        """Detections in one frame: (class, score, left, top, right, bottom) in pixels."""
+        if self.session is None:
+            return []
+        x = np.ascontiguousarray(np.asarray(image, dtype=np.float32).transpose(2, 0, 1)[None])
+        out = self.session.run(None, {"x": x})[0][0]
+        return decode(out)
+
+
+def decode(out, n_cls=len(CLASSES), thresh=DET_THRESH, topk=20):
+    hm = 1.0 / (1.0 + np.exp(-out[:n_cls]))
+    pad = np.pad(hm, ((0, 0), (1, 1), (1, 1)))
+    mx = np.max(np.stack([pad[:, dy:dy + hm.shape[1], dx:dx + hm.shape[2]] for dy in range(3) for dx in range(3)]), 0)
+    cs, ys, xs = np.nonzero((hm == mx) & (hm >= thresh))
+    sc = hm[cs, ys, xs]
+    res = []
+    for i in np.argsort(-sc)[:topk]:
+        c, y, x = cs[i], ys[i], xs[i]
+        bw, bh = math.exp(out[n_cls, y, x]), math.exp(out[n_cls + 1, y, x])
+        ox, oy = 1 / (1 + math.exp(-out[n_cls + 2, y, x])), 1 / (1 + math.exp(-out[n_cls + 3, y, x]))
+        cx, cy = (x + ox) * STRIDE, (y + oy) * STRIDE
+        res.append((int(c), float(sc[i]), cx - bw / 2, cy - bh / 2, cx + bw / 2, cy + bh / 2))
+    return res
+
+
+def _iou(a, b):
+    w = max(0.0, min(a[2], b[2]) - max(a[0], b[0]))
+    h = max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+    s = w * h
+    u = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - s
+    return s / u if u > 0 else 0.0
+
+
+def ground_point(state, u, v, width, height, vfov_deg, terrain):
+    """Where the ray through pixel (u, v) of the frame meets the ground, east and north from the dock."""
+    h = math.radians(float(state[HEADING]))
+    t = math.radians(float(state[TILT]))
+    fwd = np.array([math.sin(h) * math.cos(t), math.cos(h) * math.cos(t), math.sin(t)])
+    up = np.array([-math.sin(h) * math.sin(t), -math.cos(h) * math.sin(t), math.cos(t)])
+    right = np.cross(fwd, up)
+    f = (height / 2.0) / math.tan(math.radians(vfov_deg) / 2.0)
+    ray = fwd + ((u - width / 2.0) / f) * right - ((v - height / 2.0) / f) * up
+    eye = np.array([state[0], state[1], state[HEIGHT]], dtype=float)
+    if ray[2] > -1e-3:
+        return None
+    z = terrain.at(eye[:2], update=False)
+    for _ in range(3):
+        k = (z - eye[2]) / ray[2]
+        xy = eye[:2] + k * ray[:2]
+        z = terrain.at(xy, update=False)
+    return xy
+
+
+# ------------------------------------------------------------------------------------------------ controller
+
+class DroneFlightController:
+    def __init__(self):
+        self.detectors = (Detector("model_night.onnx"), Detector("model_day.onnx"))
+        self.zoom_net = Detector("model_zoom.onnx")
+        for net, shape in ((self.detectors[0], (512, 640, 1)), (self.detectors[1], (480, 640, 3)),
+                           (self.zoom_net, (480, 640, 3))):
+            try:
+                net(np.zeros(shape, dtype=np.float32))     # the first run of a session is slow: not in a patrol
+            except Exception:  # noqa: BLE001
+                pass
+        self.reset()
+
+    def reset(self):
+        self.fence = None
+        self.route = None
+        self.waypoint = 0
+        self.homing = False
+        self.second = 0
+        self.terrain = Terrain()
+        self.held = np.zeros(ACTION_DIM, dtype=np.float32)
+        self.n = 0
+        self.last_age = None
+        self.frame_id = 0
+        self.tracks = []          # dict(xy, hits, score_sum, last_frame, reported)
+        self.pending = []         # reports for the frame on screen: (frame_id, box)
+        self.reports = 0
+        self.log = []
+        self.day = None           # None until the climb out decides it
+        self.max_ground = 0.0
+        self.report_info = []     # features of each report made, for development
+        self.zoom_log = []        # every close-up read, for development
+        self.zooms_left = 80
+        self.zoom_req = None      # (track, cx, cy) to ask for on this decision
+        self.zoom_wait = None     # (track, decision asked)
+        self.last_zoom_age = None
+        self.report_req = None    # (track, box on the zoom image)
+        self.last_zoom_lens = 0.0
+        self.last_key = None      # the state the last action answered: a retried decision gets the same answer
+        self.last_action = None
+        self.park_area = None
+
+    # -------------------------------------------------------------- main loop
+
+    def act(self, observation):
+        try:
+            key = np.asarray(observation["state"]).tobytes()
+        except Exception:  # noqa: BLE001
+            key = None
+        if key is not None and key == self.last_key and self.last_action is not None:
+            return self.last_action.copy()
+        try:
+            action = self._act(observation)
+        except Exception:  # noqa: BLE001 - never crash a patrol: keep flying as before, press nothing new
+            action = self.held.copy() if self.held is not None else np.zeros(ACTION_DIM, dtype=np.float32)
+            action[[ZOOM, REPORT, TAKE_OFF, RETURN_HOME]] = 0.0
+            action = np.nan_to_num(action).astype(np.float32)
+            self.held = action
+        self.last_key, self.last_action = key, action.copy()
+        return action
+
+    def _act(self, observation):
+        state = np.asarray(observation["state"], dtype=np.float64)
+        if self.route is None:
+            self.route = self._read_route(observation.get("site_map"))
+        action = np.zeros(ACTION_DIM, dtype=np.float32)
+        action[GIMBAL] = (NIGHT_TILT_DEG if self.day is False else TILT_DEG) / 90.0
+        action[NIGHT_MODE] = 1.0
+        action[NIGHT_VISION] = 1.0 if self.day is False else 0.0   # lights the 7x close-ups at night
+        # by day colour only (it finds and covers); at night thermal finds and colour (night mode) covers
+        action[THERMAL] = 0.0 if self.day else (1.0 if (self.day is None or (self.n // 5) % 2) else 0.0)
+        self.n += 1
+        if int(round(state[LASER_STATUS])) == LASER_NORMAL:
+            self.terrain.add(state[LASER_PT])
+        phase = int(round(state[PHASE]))
+        self._daylight(state, phase)
+        self._look(observation, state, phase)
+        self._zoom_back(observation, state)
+        if phase == DOCKED:
+            self._press(action, TAKE_OFF)
+        elif phase == FLYING:
+            self._fly(state, action)
+        self._buttons(action)
+        self.held = action
+        return action
+
+    # -------------------------------------------------------------- perception
+
+    def _daylight(self, state, phase):
+        if self.day is not None:
+            return
+        g = float(state[GROUND])
+        if g < OUT_OF_RANGE_M - 1.0:
+            self.max_ground = max(self.max_ground, g)
+        if self.max_ground > DAY_GROUND_M:
+            self.day = True
+        elif phase >= FLYING or float(state[HEIGHT]) > DECIDE_HEIGHT_M:
+            self.day = False
+
+    def _look(self, observation, state, phase):
+        age = float(state[FRAME_AGE])
+        new = self.last_age is None or age < self.last_age - 1e-6
+        self.last_age = age
+        if not new:
+            return
+        self.frame_id += 1
+        for _fid, _box, idx in self.pending:
+            # a report whose frame has gone was never made: the man is still to report
+            self.tracks[idx]["reported"] = False
+        self.pending = []
+        if phase < 1 or self.day is None or int(round(state[FEED])) != (0 if self.day else 1):
+            return
+        image = observation["rgb"] if self.day else observation["thermal"]
+        vfov = COLOUR_VFOV_DEG if self.day else THERMAL_VFOV_DEG
+        dets = [d for d in self.detectors[int(self.day)](image) if d[0] == 0]
+        # one man gives one detection: drop a weaker box overlapping a stronger one
+        kept = []
+        for d in dets:
+            if self.day and (d[3] + d[5]) / 2.0 < DAY_MIN_V * image.shape[0]:
+                continue
+            if all(_iou(d[2:], k[2:]) < 0.2 for k in kept):
+                kept.append(d)
+        height, width = image.shape[:2]
+        hag = float(state[HEIGHT]) - self.terrain.at(np.asarray(state[POSITION], dtype=float), update=False)
+        used = set()
+        placed = []
+        for d in kept:
+            xy = ground_point(state, (d[2] + d[4]) / 2.0, (d[3] + d[5]) / 2.0, width, height, vfov, self.terrain)
+            if xy is not None:
+                placed.append((d, xy))
+        # every detection-track pair inside its gate, nearest first, so a far detection never takes a near man's track
+        pairs = []
+        for j, (_d, xy) in enumerate(placed):
+            for i, tr in enumerate(self.tracks):
+                dist = float(np.hypot(*(tr["xy"] - xy)))
+                gate = GATE_M + 1.5 * min(4.0, (self.frame_id - tr["last_frame"]) * 0.5)
+                if tr["reported"]:
+                    gate = GATE_M                        # a reported man never absorbs a mate working beside him
+                if dist < gate:
+                    pairs.append((dist, j, i))
+        match = {}
+        for dist, j, i in sorted(pairs):
+            if j not in match and i not in match.values():
+                match[j] = i
+        frame_tracks = []
+        for j, ((c, score, l, t, r, b), xy) in enumerate(placed):
+            best = match.get(j)
+            if best is not None and best in used:
+                best = None
+            if best is None:
+                self.tracks.append(dict(xy=xy, hits=0, score_sum=0.0, last_frame=self.frame_id, reported=False))
+                best = len(self.tracks) - 1
+            tr = self.tracks[best]
+            used.add(best)
+            if tr["reported"] and tr["hits"] > 0 and "last_n" in tr:
+                dt = (self.n - tr["last_n"]) / 10.0
+                moved = float(np.hypot(*(tr["xy"] - xy)))
+                if dt >= 0.5 and moved >= 3.0 and moved / dt >= RUNNER_MPS:
+                    tr["runner"] = True
+            tr["last_n"] = self.n
+            frame_tracks.append((tr, score, xy))
+            if tr["last_frame"] != self.frame_id or tr["hits"] == 0:
+                tr["hits"] += 1
+                tr["score_sum"] += score
+            tr["xy"] = 0.5 * tr["xy"] + 0.5 * xy if tr["hits"] > 1 else xy
+            tr["last_frame"] = self.frame_id
+            self.log.append((self.frame_id, round(score, 3), [round(float(v), 1) for v in xy], best))
+            tr["seen"] = (score, (l + r) / 2.0 / width, (t + b) / 2.0 / height)
+            if (MIN_REPORT_HAG_M <= hag <= MAX_REPORT_HAG_M and score >= CAND_SCORE and self._zoomable(tr, xy)
+                    and (self.zoom_req is None or score > self.zoom_req[3])):
+                self.zoom_req = (best, tr["seen"][1], tr["seen"][2], score, hag)
+        if COVIS:
+            for a, sa, xa in frame_tracks:
+                if not a["reported"] or sa < COVIS_SCORE:
+                    continue
+                for b2, sb, xb in frame_tracks:
+                    if b2 is not a and not b2["reported"] and sb >= COVIS_SCORE and float(np.hypot(*(xa - xb))) >= COVIS_M:
+                        b2.setdefault("distinct", set()).add(id(a))
+
+    def _zoomable(self, tr, xy):
+        """A track still worth a close-up: not reported, not ruled out, inside the fence, and zooms to spare."""
+        if tr["reported"] or tr.get("zooms", 0) >= MAX_ZOOMS_SURE or self.reports >= MAX_REPORTS:
+            return False
+        if self.zoom_wait is not None or self.report_req is not None or self.zooms_left <= 0:
+            return False
+        if self.fence is not None:
+            inside = bool(_inside(self.fence, xy[None])[0])
+            if not inside and float(_edge_distance(self.fence, xy[None])[0]) > FENCE_SLACK_M:
+                return False
+        if float(np.hypot(*xy)) < DOCK_EXCLUDE_M:
+            return False
+        if tr.get("zooms", 0) >= 2 and (tr.get("best_person", 0.0) < REZOOM_SCORE
+                                        or self.n - tr.get("zoom_n", -999) < REZOOM_DECISIONS):
+            return False
+        return not self._same_man(tr, xy)
+
+    def _gate(self, other, n_reported):
+        """How near a reported man another sighting must be to be him again."""
+        if not SPEED_DISC or n_reported != 1 or "last_n" not in other:
+            return REPEAT_GATE_M
+        dt = (self.n - other["last_n"]) / 10.0
+        radius = (RUN_MPS if other.get("runner") else WALK_MPS) * dt + 3.0
+        if self.park_area is None and self.fence is not None:
+            x, y = self.fence[:, 0], self.fence[:, 1]
+            self.park_area = 0.5 * abs(float(np.dot(x, np.roll(y, -1)) - np.dot(y, np.roll(x, -1))))
+        if dt > SPEED_DISC_MAX_S or (self.park_area and math.pi * radius ** 2 > SPEED_DISC_MAX_SHARE * self.park_area):
+            return REPEAT_GATE_M
+        return max(REPEAT_GATE_M, radius)
+
+    def _same_man(self, tr, xy):
+        """Whether a sighting at xy is likely a man already reported (and so must not be reported again)."""
+        reported = [o for o in self.tracks if o is not tr and o["reported"]]
+        apart = tr.get("distinct", set())
+        for other in reported:
+            if id(other) in apart:
+                continue
+            if float(np.hypot(*(other["xy"] - xy))) < self._gate(other, len(reported)):
+                return True
+        return False
+
+    def _zoom_back(self, observation, state):
+        """Read a close-up the moment it arrives: a person at its centre is reported, boxed on the zoom image."""
+        self.zooms_left = int(round(state[ZOOMS_LEFT]))
+        age = float(state[ZOOM_AGE])
+        lens = float(state[ZOOM_LENS_STATE])
+        # the first close-up of a patrol shows as the lens leaving 0 (its age reads 0 before any close-up)
+        new = (self.last_zoom_age is not None and age < self.last_zoom_age - 1e-6) or (lens > 0.5 and self.last_zoom_lens <= 0.5)
+        self.last_zoom_age, self.last_zoom_lens = age, lens
+        if self.zoom_wait is None:
+            return
+        idx, asked = self.zoom_wait
+        if not new:
+            if self.n - asked > ZOOM_WAIT_DECISIONS:
+                self.zoom_wait = None
+            return
+        self.zoom_wait = None
+        image = observation["zoom"]
+        height, width = image.shape[:2]
+        dets = self.zoom_net(image)
+        near = [d for d in dets if math.hypot((d[2] + d[4]) / 2 - width / 2, (d[3] + d[5]) / 2 - height / 2)
+                < CENTRE_SHARE * width]
+        tr = self.tracks[idx]
+        best = max(near, key=lambda d: d[1]) if near else None
+        person = max((d for d in near if d[0] == 0), key=lambda d: d[1], default=None)
+        p = person[1] if person is not None else 0.0
+        dog = max((d[1] for d in near if d[0] == 1), default=0.0)
+        info = dict(day=self.day, wide=round(tr["seen"][0], 3), zoom=round(best[1], 3) if best else 0.0,
+                    cls=int(best[0]) if best else -1, xy=[round(float(q), 1) for q in tr["xy"]],
+                    zooms=tr.get("zooms", 0), p=round(p, 3), dog=round(dog, 3))
+        history = tr.setdefault("zoom_hist", [])
+        history.append((self.n, p, dog))
+        tr["best_person"] = max(tr.get("best_person", 0.0), p)
+        tr["zoom_n"] = self.n
+        repeat = self._same_man(tr, tr["xy"])
+        thr = ZOOM_SCORE if self.day else NIGHT_ZOOM_SCORE
+        ok = person is not None and best is not None and best[0] == 0 and p >= thr
+        if not ok and FUSE and person is not None and p >= FUSE_EACH and best[0] == 0 and self.fence is not None:
+            xy = tr["xy"]
+            deep = bool(_inside(self.fence, xy[None])[0]) and float(_edge_distance(self.fence, xy[None])[0]) >= FUSE_INSIDE_M
+            earlier = [h for h in history[:-1] if self.n - h[0] >= FUSE_APART_DECISIONS and h[1] >= FUSE_EACH]
+            clean = all(h[2] < DOG_VETO for h in history)
+            if deep and clean and float(np.hypot(*xy)) >= DOCK_EXCLUDE_M and earlier:
+                mean = 0.5 * (p + max(h[1] for h in earlier))
+                if mean >= FUSE_MEAN[int(bool(self.day))]:
+                    ok = True
+                    info["fused"] = round(mean, 3)
+        if ok and not tr["reported"] and not repeat:
+            _c, _s, l, t, r, b = person
+            tr["reported"] = True
+            self.report_req = (idx, (l / width, t / height, r / width, b / height))
+            info["report"] = True
+        elif best is not None and best[0] != 0 and best[1] >= ZOOM_SCORE:
+            tr["zooms"] = MAX_ZOOMS_SURE     # a dog or a truck: never again
+        self.zoom_log.append(info)
+
+    def _buttons(self, action):
+        """Press report for a confirmed person while his close-up is shown, else zoom on the best candidate."""
+        if self.report_req is not None:
+            if self.held[REPORT] > 0.5:
+                return
+            idx, (l, t, r, b) = self.report_req
+            self.report_req = None
+            l, t, r, b = max(0.0, l), max(0.0, t), min(1.0, r), min(1.0, b)
+            action[REPORT] = 1.0
+            action[REPORT_CLASS] = 0.0
+            action[REPORT_IMAGE] = 1.0
+            action[REPORT_BOX] = ((l + r) / 2.0, (t + b) / 2.0, r - l, b - t)
+            self.reports += 1
+            self.report_info.append(self.zoom_log[-1])
+            return
+        req, self.zoom_req = self.zoom_req, None
+        if req is None or self.zoom_wait is not None or self.held[ZOOM] > 0.5:
+            return
+        idx, cx, cy, _score, _hag = req
+        tr = self.tracks[idx]
+        tr["zooms"] = tr.get("zooms", 0) + 1
+        action[ZOOM] = 1.0
+        action[ZOOM_LENS] = 1.0                      # 7x: the person fills the close-up, by day and by night
+        action[ZOOM_BOX] = (float(np.clip(cx, 0.0, 1.0)), float(np.clip(cy, 0.0, 1.0)), 0.1, 0.1)
+        self.zoom_wait = (idx, self.n)
+
+    # -------------------------------------------------------------- flight
+
+    def _read_route(self, site_map):
+        if site_map is None:
+            return np.zeros((0, 2))
+        site_map = np.asarray(site_map, dtype=np.float64)
+        count = int(round(site_map[0]))
+        if count < 3:
+            return np.zeros((0, 2))
+        self.fence = site_map[1:1 + 2 * count].reshape(count, 2)
+        return plan_route(self.fence)
+
+    def _press(self, action, index):
+        action[index] = 0.0 if self.held[index] > 0.5 else 1.0
+
+    def _second_route(self, xy):
+        """A lane sweep across the first one, from whichever of its ends the drone reaches in a straight clear line,
+        nearest first; none when the fence leaves no such sweep."""
+        if self.fence is None or not len(self.route):
+            return np.zeros((0, 2))
+        first = self.route
+        legs = np.diff(first, axis=0) if len(first) > 1 else np.array([[0.0, 1.0]])
+        d = legs[int(np.argmax(np.hypot(legs[:, 0], legs[:, 1])))]       # the longest leg runs along a lane
+        options = []
+        base = math.degrees(math.atan2(d[0], d[1]))
+        # metres of transit a lane direction is worth: across the first sweep is best, along it worst
+        for turn, cost in ((90.0, 0.0), (60.0, 20.0), (120.0, 20.0), (45.0, 35.0), (135.0, 35.0), (0.0, 80.0)):
+            lanes = _lanes(self.fence, (base + turn) % 180.0)
+            for route in (lanes, lanes[::-1]):
+                if len(route) and _legs_clear(self.fence, route) and _line_clear(self.fence, xy, route[0]):
+                    options.append((float(np.hypot(*(route[0] - xy))) + cost, turn, route))
+        if not options:
+            return first[::-1].copy()
+        return min(options, key=lambda o: o[0])[2]
+
+    def _fly(self, state, action):
+        xy = state[POSITION]
+        if not self.homing:
+            while self.waypoint < len(self.route) and np.hypot(*(self.route[self.waypoint] - xy)) < WAYPOINT_M:
+                self.waypoint += 1
+            home_s = np.hypot(*xy) / MAX_HORIZONTAL_MPS + HOME_MARGIN_S
+            if (self.waypoint >= len(self.route) and SECOND_PASS and self.second + 1 < MAX_PASSES
+                    and state[TIME_LEFT] > home_s + SECOND_MIN_S):
+                self.second += 1
+                route = self._second_route(xy)
+                if len(route):
+                    self.route, self.waypoint = route, 0
+            if self.waypoint >= len(self.route) or state[TIME_LEFT] < home_s:
+                self.homing, self.waypoint = True, min(self.waypoint, len(self.route)) - 1
+        if self.homing:
+            if not self.pending and (self.fence is None or self.waypoint < 0 or _line_clear(self.fence, xy, (0.0, 0.0))):
+                self._press(action, RETURN_HOME)
+                return
+            while self.waypoint > 0 and np.hypot(*(self.route[self.waypoint] - xy)) < WAYPOINT_M:
+                self.waypoint -= 1
+        to_go = self.route[self.waypoint] - xy
+        distance = float(np.hypot(*to_go))
+        h = math.radians(state[HEADING])
+        want = math.atan2(to_go[0], to_go[1])
+        err = (want - h + math.pi) % (2 * math.pi) - math.pi
+        if distance > 1.0:
+            action[3] = np.clip(TURN_GAIN * math.degrees(err) / 90.0, -1.0, 1.0)
+        speed = min(MAX_HORIZONTAL_MPS, distance, math.sqrt(2.0 * BRAKE_MPS2 * distance))
+        speed *= max(0.2, math.cos(err)) if abs(err) < math.pi / 2 else 0.2
+        east, north = to_go / max(distance, 1e-6) * speed
+        action[0] = np.clip((east * math.sin(h) + north * math.cos(h)) / MAX_HORIZONTAL_MPS, -1.0, 1.0)
+        action[1] = np.clip((east * math.cos(h) - north * math.sin(h)) / MAX_HORIZONTAL_MPS, -1.0, 1.0)
+        below = self.terrain.at(xy)
+        if state[GROUND] < OUT_OF_RANGE_M:
+            below = max(below, float(state[HEIGHT] - state[GROUND]))
+        rise = below + CRUISE_HEIGHT_M - state[HEIGHT]
+        action[2] = np.clip(rise / (3.0 if rise >= 0.0 else 2.0), -1.0, 1.0)

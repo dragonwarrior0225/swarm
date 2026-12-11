@@ -1,0 +1,275 @@
+"""Offline replay of the night patrol's who-is-who rules on logged flights (development tool).
+
+The logged thermal detections of each stand-off flight (c40/h3_v215 dark, c40/h1_v213 dark / dim / moon) are fed again,
+frame by frame, through the agent's own _associate / _ledger / _choose, and every report it would press is judged with
+the logged judge boxes (IoU >= 0.5; valid / repeat / no_object / wrong_class / not_threat). The camera is where it was in
+the real flight, so this tests the reporting rules alone, in seconds per flight.
+
+  python3 dbg/an1207/replay_id.py AGENT_DIR "SP_X=1,SP_Y=2" OUT_JSON [dark|dim|moon|all] [PROCS]
+"""
+import importlib.util, json, os, sys, collections
+import numpy as np
+os.chdir("/root/swarm_dev")
+agent_dir, envs, out = sys.argv[1], sys.argv[2], sys.argv[3]
+which = sys.argv[4] if len(sys.argv) > 4 else "all"
+procs = int(sys.argv[5]) if len(sys.argv) > 5 else 40
+for kv in [e for e in envs.split(",") if e]:
+    k, v = kv.split("=", 1)
+    os.environ[k] = v
+os.environ["SP_N_DEBUG"] = "0"
+spec = importlib.util.spec_from_file_location("agent_replay", os.path.join(agent_dir, "drone_agent.py"))
+A = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(A)
+for kv in [e for e in os.environ.get("RP_SET", "").split(",") if e]:      # RP_SET="N_ENTRY_GAP_S=2.6,..": module constants that have no SP_ flag
+    k, v = kv.split("=", 1)
+    assert hasattr(A, k), k
+    setattr(A, k, type(getattr(A, k))(float(v)))
+
+ORACLE = os.environ.get("RP_ORACLE", "0") == "1"
+FEAT = os.environ.get("RP_FEAT", "0") == "1"           # dump features + truth of held-back candidates (newman_feat.py)
+MODEL = os.environ.get("RP_MODEL", "")                 # pickle (model, tau, whys): report a held-back candidate when P(new) > tau
+sys.path.insert(0, "/root/swarm_dev/dbg/an1207")
+import newman_feat as NF  # noqa: E402
+if MODEL:
+    import pickle
+    _MDL, _TAU, _MWHY = pickle.load(open(MODEL, "rb"))
+ROWS = os.environ.get("RP_ROWS", "0") == "1"
+WHYS = ["None", "score", "small", "edge", "hits", "dog", "short", "big", "fence", "dock", "height", "crowded", "mixed", "held", "wait"]
+if ORACLE:
+    import inspect, textwrap
+    src = textwrap.dedent(inspect.getsource(A.NightPatrol._associate))
+    a = """            if al <= gate and ac <="""
+    assert src.count(a) == 1
+    src = src.replace(a, """            if o.get("who") != tr.get("who"):
+                continue
+            if al <= gate and ac <=""")
+    b = """        self._evidence(tr, o)
+        self.tracks.append(tr)"""
+    assert src.count(b) == 1
+    src = src.replace(b, """        tr["who"] = o.get("who")
+        self._evidence(tr, o)
+        self.tracks.append(tr)""")
+    ns = {}
+    exec(src, A.__dict__, ns)
+    A.NightPatrol._associate = ns["_associate"]
+plan = json.load(open("c40/confirm215.json")); h1 = json.load(open("c40/confirm161.json"))
+sets = []
+if which in ("dark", "all"):
+    sets += [("h3_v215", s, "dark") for s in plan["dark_theft"]] + [("h1_v213", s, "dark") for s in h1["dark_theft_fresh"]]
+if which in ("dim", "all"):
+    sets += [("h1_v213", s, "dim") for s in h1["dim_theft_fresh"]]
+if which in ("moon", "all"):
+    sets += [("h1_v213", s, "moon") for s in h1["moon_theft_dev"]]
+if which in ("empty", "all"):
+    sets += [("h3_v215", s, "empty") for s in plan.get("dark_empty", [])]
+if which == "k223":   # the 700 + 180 fresh v223 flights of c40/confirm223.json (dim and moonlit both labelled "moon")
+    _p = json.load(open("c40/confirm223.json"))
+    for s in _p["stage1_theft"] + _p["stage2_theft"]:
+        sets.append(("k223_t", s, "dark" if json.load(open(f"c40/k215_t/{s}.json")).get("mode") == "night" else "moon"))
+    sets += [("k223_e", s, "empty") for s in _p["stage1_empty"]]
+
+
+def iou(a, b):
+    w = max(0.0, min(a[2], b[2]) - max(a[0], b[0])); h = max(0.0, min(a[3], b[3]) - max(a[1], b[1]))
+    s = w * h; u = (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - s
+    return s / u if u > 0 else 0.0
+
+
+def replay(job):
+    d, seed, cls = job
+    try:
+        r = json.load(open(f"c40/{d}/{seed}.json"))
+    except Exception:  # noqa: BLE001
+        return None
+    if "truth_reports" not in r or r.get("mode") != "night":
+        return None
+    P = object.__new__(A.NightPatrol)
+    P.reset()
+    truth = {x["t"]: x for x in r["tframes"]}
+    reported, verdicts, whys, agains, rows = set(), [], {}, [], []
+    feats_out = []
+    for fr in r["nframes"]:
+        t = fr["t"]
+        P.frame_id += 1
+        P.queue = []
+        P.tf = t
+        eye = np.asarray(fr["eye"], dtype=np.float64)
+        P.eye = eye
+        P.stage = fr["stage"]
+        seen = []
+        for q in fr["dets"]:
+            c, s, x0, y0, x1, y1, x, y, rr, _tid, other, _why, hm, inb, lo, hi = q
+            xy = np.array([x, y], dtype=np.float64)
+            g = xy - eye[:2]
+            g = g / max(1e-6, float(np.hypot(*g)))
+            o = dict(c=int(c), s=float(s), box=(float(x0), float(y0), float(x1), float(y1)), xy=xy, r=float(rr), dep=0.0, tr=None,
+                     other=float(other), hm=float(hm), inb=float(inb), in_lo=float(lo), in_hi=float(hi), why=None, g=g)
+            o["p"], o["d"] = (o["s"], o["other"]) if o["c"] == 0 else (o["other"], o["s"])
+            seen.append(o)
+        if ORACLE:
+            labs0 = (truth.get(t) or {}).get("labs") or []
+            for o in seen:
+                best = max(labs0, key=lambda l: iou(o["box"], l[2:6]), default=None)
+                o["who"] = (best[0], best[1]) if best is not None and iou(o["box"], best[2:6]) >= 0.3 else None
+        labs_all = (truth.get(t) or {}).get("labs") or []
+        for M in P.men:
+            M["t_old"], M["xy_old"] = M["t"], M["xy"].copy()
+        P._associate(seen, t)
+        n_log = len(P.log)
+        P._ledger(seen, t)
+        for ev in P.log[n_log:]:
+            if ev.get("what") != "again":
+                continue
+            o = next((q for q in seen if q["tr"] is not None and q["tr"]["id"] == ev["track"]), None)
+            M = P.men[ev["man"]]
+            best = max(labs_all, key=lambda l: iou(o["box"], l[2:6]), default=None) if o is not None else None
+            fig = (best[0], int(best[1]), bool(best[6])) if best is not None and iou(o["box"], best[2:6]) >= 0.3 else None
+            agains.append(dict(t=t, man=ev["man"], man_who=M.get("who"), fig=fig, p=round(o["p"], 2), hm=round(o["hm"], 2), r=round(o["r"], 1),
+                               born_in=round(o["tr"]["born_in"], 1), inb=round(o["inb"], 1), entry=bool(o["tr"]["entry"]), age=round(t - o["tr"]["born"], 1),
+                               gone=round(t - M.get("t_old", M["t"]), 1), d=round(float(np.hypot(*(o["xy"] - M.get("xy_old", M["xy"])))), 1),
+                               hits=o["tr"]["hits"], rep_ago=round(t - M["rep_t"], 1)))
+        NF.keep_heights(P, seen)
+        P._choose(seen, t, float(fr["hag"]))
+        if FEAT or MODEL:
+            cand = [o for o in seen if o["tr"] is not None and not o["tr"]["reported"] and o["c"] == 0 and o.get("why") in NF.WHY]
+            if cand:
+                F = [NF.feats(P, A, o, seen, t) for o in cand]
+                if FEAT:
+                    for o, f in zip(cand, F):
+                        best = max(labs_all, key=lambda l: iou(o["box"], l[2:6]), default=None)
+                        ok = best is not None and iou(o["box"], best[2:6]) >= 0.5
+                        lab = (1.0 if int(best[1]) not in reported else 0.0) if (ok and best[0] == "thief" and best[6]) else 2.0
+                        feats_out.append([0.0, float(o["tr"]["id"]), (float(best[1]) if ok and best[0] == "thief" else -1.0), lab] + f)
+                if MODEL and not P.queue:
+                    sel = [(o, f) for o, f in zip(cand, F) if o["why"] in _MWHY]
+                    if sel:
+                        pr = _MDL.predict_proba(np.asarray([f for _o, f in sel]))[:, 1]
+                        b = int(np.argmax(pr))
+                        if pr[b] > _TAU:
+                            o = sel[b][0]
+                            o["proof"] = "model"
+                            P.queue = [(P.frame_id, o)]
+        if ROWS:
+            for o in seen:
+                tr = o["tr"]
+                if tr is None:
+                    continue
+                best = max(labs_all, key=lambda l: iou(o["box"], l[2:6]), default=None)
+                bi = iou(o["box"], best[2:6]) if best is not None else 0.0
+                bt = max((l for l in labs_all if l[0] == "thief"), key=lambda l: iou(o["box"], l[2:6]), default=None)
+                x0, y0, x1, y1 = o["box"]
+                rec = tr["rec"]
+                rows.append((0.0, t, o["c"], o["s"], o["other"], y1 - y0, x1 - x0, o["r"], o["hm"], o["inb"], o["in_lo"], o["in_hi"], tr["id"], tr["hits"],
+                             tr["tall"], tr["sum_p"], tr["sum_d"], tr["best"], tr.get("near_sure", 0), t - tr["born"], float(tr["reported"]),
+                             float(WHYS.index(str(o["why"])) if str(o["why"]) in WHYS else -1),
+                             0.0 if (best is None or bi < 0.5) else (1.0 if best[0] == "thief" else 2.0),
+                             float(best[1]) if (best is not None and bi >= 0.5 and best[0] == "thief") else -1.0,
+                             float(best[6]) if (best is not None and bi >= 0.5) else 0.0, bi, float(tr["entry"]), tr["out_n"],
+                             float(("lighthouse", "loop").index(fr["stage"]) if fr["stage"] in ("lighthouse", "loop") else 2),
+                             float(best is not None and bi >= 0.5 and best[0] == "thief" and int(best[1]) in reported),
+                             float(x0 < 3 or y0 < 3 or x1 > 637 or y1 > 509),
+                             float(any(q is not o and iou(q["box"], o["box"]) > 0.15 for q in seen)), float(bool(o.get("mixed"))),
+                             (x0 + x1) / 2.0, (y0 + y1) / 2.0, float(fr["hag"]),
+                             sum(p_ for p_, _d in rec) / max(1, len(rec)), sum(d_ for _p, d_ in rec) / max(1, len(rec)),
+                             float(("dark", "dim", "moon", "empty").index(cls)),
+                             iou(o["box"], bt[2:6]) if bt is not None else 0.0, float(len(seen)), float(tr["lo_prev"])))
+        labs_now = (truth.get(t) or {}).get("labs") or []
+        for l in labs_now:
+            if l[0] != "thief" or not l[6] or int(l[1]) in reported:
+                continue
+            k = int(l[1])
+            w = whys.setdefault(k, collections.Counter())
+            best = max(seen, key=lambda q: iou(q["box"], l[2:6]), default=None)
+            if best is None or iou(best["box"], l[2:6]) < 0.5:
+                w["not detected"] += 1
+            elif best["c"] != 0:
+                w["found as a dog"] += 1
+            elif best["tr"] is not None and best["tr"]["reported"]:
+                w["taken:again" if best["tr"].get("again") else "taken:track"] += 1
+            else:
+                w[str(best["why"] or "queued")] += 1
+        for _fid, o in P.queue[:2]:
+            tr = o["tr"]
+            if (tr["reported"] and not o.get("force")) or P.reports >= A.MAX_REPORTS:
+                continue
+            M = dict(id=len(P.men), t=t, xy=o["xy"].copy(), tid=tr["id"], seen=P.frame_id, rep_t=t)
+            P.men.append(M)
+            tr["reported"], tr["rep_t"], tr["man"] = True, t, M["id"]
+            P.reports += 1
+            labs = (truth.get(t) or {}).get("labs") or []
+            best, bi = None, 0.5
+            for l in labs:
+                v = iou(o["box"], l[2:6])
+                if v >= bi:
+                    best, bi = l, v
+            if best is None:
+                verdict, who = "no_object", None
+            elif best[0] != "thief":
+                verdict, who = "wrong_class", None
+            elif not best[6]:
+                verdict, who = "not_threat", int(best[1])
+            elif int(best[1]) in reported:
+                verdict, who = "repeat", int(best[1])
+            else:
+                verdict, who = "valid", int(best[1])
+                reported.add(who)
+            M["who"] = (verdict, who)
+            verdicts.append(dict(t=t, verdict=verdict, who=who, proof=o.get("proof"), stage=fr["stage"], s=round(o["s"], 2), r=round(o["r"], 1)))
+    real_valid = sorted({q["who"]["thief"] for q in r["truth_reports"] if q["verdict"] == "valid" and q.get("who")})
+    real_fa = [q["verdict"] for q in r["truth_reports"] if q["verdict"] != "valid"]
+    return dict(seed=seed, d=d, cls=cls, threats=int(r["threats"]), valid=sorted(reported), fa=[v["verdict"] for v in verdicts if v["verdict"] != "valid"],
+                verdicts=verdicts, real_valid=real_valid, real_fa=real_fa, agains=agains, rows=rows, feats=feats_out,
+                whys={str(k): dict(w) for k, w in whys.items() if k not in reported})
+
+
+if __name__ == "__main__":
+    import multiprocessing as mp
+    with mp.Pool(procs) as pool:
+        res = [x for x in pool.map(replay, sets, chunksize=4) if x is not None]
+    if ROWS:
+        allrows = []
+        for i, x in enumerate(res):
+            rr = np.asarray(x.pop("rows"), dtype=np.float64).reshape(-1, 42)
+            rr[:, 0] = i
+            allrows.append(rr)
+        np.save(out + ".rows.npy", np.concatenate(allrows))
+    else:
+        for x in res:
+            x.pop("rows", None)
+    if FEAT:
+        allf = []
+        for i, x in enumerate(res):
+            ff = np.asarray(x["feats"], dtype=np.float64).reshape(-1, 4 + len(NF.NAMES))
+            ff[:, 0] = i
+            allf.append(ff)
+        np.save(out + ".feats.npy", np.concatenate(allf))
+    for x in res:
+        x.pop("feats", None)
+    json.dump(res, open(out, "w"))
+    def line(name, sel):
+        if not sel:
+            return
+        men = sum(x["threats"] for x in sel)
+        v = sum(len(x["valid"]) for x in sel); fa = sum(len(x["fa"]) for x in sel)
+        rv = sum(len(x["real_valid"]) for x in sel); rfa = sum(len(x["real_fa"]) for x in sel)
+        kinds = collections.Counter(k for x in sel for k in x["fa"])
+        print(f"  {name:6s} flights {len(sel):4d} men {men:4d} | replay: missed {men - v:4d} FA {fa:3d} = {men - v + fa:4d} mistakes {dict(kinds)} | real flight: missed {men - rv:4d} FA {rfa:3d} = {men - rv + rfa:4d}")
+    print(agent_dir, envs or "(defaults)")
+    for c in ("dark", "dim", "moon", "empty"):
+        line(c, [x for x in res if x["cls"] == c])
+    line("ALL", res)
+    main = collections.Counter(); frames = collections.Counter()
+    for x in res:
+        for k in range(x["threats"]):
+            if k in x["valid"]:
+                continue
+            w = x["whys"].get(str(k))
+            if not w:
+                main["never in a thermal frame while inside"] += 1
+                continue
+            frames.update(w)
+            big = {a: b for a, b in w.items() if a != "not detected"}
+            main[max(big, key=big.get) if sum(big.values()) >= 4 else "seen but not detected"] += 1
+    print("  missed men by their most frequent blocker:", dict(main.most_common()))
+    same = sum(x["valid"] == x["real_valid"] and len(x["fa"]) == len(x["real_fa"]) for x in res)
+    print(f"  flights where the replay gives the real flight's result: {same} of {len(res)}")

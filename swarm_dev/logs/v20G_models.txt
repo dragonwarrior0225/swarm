@@ -1,0 +1,4 @@
+3f42e71e0aacb7240b015fd3e67d8e63  v20G/model_day.onnx
+c2666dc1f57318e460824a8a07ecce06  v20G/model_night.onnx
+e82c94ba542ce38c936ef38508a41d71  v20G/model_reid.onnx
+71ce1a2ca2fc0a4f8f598f516c4ecd38  v20G/model_zoom.onnx

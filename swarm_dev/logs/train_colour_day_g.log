@@ -1,0 +1,59 @@
+train 163779 frames from 1800 seeds (thief 62746, other 101033) val 5660 from 60 seeds, loaded in 684s on cuda
+start (init weights) score 2106.5
+   th 0.3: day rec 0.821 (2202/2683) fp 1728/5660 night rec 0.0 (0/0) fp 0/0  score 2029.2
+   th 0.35: day rec 0.814 (2184/2683) fp 996/5660 night rec 0.0 (0/0) fp 0/0  score 2084.4
+   th 0.4: day rec 0.806 (2162/2683) fp 555/5660 night rec 0.0 (0/0) fp 0/0  score 2106.5
+   th 0.5: day rec 0.778 (2088/2683) fp 180/5660 night rec 0.0 (0/0) fp 0/0  score 2070.0
+   th 0.6: day rec 0.739 (1982/2683) fp 53/5660 night rec 0.0 (0/0) fp 0/0  score 1976.7
+it 1000 loss [0.604 0.428 0.343] 399s  hard pool 4000 (hardness >= 0.18)
+   th 0.3: day rec 0.807 (2164/2683) fp 1223/5660 night rec 0.0 (0/0) fp 0/0  score 2041.7
+   th 0.35: day rec 0.798 (2140/2683) fp 668/5660 night rec 0.0 (0/0) fp 0/0  score 2073.2
+   th 0.4: day rec 0.79 (2119/2683) fp 395/5660 night rec 0.0 (0/0) fp 0/0  score 2079.5
+   th 0.5: day rec 0.76 (2038/2683) fp 136/5660 night rec 0.0 (0/0) fp 0/0  score 2024.4
+   th 0.6: day rec 0.711 (1907/2683) fp 34/5660 night rec 0.0 (0/0) fp 0/0  score 1903.6
+it 2000 loss [0.681 0.435 0.343] 756s  hard pool 4000 (hardness >= 0.22)
+   th 0.3: day rec 0.822 (2206/2683) fp 1447/5660 night rec 0.0 (0/0) fp 0/0  score 2061.3
+   th 0.35: day rec 0.815 (2187/2683) fp 780/5660 night rec 0.0 (0/0) fp 0/0  score 2109.0
+   th 0.4: day rec 0.805 (2159/2683) fp 431/5660 night rec 0.0 (0/0) fp 0/0  score 2115.9
+   th 0.5: day rec 0.772 (2071/2683) fp 137/5660 night rec 0.0 (0/0) fp 0/0  score 2057.3
+   th 0.6: day rec 0.718 (1926/2683) fp 32/5660 night rec 0.0 (0/0) fp 0/0  score 1922.8
+   new best 2115.9
+it 3000 loss [0.685 0.435 0.342] 1012s  hard pool 4000 (hardness >= 0.23)
+   th 0.3: day rec 0.813 (2181/2683) fp 1458/5660 night rec 0.0 (0/0) fp 0/0  score 2035.2
+   th 0.35: day rec 0.805 (2161/2683) fp 776/5660 night rec 0.0 (0/0) fp 0/0  score 2083.4
+   th 0.4: day rec 0.796 (2136/2683) fp 449/5660 night rec 0.0 (0/0) fp 0/0  score 2091.1
+   th 0.5: day rec 0.767 (2057/2683) fp 129/5660 night rec 0.0 (0/0) fp 0/0  score 2044.1
+   th 0.6: day rec 0.711 (1908/2683) fp 22/5660 night rec 0.0 (0/0) fp 0/0  score 1905.8
+it 4000 loss [0.674 0.433 0.342] 1203s  hard pool 4000 (hardness >= 0.24)
+   th 0.3: day rec 0.82 (2199/2683) fp 1503/5660 night rec 0.0 (0/0) fp 0/0  score 2048.7
+   th 0.35: day rec 0.812 (2178/2683) fp 838/5660 night rec 0.0 (0/0) fp 0/0  score 2094.2
+   th 0.4: day rec 0.804 (2157/2683) fp 435/5660 night rec 0.0 (0/0) fp 0/0  score 2113.5
+   th 0.5: day rec 0.775 (2078/2683) fp 129/5660 night rec 0.0 (0/0) fp 0/0  score 2065.1
+   th 0.6: day rec 0.723 (1940/2683) fp 22/5660 night rec 0.0 (0/0) fp 0/0  score 1937.8
+it 5000 loss [0.673 0.428 0.341] 1437s  hard pool 4000 (hardness >= 0.25)
+   th 0.3: day rec 0.818 (2196/2683) fp 1627/5660 night rec 0.0 (0/0) fp 0/0  score 2033.3
+   th 0.35: day rec 0.813 (2182/2683) fp 913/5660 night rec 0.0 (0/0) fp 0/0  score 2090.7
+   th 0.4: day rec 0.804 (2156/2683) fp 536/5660 night rec 0.0 (0/0) fp 0/0  score 2102.4
+   th 0.5: day rec 0.773 (2073/2683) fp 143/5660 night rec 0.0 (0/0) fp 0/0  score 2058.7
+   th 0.6: day rec 0.712 (1911/2683) fp 32/5660 night rec 0.0 (0/0) fp 0/0  score 1907.8
+it 6000 loss [0.673 0.429 0.341] 1918s  hard pool 4000 (hardness >= 0.25)
+   th 0.3: day rec 0.814 (2184/2683) fp 1493/5660 night rec 0.0 (0/0) fp 0/0  score 2034.7
+   th 0.35: day rec 0.809 (2170/2683) fp 818/5660 night rec 0.0 (0/0) fp 0/0  score 2088.2
+   th 0.4: day rec 0.801 (2148/2683) fp 462/5660 night rec 0.0 (0/0) fp 0/0  score 2101.8
+   th 0.5: day rec 0.771 (2068/2683) fp 117/5660 night rec 0.0 (0/0) fp 0/0  score 2056.3
+   th 0.6: day rec 0.714 (1916/2683) fp 25/5660 night rec 0.0 (0/0) fp 0/0  score 1913.5
+it 7000 loss [0.669 0.427 0.341] 2402s  hard pool 4000 (hardness >= 0.26)
+   th 0.3: day rec 0.816 (2190/2683) fp 1373/5660 night rec 0.0 (0/0) fp 0/0  score 2052.7
+   th 0.35: day rec 0.807 (2166/2683) fp 738/5660 night rec 0.0 (0/0) fp 0/0  score 2092.2
+   th 0.4: day rec 0.8 (2146/2683) fp 412/5660 night rec 0.0 (0/0) fp 0/0  score 2104.8
+   th 0.5: day rec 0.767 (2057/2683) fp 101/5660 night rec 0.0 (0/0) fp 0/0  score 2046.9
+   th 0.6: day rec 0.708 (1900/2683) fp 17/5660 night rec 0.0 (0/0) fp 0/0  score 1898.3
+it 8000 loss [0.667 0.424 0.34 ] 2855s  hard pool 4000 (hardness >= 0.26)
+   th 0.3: day rec 0.817 (2191/2683) fp 1373/5660 night rec 0.0 (0/0) fp 0/0  score 2053.7
+   th 0.35: day rec 0.811 (2175/2683) fp 747/5660 night rec 0.0 (0/0) fp 0/0  score 2100.3
+   th 0.4: day rec 0.801 (2148/2683) fp 411/5660 night rec 0.0 (0/0) fp 0/0  score 2106.9
+   th 0.5: day rec 0.766 (2056/2683) fp 115/5660 night rec 0.0 (0/0) fp 0/0  score 2044.5
+   th 0.6: day rec 0.708 (1900/2683) fp 21/5660 night rec 0.0 (0/0) fp 0/0  score 1897.9
+/root/swarm_dev/train62.py:360: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(model, torch.zeros(1, in_ch, H, W), f"{args.out}/model.onnx", input_names=["x"], output_names=["y"],
+exported models/colour_day_g/model.onnx best score 2115.9

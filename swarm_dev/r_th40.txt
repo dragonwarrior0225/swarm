@@ -1,0 +1,1 @@
+{"seed": 1002, "night": false, "end": "landed", "threats": 0, "valid": 0, "false_alarms": 0, "missed": 0, "coverage": 0.9159, "landed": true, "max_h": 25.64, "min_threat_m": null, "zooms": 0, "time_s": 238.4, "verdicts": [], "wall_s": 273.1, "act_ms_p99": 4.5, "act_ms_max": 139.3, "score": 0.9015}
