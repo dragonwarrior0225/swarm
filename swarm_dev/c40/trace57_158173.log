@@ -1,0 +1,476 @@
+pybullet build time: Nov 22 2026 16:11:21
+ 135.1 T -45 v4.7 men 0 | m0  155m in  --    getting in    
+ 135.6 C -45 v4.0 men 0 | m0  154m in  --    arrival       
+ 136.1 T -45 v3.1 men 0 | m0  153m in  --    arrival       
+ 136.6 C -45 v2.2 men 0 | m0  152m in  --    arrival       
+ 137.1 T -45 v1.3 men 0 | m0  151m in  --    arrival       
+ 137.6 C -45 v0.7 men 0 | m0  150m in  --    arrival       
+ 138.1 T -45 v1.8 men 0 | m0  150m in  --    arrival       
+ 138.6 C -45 v3.2 men 0 | m0  151m in  --    arrival       
+ 139.1 T -45 v4.4 men 0 | m0  152m in  --    arrival       
+ 139.6 C -45 v4.7 men 0 | m0  154m in  --    arrival       
+ 140.1 T -45 v4.9 men 0 | m0  156m in  --    arrival       
+ 140.6 C -45 v4.9 men 0 | m0  157m in  --    arrival       
+ 141.1 T -45 v4.9 men 0 | m0  159m in  --    arrival       
+ 141.6 C -45 v4.9 men 0 | m0  161m in  --    arrival       
+ 142.1 T -45 v4.9 men 0 | m0  162m in  --    arrival       
+ 142.6 C -45 v4.9 men 0 | m0  164m in  --    arrival       
+ 143.1 T -45 v4.8 men 0 | m0  166m in  --    arrival       
+ 143.6 C -45 v4.1 men 0 | m0  167m in  --    arrival       
+ 144.1 T -45 v3.3 men 0 | m0  168m in  --    arrival       
+ 144.6 C -45 v2.4 men 0 | m0  169m in  --    arrival       
+ 145.1 T -45 v2.7 men 0 | m0  169m in  --    arrival       
+ 145.6 C -45 v3.6 men 0 | m0  169m in  --    arrival       
+ 146.1 T -45 v4.5 men 0 | m0  169m in  --    arrival       
+ 146.6 C -45 v4.9 men 0 | m0  170m in  --    arrival       
+ 147.1 T -45 v4.9 men 0 | m0  170m in  --    arrival       
+ 147.6 C -45 v4.9 men 0 | m0  171m in  --    arrival       
+ 148.1 T -45 v4.9 men 0 | m0  171m in  --    arrival       
+ 148.6 C -45 v4.9 men 0 | m0  172m in  --    arrival       
+ 149.1 T -45 v4.9 men 0 | m0  173m in  --    arrival       
+ 149.6 C -45 v4.9 men 0 | m0  173m in  --    arrival       
+ 150.1 T -45 v4.9 men 0 | m0  174m in  --    arrival       
+ 150.6 C -45 v4.9 men 0 | m0  175m in  --    arrival       
+ 151.1 T -45 v4.9 men 0 | m0  175m in  --    arrival       
+ 151.6 C -45 v4.9 men 0 | m0  176m in  --    arrival       
+ 152.1 T -45 v4.9 men 0 | m0  177m in  --    arrival       
+ 152.6 C -45 v4.9 men 0 | m0  178m in  --    arrival       
+ 153.1 T -45 v4.9 men 0 | m0  179m in  --    arrival       
+ 153.6 C -45 v4.9 men 0 | m0  179m in  --    arrival       
+ 154.1 T -45 v4.9 men 0 | m0  180m in  --    arrival       
+ 154.6 C -45 v4.9 men 0 | m0  181m in  --    arrival       
+ 155.1 T -45 v4.9 men 0 | m0  182m in  --    arrival       
+ 155.6 C -45 v4.9 men 0 | m0  183m in  --    arrival       
+ 156.1 T -45 v4.9 men 0 | m0  184m in  --    arrival       
+ 156.6 C -45 v4.9 men 0 | m0  185m in  --    arrival       
+ 157.1 T -45 v4.9 men 0 | m0  186m in  --    arrival       
+ 157.6 C -45 v4.9 men 0 | m0  187m in  --    arrival       
+ 158.1 T -45 v4.8 men 0 | m0  188m in  --    arrival       
+ 158.6 C -45 v4.0 men 0 | m0  189m in  --    arrival       
+ 159.1 T -45 v3.2 men 0 | m0  189m in  --    arrival       
+ 159.6 C -45 v2.3 men 0 | m0  189m in  --    arrival       
+ 160.1 T -45 v1.4 men 0 | m0  189m in  --    arrival       
+ 160.6 C -45 v0.9 men 0 | m0  189m in  --    arrival       
+ 161.1 T -45 v2.0 men 0 | m0  189m in  --    arrival       
+ 161.6 C -45 v3.4 men 0 | m0  188m in  --    arrival       
+ 162.1 T -45 v4.3 men 0 | m0  188m in  --    arrival       
+ 162.6 C -45 v4.7 men 0 | m0  188m in  --    arrival       
+ 163.1 T -45 v4.9 men 0 | m0  188m in  --    arrival       
+ 163.6 C -45 v4.9 men 0 | m0  188m in  --    arrival       
+ 164.1 T -45 v4.9 men 0 | m0  188m in  --    arrival       
+ 164.6 C -45 v4.9 men 0 | m0  188m in  --    arrival       
+ 165.1 T -45 v4.9 men 0 | m0  189m in  --    arrival       
+ 165.6 C -45 v4.7 men 0 | m0  189m in  --    arrival       
+ 166.1 T -45 v4.0 men 0 | m0  189m in  --    arrival       
+ 166.6 C -45 v3.1 men 0 | m0  189m in  --    arrival       
+ 167.1 T -45 v2.2 men 0 | m0  188m in  --    arrival       
+ 167.6 C -45 v2.3 men 0 | m0  187m in  --    arrival       
+ 168.1 T -45 v3.2 men 0 | m0  186m in  --    arrival       
+ 168.6 C -45 v4.2 men 0 | m0  184m in  --    arrival       
+ 169.1 T -45 v4.8 men 0 | m0  182m in  --    arrival       
+ 169.6 C -45 v4.9 men 0 | m0  179m in  --    arrival       
+ 170.1 T -45 v4.9 men 0 | m0  177m in  --    arrival       
+ 170.6 C -45 v4.9 men 0 | m0  175m in  --    arrival       
+ 171.1 T -45 v4.9 men 0 | m0  173m in  --    arrival       
+ 171.6 C -45 v4.9 men 0 | m0  171m in  --    arrival       
+ 172.1 T -45 v4.9 men 0 | m0  169m in  --    arrival       
+ 172.6 C -45 v4.8 men 0 | m0  167m in  --    arrival       
+ 173.1 T -45 v4.1 men 0 | m0  165m in  --    arrival       
+ 173.6 C -45 v3.2 men 0 | m0  163m in  --    arrival       
+ 174.1 T -45 v2.2 men 0 | m0  162m in  --    arrival       
+ 174.6 C -45 v1.3 men 0 | m0  161m in  --    arrival       
+ 175.1 T -45 v0.4 men 0 | m0  160m in  --    arrival       
+ 175.6 C -45 v0.8 men 0 | m0  159m in  --    arrival       
+ 176.1 T -45 v1.7 men 0 | m0  159m in  --    arrival       
+ 176.6 C -45 v2.7 men 0 | m0  159m in  --    arrival       
+ 177.1 T -45 v3.6 men 0 | m0  160m in  --    arrival       
+ 177.6 C -45 v4.5 men 0 | m0  160m in  --    arrival       
+ 178.1 T -45 v4.9 men 0 | m0  160m in  --    arrival       
+ 178.6 C -45 v4.9 men 0 | m0  161m in  --    arrival       
+ 179.1 T -45 v4.9 men 0 | m0  162m in  --    arrival       
+ 179.6 C -45 v4.9 men 0 | m0  162m in  --    arrival       
+ 180.1 T -45 v4.9 men 0 | m0  163m in  --    arrival       
+ 180.6 C -45 v4.9 men 0 | m0  164m in  --    arrival       
+ 181.1 T -45 v4.9 men 0 | m0  165m in  --    arrival       
+ 181.6 C -45 v4.6 men 0 | m0  166m in  --    arrival       
+ 182.1 T -45 v3.8 men 0 | m0  167m in  --    arrival       
+ 182.6 C -45 v2.9 men 0 | m0  167m in  --    arrival       
+ 183.1 T -45 v2.1 men 0 | m0  167m in  --    arrival       
+ 183.6 C -45 v2.0 men 0 | m0  166m in  --    arrival       
+ 184.1 T -45 v3.0 men 0 | m0  165m in  --    arrival       
+ 184.6 C -45 v4.1 men 0 | m0  164m in  --    arrival       
+ 185.1 T -45 v4.8 men 0 | m0  163m in  --    arrival       
+ 185.6 C -45 v4.9 men 0 | m0  161m in  --    arrival       
+ 186.1 T -45 v4.9 men 0 | m0  159m in  --    arrival       
+ 186.6 C -45 v4.9 men 0 | m0  158m in  --    arrival       
+ 187.1 T -45 v4.9 men 0 | m0  156m in  --    arrival       
+ 187.6 C -45 v4.9 men 0 | m0  154m in  --    arrival       
+ 188.1 T -45 v4.8 men 0 | m0  153m in  --    arrival       
+ 188.6 C -45 v4.1 men 0 | m0  151m in  --    arrival       
+ 189.1 T -45 v3.2 men 0 | m0  150m in  --    arrival       
+ 189.6 C -45 v2.2 men 0 | m0  149m in  --    arrival       
+ 190.1 T -45 v1.1 men 0 | m0  148m in  --    arrival       
+ 190.6 C -45 v1.1 men 0 | m0  147m in  --    arrival       
+ 191.1 T -45 v2.2 men 0 | m0  146m in  --    arrival       
+ 191.6 C -45 v3.2 men 0 | m0  145m in  --    arrival       
+ 192.1 T -45 v4.1 men 0 | m0  143m in  --    arrival       
+ 192.6 C -45 v4.7 men 0 | m0  141m in  --    arrival       
+ 193.1 T -45 v4.9 men 0 | m0  139m in  --    arrival       
+ 193.6 C -45 v4.9 men 0 | m0  137m in  --    arrival       
+ 194.1 T -45 v4.9 men 0 | m0  135m in  --    arrival       
+ 194.6 C -45 v4.9 men 0 | m0  133m in  --    arrival       
+ 195.1 T -45 v4.9 men 0 | m0  132m in  --    arrival       
+ 195.6 C -45 v4.9 men 0 | m0  130m in  --    arrival       
+ 196.1 T -45 v4.9 men 0 | m0  128m in  --    arrival       
+ 196.6 C -45 v4.9 men 0 | m0  127m in  --    arrival       
+ 197.1 T -45 v4.9 men 0 | m0  125m in  --    arrival       
+ 197.6 C -45 v4.9 men 0 | m0  123m in  --    arrival       
+ 198.1 T -45 v4.9 men 0 | m0  122m in  --    arrival       
+ 198.6 C -45 v4.9 men 0 | m0  120m in  --    arrival       
+ 199.1 T -45 v4.9 men 0 | m0  118m in  --    arrival       
+ 199.6 C -45 v4.9 men 0 | m0  117m in  --    arrival       
+ 200.1 T -45 v4.9 men 0 | m0  115m in  --    arrival       
+ 200.6 C -45 v4.9 men 0 | m0  113m in  --    arrival       
+ 201.1 T -45 v4.9 men 0 | m0  112m in  --    arrival       
+ 201.6 C -45 v4.9 men 0 | m0  110m in  --    arrival       
+ 202.1 T -45 v4.9 men 0 | m0  109m in  --    arrival       
+ 202.6 C -45 v4.9 men 0 | m0  108m in  --    arrival       
+ 203.1 T -45 v4.9 men 0 | m0  106m in  --    arrival       
+ 203.6 C -45 v4.9 men 0 | m0  105m in  --    arrival       
+ 204.1 T -45 v4.8 men 0 | m0  104m in  --    arrival       
+ 204.6 C -45 v4.1 men 0 | m0  103m in  --    arrival       
+ 205.1 T -45 v3.3 men 0 | m0  102m in  --    arrival       
+ 205.6 C -45 v2.3 men 0 | m0  102m in  --    arrival       
+ 206.1 T -45 v2.0 men 0 | m0  101m in  --    cutting cable 
+ 206.6 C -45 v2.9 men 0 | m0  100m in  --    cutting cable 
+ 207.1 T -45 v4.0 men 0 | m0   98m in  --    cutting cable 
+ 207.6 C -45 v4.8 men 0 | m0   96m in  --    cutting cable 
+ 208.1 T -45 v4.9 men 0 | m0   94m in  --    cutting cable 
+ 208.6 C -45 v4.9 men 0 | m0   92m in  --    cutting cable 
+ 209.1 T -45 v4.9 men 0 | m0   90m in  --    cutting cable 
+ 209.6 C -45 v4.9 men 0 | m0   88m in  --    cutting cable 
+ 210.1 T -45 v4.9 men 0 | m0   86m in  --    cutting cable 
+ 210.6 C -45 v4.9 men 0 | m0   83m in  --    cutting cable 
+ 211.1 T -45 v4.8 men 0 | m0   81m in  --    cutting cable 
+ 211.6 C -45 v4.2 men 0 | m0   79m in  --    cutting cable 
+ 212.1 T -45 v3.4 men 0 | m0   78m in  --    cutting cable 
+ 212.6 C -45 v2.3 men 0 | m0   77m in  --    cutting cable 
+ 213.1 T -45 v1.0 men 0 | m0   76m in  --    cutting cable 
+ 213.6 C -45 v0.8 men 0 | m0   76m in  --    cutting cable 
+ 214.1 T -45 v1.8 men 0 | m0   76m in  --    cutting cable 
+ 214.6 C -45 v2.9 men 0 | m0   77m in  --    cutting cable 
+ 215.1 T -45 v3.7 men 0 | m0   77m in  --    cutting cable 
+ 215.6 C -45 v4.4 men 0 | m0   77m in  --    cutting cable 
+ 216.1 T -45 v4.8 men 0 | m0   77m in  --    cutting cable 
+ 216.6 C -45 v4.9 men 0 | m0   77m in  --    cutting cable 
+ 217.1 T -45 v4.9 men 0 | m0   77m in  --    cutting cable 
+ 217.6 C -45 v4.9 men 0 | m0   77m in  --    cutting cable 
+ 218.1 T -45 v4.9 men 0 | m0   78m in  --    cutting cable 
+ 218.6 C -45 v4.9 men 0 | m0   78m in  --    cutting cable 
+ 219.1 T -45 v4.9 men 0 | m0   79m in  --    cutting cable 
+ 219.6 C -45 v4.9 men 0 | m0   80m in  --    cutting cable 
+ 220.1 T -45 v4.9 men 0 | m0   80m in  --    cutting cable 
+ 220.6 C -45 v4.9 men 0 | m0   81m in  --    cutting cable 
+ 221.1 T -45 v4.9 men 0 | m0   82m in  --    cutting cable 
+ 221.6 C -45 v4.8 men 0 | m0   83m in  --    cutting cable 
+ 222.1 T -45 v4.2 men 0 | m0   84m in  --    cutting cable 
+ 222.6 C -45 v3.3 men 0 | m0   84m in  --    cutting cable 
+ 223.1 T -45 v2.4 men 0 | m0   85m in  --    cutting cable 
+ 223.6 C -45 v1.7 men 0 | m0   85m in  --    cutting cable 
+ 224.1 T -45 v1.0 men 0 | m0   85m in  --    cutting cable 
+ 224.6 C -45 v2.0 men 0 | m0   84m in  --    cutting cable 
+ 225.1 T -45 v3.3 men 0 | m0   83m in  --    cutting cable 
+ 225.6 C -45 v4.2 men 0 | m0   81m in  --    cutting cable 
+ 226.1 T -45 v4.7 men 0 | m0   79m in  --    cutting cable 
+ 226.6 C -45 v4.9 men 0 | m0   76m in  --    cutting cable 
+ 227.1 T -45 v4.9 men 0 | m0   74m in  --    cutting cable 
+ 227.6 C -45 v4.9 men 0 | m0   71m in  --    cutting cable 
+ 228.1 T -45 v4.9 men 0 | m0   69m in  --    cutting cable 
+ 228.6 C -45 v4.9 men 0 | m0   66m in  --    cutting cable 
+ 229.1 T -45 v4.5 men 0 | m0   64m in  --    cutting cable 
+ 229.6 C -45 v3.8 men 0 | m0   62m in  --    cutting cable 
+ 230.1 T -45 v2.9 men 0 | m0   60m in  --    cutting cable 
+ 230.6 C -45 v2.2 men 0 | m0   59m in  --    cutting cable 
+ 231.1 T -45 v2.5 men 0 | m0   58m in  --    cutting cable 
+ 231.6 C -45 v3.5 men 0 | m0   58m in  --    cutting cable 
+ 232.1 T -45 v4.5 men 0 | m0   57m in  --    cutting cable 
+ 232.6 C -45 v4.9 men 0 | m0   56m in  --    cutting cable 
+ 233.1 T -45 v4.9 men 0 | m0   55m in  --    cutting cable 
+ 233.6 C -45 v4.9 men 0 | m0   54m in  --    cutting cable 
+ 234.1 T -45 v4.9 men 0 | m0   54m in  --    cutting cable 
+ 234.6 C -45 v4.9 men 0 | m0   53m in  --    cutting cable 
+ 235.1 T -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 235.6 C -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 236.1 T -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 236.6 C -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 237.1 T -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 237.6 C -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 238.1 T -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 238.6 C -45 v4.9 men 0 | m0   52m in  --    pulling cable 
+ 239.1 T -45 v4.9 men 0 | m0   53m in  --    pulling cable 
+ 239.6 C -45 v4.8 men 0 | m0   53m in  --    pulling cable 
+ 240.1 T -45 v4.0 men 0 | m0   54m in  --    pulling cable 
+ 240.6 C -45 v3.2 men 0 | m0   55m in  --    pulling cable 
+ 241.1 T -45 v2.2 men 0 | m0   55m in  --    pulling cable 
+ 241.6 C -45 v1.8 men 0 | m0   55m in  --    pulling cable 
+ 242.1 T -45 v2.6 men 0 | m0   54m in  --    pulling cable 
+ 242.6 C -45 v3.7 men 0 | m0   53m in  --    pulling cable 
+ 243.1 T -45 v4.6 men 0 | m0   52m in  --    pulling cable 
+ 243.6 C -45 v4.9 men 0 | m0   50m in  --    pulling cable 
+ 244.1 T -45 v4.9 men 0 | m0   49m in  --    pulling cable 
+ 244.6 C -45 v4.9 men 0 | m0   47m in  --    pulling cable 
+ 245.1 T -45 v4.9 men 0 | m0   46m in  --    pulling cable 
+ 245.6 C -45 v4.9 men 0 | m0   45m in  --    pulling cable 
+ 246.1 T -45 v4.8 men 0 | m0   44m in  --    pulling cable 
+ 246.6 C -45 v4.3 men 0 | m0   43m in  --    pulling cable 
+ 247.1 T -45 v3.4 men 0 | m0   43m in  --    pulling cable 
+ 247.6 C -45 v2.4 men 0 | m0   42m in  --    pulling cable 
+ 248.1 T -45 v1.3 men 0 | m0   42m in  --    pulling cable 
+ 248.6 C -45 v1.0 men 0 | m0   41m in  --    pulling cable 
+ 249.1 T -45 v2.0 men 0 | m0   41m in  --    pulling cable 
+ 249.6 C -45 v3.0 men 0 | m0   41m in  --    pulling cable 
+ 250.1 T -45 v3.9 men 0 | m0   40m in  --    pulling cable 
+ 250.6 C -45 v4.6 men 0 | m0   38m in  --    pulling cable 
+ 251.1 T -45 v4.9 men 0 | m0   37m in  --    pulling cable 
+ 251.6 C -45 v4.9 men 0 | m0   35m in  --    pulling cable 
+ 252.1 T -45 v4.9 men 0 | m0   34m in  --    pulling cable 
+ 252.6 C -45 v4.9 men 0 | m0   32m in  --    pulling cable 
+ 253.1 T -45 v4.9 men 0 | m0   31m in  --    pulling cable 
+ 253.6 C -45 v4.9 men 0 | m0   30m in  H-    pulling cable 
+ 254.1 T -45 v4.9 men 0 | m0   29m in  H-    pulling cable 
+ 254.6 C -45 v4.9 men 0 | m0   28m in  H-    pulling cable 
+ 255.1 T -45 v4.9 men 0 | m0   28m in  H-    moving on     
+ 255.6 C -45 v4.9 men 0 | m0   28m in  H-    moving on     
+ 256.1 T -45 v4.9 men 0 | m0   27m in  H-    moving on     
+ 256.6 C -45 v4.9 men 0 | m0   28m in  H-    moving on     
+ 257.1 T -45 v4.9 men 0 | m0   28m in  Hhide reaction: hide
+ 257.6 C -45 v4.9 men 0 | m0   29m in  Hhide reaction: hide
+ 258.1 T -45 v4.9 men 0 | m0   30m in  Hhide reaction: hide
+ 258.6 C -45 v4.5 men 0 | m0   31m in  Hhide reaction: hide
+ 259.1 T -45 v3.7 men 0 | m0   32m in  Hhide reaction: hide
+ 259.6 C -45 v2.8 men 0 | m0   33m in  Hhide reaction: hide
+ 260.1 T -45 v1.9 men 0 | m0   33m in  Hhide reaction: hide
+ 260.6 C -45 v1.1 men 0 | m0   34m in  Hhide reaction: hide
+ 261.1 T -45 v0.9 men 0 | m0   33m in  Hhide reaction: hide
+ 261.6 C -45 v2.3 men 0 | m0   32m in  Hhide reaction: hide
+ 262.1 T -45 v3.7 men 0 | m0   31m in  Hhide reaction: hide
+ 262.6 C -45 v4.4 men 0 | m0   29m in  Hhide reaction: hide
+ 263.1 T -45 v4.7 men 0 | m0   26m in  Hhide reaction: hide
+ 263.6 C -45 v4.9 men 0 | m0   24m in  Hhide reaction: hide
+ 264.1 T -45 v4.9 men 0 | m0   22m in  Hhide reaction: hide
+ 264.6 C -45 v4.9 men 0 | m0   19m in  Hhide reaction: hide
+ 265.1 T -45 v4.9 men 0 | m0   17m in  Hhide reaction: hide
+ 265.6 C -45 v4.9 men 0 | m0   14m in  Hhide reaction: hide box   5px trk39 sc 0.54 iou 0.45 err  0.5m man None z0
+ 266.1 T -45 v4.8 men 0 | m0   12m in  Hhide reaction: hide box  42px trk39 sc 0.71 iou 0.94 err  0.2m man None z1 U
+ 266.6 C -45 v4.2 men 0 | m0   10m in  Hhide reaction: hide box  29px trk39 sc 0.73 iou 0.52 err  0.4m man None z1 U
+ 267.1 T -45 v3.3 men 0 | m0    8m in  Hhide reaction: hide
+ 267.6 C -45 v2.3 men 0 | m0    7m in  Hhide reaction: hide box  48px trk39 sc 0.83 iou 0.61 err  0.6m man None z1 U
+ 268.1 T -45 v2.3 men 0 | m0    6m in  Hhide reaction: hide
+ 268.6 C -45 v3.1 men 0 | m0    5m in  Hhide reaction: hide
+ 269.1 T -45 v4.1 men 0 | m0    4m in  Hhide reaction: hide
+ 269.6 C -45 v4.8 men 0 | m0    3m in  Hhide reaction: hide
+ 270.1 T -45 v4.9 men 0 | m0    4m in  Hhide reaction: hide
+ 270.6 C -45 v4.9 men 0 | m0    6m in  Hhide reaction: hide
+ 271.1 T -45 v4.9 men 0 | m0    8m in  Hhide reaction: hide
+ 271.6 C -45 v4.9 men 0 | m0   11m in  Hhide reaction: hide
+ 272.1 T -45 v4.9 men 0 | m0   13m in  Hhide reaction: hide
+ 272.6 C -45 v4.9 men 0 | m0   15m in  Hhide reaction: hide
+ 273.1 T -45 v4.9 men 0 | m0   18m in  Hhide reaction: hide
+ 273.6 C -45 v4.9 men 0 | m0   20m in  Hhide reaction: hide
+ 274.1 T -45 v4.9 men 0 | m0   23m in  Hhide reaction: hide
+ 274.6 C -45 v4.9 men 0 | m0   25m in  Hhide reaction: hide
+ 275.1 T -45 v4.9 men 0 | m0   28m in  -hide reaction: hide
+ 275.6 C -45 v4.9 men 0 | m0   30m in  -hide reaction: hide
+ 276.1 T -45 v4.9 men 0 | m0   32m in  -hide reaction: hide
+ 276.6 C -45 v4.9 men 0 | m0   35m in  -hide reaction: hide
+ 277.1 T -45 v4.4 men 0 | m0   37m in  -hide reaction: hide
+ 277.6 C -45 v3.6 men 0 | m0   39m in  -hide reaction: hide
+ 278.1 T -45 v2.6 men 0 | m0   41m in  -hide reaction: hide
+ 278.6 C -45 v1.8 men 0 | m0   42m in  -hide reaction: hide
+ 279.1 T -45 v2.1 men 0 | m0   42m in  -hide reaction: hide
+ 279.6 C -45 v3.1 men 0 | m0   43m in  -hide reaction: hide
+ 280.1 T -45 v4.2 men 0 | m0   43m in  -hide reaction: hide
+ 280.6 C -45 v4.9 men 0 | m0   44m in  -hide reaction: hide
+ 281.1 T -45 v4.9 men 0 | m0   46m in  -hide reaction: hide
+ 281.6 C -45 v4.9 men 0 | m0   47m in  -hide reaction: hide
+ 282.1 T -45 v4.9 men 0 | m0   48m in  -hide reaction: hide
+ 282.6 C -45 v4.9 men 0 | m0   50m in  -hide reaction: hide
+ 283.1 T -45 v4.9 men 0 | m0   51m in  -hide reaction: hide
+ 283.6 C -45 v4.7 men 0 | m0   53m in  -hide reaction: hide
+ 284.1 T -45 v4.0 men 0 | m0   54m in  -hide reaction: hide
+ 284.6 C -45 v3.1 men 0 | m0   55m in  -hide reaction: hide
+ 285.1 T -45 v1.9 men 0 | m0   56m in  -hide reaction: hide
+ 285.6 C -45 v1.0 men 0 | m0   56m in  -hide reaction: hide
+ 286.1 T -45 v1.3 men 0 | m0   56m in  -hide reaction: hide
+ 286.6 C -45 v2.4 men 0 | m0   55m in  -hide reaction: hide
+ 287.1 T -45 v3.4 men 0 | m0   53m in  -hide reaction: hide
+ 287.6 C -45 v4.2 men 0 | m0   51m in  -hide reaction: hide
+ 288.1 T -45 v4.7 men 0 | m0   49m in  -hide reaction: hide
+ 288.6 C -45 v4.9 men 0 | m0   47m in  -hide reaction: hide box  11px trk40 sc 0.69 iou 0.64 err  0.8m man None z0
+ 289.1 T -45 v4.9 men 0 | m0   45m in  -hide reaction: hide
+ 289.6 C -45 v4.9 men 0 | m0   43m in  -hide reaction: hide box  12px (no track)
+ 290.1 T -45 v4.9 men 0 | m0   41m in  -hide reaction: hide
+ 290.6 C -45 v4.9 men 0 | m0   39m in  -hide reaction: hide box  14px trk40 sc 0.62 iou 0.75 err  0.9m man None z1
+ 291.1 T -45 v4.9 men 0 | m0   37m in  -hide reaction: hide
+ 291.6 C -45 v4.9 men 0 | m0   35m in  -hide reaction: hide box  17px trk40 sc 0.68 iou 0.58 err  1.0m man None z1
+ 292.1 T -45 v4.9 men 0 | m0   33m in  -hide reaction: hide
+ 292.6 C -45 v4.9 men 0 | m0   31m in  -hide reaction: hide
+ 293.1 T -45 v4.9 men 0 | m0   29m in  Hhide reaction: hide
+ 293.6 C -45 v4.9 men 0 | m0   28m in  Hhide reaction: hide
+ 294.1 T -45 v4.7 men 0 | m0   26m in  Hhide reaction: hide
+ 294.6 C -45 v4.0 men 0 | m0   25m in  Hhide reaction: hide
+ 295.1 T -45 v3.2 men 0 | m0   24m in  Hhide reaction: hide
+ 295.6 C -45 v2.2 men 0 | m0   24m in  Hhide reaction: hide
+ 296.1 T -45 v1.5 men 0 | m0   24m in  Hhide reaction: hide
+ 296.6 C -45 v1.3 men 0 | m0   24m in  Hhide reaction: hide
+ 297.1 T -45 v2.4 men 0 | m0   25m in  Hhide reaction: hide
+ 297.6 C -45 v3.7 men 0 | m0   27m in  Hhide reaction: hide
+ 298.1 T -45 v4.4 men 0 | m0   29m in  Hhide reaction: hide
+ 298.6 C -45 v4.8 men 0 | m0   31m in  Hhide reaction: hide
+ 299.1 T -45 v4.9 men 0 | m0   34m in  -hide reaction: hide
+ 299.6 C -45 v4.9 men 0 | m0   36m in  -hide reaction: hide
+ 300.1 T -45 v4.9 men 0 | m0   38m in  -hide reaction: hide
+ 300.6 C -45 v4.9 men 0 | m0   41m in  -hide reaction: hide
+ 301.1 T -45 v4.7 men 0 | m0   43m in  -hide reaction: hide
+ 301.6 C -45 v4.0 men 0 | m0   45m in  -hide reaction: hide
+ 302.1 T -45 v3.1 men 0 | m0   47m in  -hide reaction: hide
+ 302.6 C -45 v2.3 men 0 | m0   48m in  -hide reaction: hide
+ 303.1 T -45 v2.3 men 0 | m0   49m in  -hide reaction: hide
+ 303.6 C -45 v3.0 men 0 | m0   50m in  -hide reaction: hide
+ 304.1 T -45 v4.1 men 0 | m0   50m in  -hide reaction: hide
+ 304.6 C -45 v4.8 men 0 | m0   51m in  -hide reaction: hide
+ 305.1 T -45 v4.9 men 0 | m0   52m in  -hide reaction: hide
+ 305.6 C -45 v4.9 men 0 | m0   54m in  -hide reaction: hide
+ 306.1 T -45 v4.9 men 0 | m0   55m in  -hide reaction: hide
+ 306.6 C -45 v4.9 men 0 | m0   56m in  -hide reaction: hide
+ 307.1 T -45 v4.9 men 0 | m0   58m in  -hide reaction: hide
+ 307.6 C -45 v4.9 men 0 | m0   59m in  -hide reaction: hide
+ 308.1 T -45 v4.9 men 0 | m0   61m in  -hide reaction: hide
+ 308.6 C -45 v4.9 men 0 | m0   62m in  -hide reaction: hide
+ 309.1 T -45 v4.9 men 0 | m0   64m in  -hide reaction: hide
+ 309.6 C -45 v4.9 men 0 | m0   66m in  -hide reaction: hide
+ 310.1 T -45 v4.9 men 0 | m0   67m in  -hide reaction: hide
+ 310.6 C -45 v4.9 men 0 | m0   69m in  -hide reaction: hide
+ 311.1 T -45 v4.9 men 0 | m0   71m in  -hide reaction: hide
+ 311.6 C -45 v4.9 men 0 | m0   73m in  -hide reaction: hide
+ 312.1 T -45 v4.9 men 0 | m0   75m in  -hide reaction: hide
+ 312.6 C -45 v4.5 men 0 | m0   77m in  -hide reaction: hide
+ 313.1 T -45 v3.7 men 0 | m0   78m in  -hide reaction: hide
+ 313.6 C -45 v2.8 men 0 | m0   80m in  -hide reaction: hide
+ 314.1 T -45 v1.9 men 0 | m0   81m in  -hide reaction: hide
+ 314.6 C -45 v1.7 men 0 | m0   81m in  -hide reaction: hide
+ 315.1 T -45 v2.5 men 0 | m0   82m in  -hide reaction: hide
+ 315.6 C -45 v3.6 men 0 | m0   83m in  -hide reaction: hide
+ 316.1 T -45 v4.5 men 0 | m0   84m in  -hide reaction: hide
+ 316.6 C -45 v4.9 men 0 | m0   86m in  -hide reaction: hide
+ 317.1 T -45 v4.9 men 0 | m0   87m in  -hide reaction: hide
+ 317.6 C -45 v4.9 men 0 | m0   89m in  -hide reaction: hide
+ 318.1 T -45 v4.9 men 0 | m0   91m in  -hide reaction: hide
+ 318.6 C -45 v4.9 men 0 | m0   92m in  -hide reaction: hide
+ 319.1 T -45 v4.4 men 0 | m0   94m in  -hide reaction: hide
+ 319.6 C -45 v3.6 men 0 | m0   95m in  -hide reaction: hide
+ 320.1 T -45 v2.8 men 0 | m0   96m in  -hide reaction: hide
+ 320.6 C -45 v1.9 men 0 | m0   97m in  -hide reaction: hide
+ 321.1 T -45 v1.6 men 0 | m0   97m in  -hide reaction: hide
+ 321.6 C -45 v2.4 men 0 | m0   96m in  -hide reaction: hide
+ 322.1 T -45 v3.5 men 0 | m0   95m in  -hide reaction: hide
+ 322.6 C -45 v4.3 men 0 | m0   94m in  -hide reaction: hide
+ 323.1 T -45 v4.7 men 0 | m0   92m in  -hide reaction: hide
+ 323.6 C -45 v4.9 men 0 | m0   91m in  -hide reaction: hide
+ 324.1 T -45 v4.9 men 0 | m0   89m in  -hide reaction: hide
+ 324.6 C -45 v4.9 men 0 | m0   87m in  -hide reaction: hide
+ 325.1 T -45 v4.9 men 0 | m0   85m in  -hide reaction: hide
+ 325.6 C -45 v4.9 men 0 | m0   84m in  --    reaction: hide
+ 326.1 T -45 v4.9 men 0 | m0   82m in  --    moving on     
+ 326.6 C -45 v4.9 men 0 | m0   81m in  --    moving on     
+ 327.1 T -45 v4.9 men 0 | m0   79m in  --    moving on     
+ 327.6 C -45 v4.9 men 0 | m0   78m in  --    moving on     
+ 328.1 T -45 v4.9 men 0 | m0   76m in  --    moving on     
+ 328.6 C -45 v4.9 men 0 | m0   75m in  --    moving on     
+ 329.1 T -45 v4.9 men 0 | m0   74m in  --    moving on     
+ 329.6 C -45 v4.6 men 0 | m0   73m in  --    moving on     
+ 330.1 T -45 v3.8 men 0 | m0   72m in  --    moving on     
+ 330.6 C -45 v2.9 men 0 | m0   72m in  --    moving on     
+ 331.1 T -45 v1.9 men 0 | m0   72m in  --    moving on     
+ 331.6 C -45 v0.9 men 0 | m0   72m in  --    cutting cable 
+ 332.1 T -45 v0.1 men 0 | m0   72m in  --    cutting cable 
+ 332.6 C -45 v1.2 men 0 | m0   72m in  --    cutting cable 
+ 333.1 T -45 v2.2 men 0 | m0   72m in  --    cutting cable 
+ 333.6 C -45 v3.2 men 0 | m0   72m in  --    cutting cable 
+ 334.1 T -45 v4.3 men 0 | m0   73m in  --    cutting cable 
+ 334.6 C -45 v4.8 men 0 | m0   74m in  --    cutting cable 
+ 335.1 T -45 v4.9 men 0 | m0   76m in  --    cutting cable 
+ 335.6 C -45 v4.9 men 0 | m0   77m in  --    cutting cable 
+ 336.1 T -45 v4.9 men 0 | m0   78m in  --    cutting cable 
+ 336.6 C -45 v4.9 men 0 | m0   79m in  --    cutting cable 
+ 337.1 T -45 v4.9 men 0 | m0   81m in  --    cutting cable 
+ 337.6 C -45 v4.9 men 0 | m0   82m in  --    cutting cable 
+ 338.1 T -45 v4.9 men 0 | m0   84m in  --    cutting cable 
+ 338.6 C -45 v4.9 men 0 | m0   85m in  --    cutting cable 
+ 339.1 T -45 v4.9 men 0 | m0   87m in  --    cutting cable 
+ 339.6 C -45 v4.3 men 0 | m0   88m in  --    cutting cable 
+ 340.1 T -45 v3.4 men 0 | m0   90m in  --    cutting cable 
+ 340.6 C -45 v2.4 men 0 | m0   91m in  --    cutting cable 
+ 341.1 T -45 v1.5 men 0 | m0   91m in  --    cutting cable 
+ 341.6 C -45 v2.0 men 0 | m0   91m in  --    cutting cable 
+ 342.1 T -45 v3.1 men 0 | m0   90m in  --    cutting cable 
+ 342.6 C -45 v4.1 men 0 | m0   89m in  --    cutting cable 
+ 343.1 T -45 v4.8 men 0 | m0   88m in  --    cutting cable 
+ 343.6 C -45 v4.9 men 0 | m0   87m in  --    cutting cable 
+ 344.1 T -45 v4.9 men 0 | m0   86m in  --    cutting cable 
+ 344.6 C -45 v4.9 men 0 | m0   85m in  --    cutting cable 
+ 345.1 T -45 v4.9 men 0 | m0   85m in  --    cutting cable 
+ 345.6 C -45 v4.7 men 0 | m0   84m in  --    cutting cable 
+ 346.1 T -45 v3.9 men 0 | m0   83m in  --    cutting cable 
+ 346.6 C -45 v3.0 men 0 | m0   83m in  --    cutting cable 
+ 347.1 T -45 v2.6 men 0 | m0   82m in  --    cutting cable 
+ 347.6 C -45 v3.3 men 0 | m0   81m in  --    cutting cable 
+ 348.1 T -45 v4.4 men 0 | m0   79m in  --    cutting cable 
+ 348.6 C -45 v4.9 men 0 | m0   77m in  --    cutting cable 
+ 349.1 T -45 v4.9 men 0 | m0   75m in  --    cutting cable 
+ 349.6 C -45 v4.9 men 0 | m0   73m in  --    cutting cable 
+ 350.1 T -45 v4.9 men 0 | m0   70m in  --    cutting cable 
+ 350.6 C -45 v4.9 men 0 | m0   68m in  --    cutting cable  box   1px (no track)
+ 351.1 T -45 v4.9 men 0 | m0   66m in  --    cutting cable 
+ 351.6 C -45 v4.9 men 0 | m0   64m in  --    cutting cable  box  11px (no track)
+ 352.1 T -45 v4.9 men 0 | m0   62m in  --    cutting cable 
+ 352.6 C -45 v4.3 men 0 | m0   60m in  --    cutting cable  box  17px (no track)
+ 353.1 T -45 v3.3 men 0 | m0   58m in  --    cutting cable 
+ 353.6 C -45 v2.2 men 0 | m0   58m in  --    cutting cable  box   6px (no track)
+ 354.1 T -45 v1.1 men 0 | m0   57m in  --    cutting cable 
+ 354.6 C -45 v0.3 men 0 | m0   57m in  --    cutting cable 
+ 355.1 T -45 v1.6 men 0 | m0   57m in  --    cutting cable 
+ 355.6 C -45 v3.0 men 0 | m0   56m in  --    cutting cable 
+ 356.1 T -45 v3.9 men 0 | m0   56m in  --    cutting cable 
+ 356.6 C -45 v4.7 men 0 | m0   55m in  --    cutting cable 
+ 357.1 T -45 v4.9 men 0 | m0   54m in  --    cutting cable 
+ 357.6 C -45 v4.9 men 0 | m0   53m in  --    cutting cable 
+ 358.1 T -45 v4.9 men 0 | m0   52m in  --    cutting cable 
+ 358.6 C -45 v4.9 men 0 | m0   51m in  --    cutting cable 
+ 359.1 T -45 v4.9 men 0 | m0   50m in  --    cutting cable 
+ 359.6 C -45 v4.9 men 0 | m0   49m in  --    cutting cable 
+ 360.1 T -45 v4.9 men 0 | m0   49m in  --    cutting cable 
+ 360.6 C -45 v4.9 men 0 | m0   49m in  --    cutting cable 
+ 361.1 T -45 v4.9 men 0 | m0   48m in  --    cutting cable 
+ 361.6 C -45 v4.9 men 0 | m0   48m in  --    cutting cable 
+ 362.1 T -45 v4.8 men 0 | m0   48m in  --    cutting cable 
+ 362.6 C -45 v4.2 men 0 | m0   48m in  --    cutting cable 
+ 363.1 T -45 v3.3 men 0 | m0   48m in  --    cutting cable 
+ 363.6 C -45 v2.4 men 0 | m0   48m in  --    cutting cable 
+ 364.1 T -45 v1.3 men 0 | m0   48m in  --    cutting cable 
+ 364.6 C -45 v0.5 men 0 | m0   48m in  --    cutting cable 
+ 365.1 T -45 v0.2 men 0 | m0   49m in  --    cutting cable 
+ 365.6 C -45 v0.1 men 0 | m0   49m in  --    cutting cable 
+ 366.1 T -45 v0.0 men 0 | m0   49m in  --    cutting cable 
+ 366.6 C -45 v0.0 men 0 | m0   48m in  --    cutting cable 
+ 367.1 T -45 v0.0 men 0 | m0   49m in  --    cutting cable 
+ 367.6 C -45 v0.0 men 0 | m0   49m in  --    cutting cable 
+ 368.1 T -45 v0.0 men 0 | m0   49m in  --    cutting cable 
+ 368.6 C -45 v0.0 men 0 | m0   49m in  --    cutting cable 
+ 369.1 T -45 v0.0 men 0 | m0   49m in  --    pulling cable 
+ 369.6 C -45 v0.0 men 0 | m0   49m in  --    pulling cable 
+ 370.1 T -45 v0.0 men 0 | m0   49m in  --    pulling cable 
+ 370.6 C -45 v0.0 men 0 | m0   49m in  --    pulling cable 
+ 371.1 T -45 v0.0 men 0 | m0   48m in  --    pulling cable 
+ 371.6 C -45 v0.0 men 0 | m0   48m in  --    pulling cable 
+{"night": true, "threats": 1, "valid": 0, "false_alarms": 0, "missed": 1, "end": "landed", "time_s": 371.7}

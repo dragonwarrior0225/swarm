@@ -1,0 +1,44 @@
+
+$ python3 dbg/an1209d/cmp_day.py c40/tmp_s264_plan.json c40/tmp_s264_cand c40/tmp_s264_base
+== c40/tmp_s264_cand vs c40/tmp_s264_base: 453 paired day theft seeds
+   crew 1: seeds  202 | base  10 missed +   0 FA =  10 | cand   8 +   1 =   9 | diff -0.005 +- 0.013/seed
+   crew 2: seeds  164 | base  13 missed +   2 FA =  15 | cand  10 +   2 =  12 | diff -0.018 +- 0.018/seed
+   crew 3: seeds   58 | base   4 missed +   4 FA =   8 | cand   5 +   1 =   6 | diff -0.034 +- 0.049/seed
+   crew 4: seeds   22 | base   5 missed +   0 FA =   5 | cand   8 +   1 =   9 | diff +0.182 +- 0.107/seed
+   crew 5: seeds    7 | base   1 missed +   0 FA =   1 | cand   1 +   1 =   2 | diff +0.143 +- 0.340/seed
+   re-weighted per 2000 seeds: base 34.6 -> cand 34.1 | diff -0.5 +- 5.5 (z -0.08)
+   coverage 1.0000 -> 1.0000 | not landed 0 | cand verdicts {'valid': 795, 'repeat': 3, 'no_object': 3} | base verdicts {'valid': 794, 'repeat': 5, 'no_object': 1}
+
+$ python3 dbg/an1209d/day_funnel.py c40/tmp_s264_base --crew
+day theft seeds 453 {1: 202, 2: 164, 3: 58, 4: 22, 5: 7}
+total per 2000: 34.6  (missed 29.3, FA 5.3)
+per 2000 by crew: {1: 8.9, 2: 12.8, 3: 7.2, 4: 4.5, 5: 1.1}
+    8   7.4  MISS held as a reported man   1:0.0 2:1.7 3:2.7 4:1.8 5:1.1
+    7   6.1  MISS sure only while outside the fence   1:2.7 2:2.6 3:0.0 4:0.9 5:0.0
+    5   4.4  FA repeat   1:0.0 2:0.9 3:3.6 4:0.0 5:0.0
+    5   4.3  MISS close-up never sure (p < 0.6)   1:1.8 2:2.6 3:0.0 4:0.0 5:0.0
+    4   3.6  MISS never close-up'd   1:1.8 2:0.0 3:0.9 4:0.9 5:0.0
+    3   2.7  MISS box gate wait, never settled   1:0.9 2:0.9 3:0.0 4:0.9 5:0.0
+    3   2.6  MISS half hidden veto   1:0.9 2:1.7 3:0.0 4:0.0 5:0.0
+    2   1.7  MISS unsure, never settled   1:0.0 2:1.7 3:0.0 4:0.0 5:0.0
+    1   0.9  MISS put off (fence / far) and not taken up   1:0.9 2:0.0 3:0.0 4:0.0 5:0.0
+    1   0.9  FA no_object   1:0.0 2:0.9 3:0.0 4:0.0 5:0.0
+
+$ python3 dbg/an1209d/day_funnel.py c40/tmp_s264_cand --crew
+day theft seeds 453 {1: 202, 2: 164, 3: 58, 4: 22, 5: 7}
+total per 2000: 34.1  (missed 28.6, FA 5.5)
+per 2000 by crew: {1: 8.0, 2: 10.2, 3: 5.4, 4: 8.2, 5: 2.3}
+   10   9.2  MISS held as a reported man   1:0.9 2:1.7 3:2.7 4:2.7 5:1.1
+    6   5.3  MISS put off (fence / far) and not taken up   1:0.0 2:2.6 3:0.9 4:1.8 5:0.0
+    5   4.3  MISS close-up never sure (p < 0.6)   1:1.8 2:2.6 3:0.0 4:0.0 5:0.0
+    4   3.6  MISS never close-up'd   1:1.8 2:0.0 3:0.9 4:0.9 5:0.0
+    3   2.9  FA repeat   1:0.0 2:0.9 3:0.9 4:0.0 5:1.1
+    3   2.7  MISS box gate wait, never settled   1:0.9 2:0.0 3:0.0 4:1.8 5:0.0
+    3   2.7  FA no_object   1:0.9 2:0.9 3:0.0 4:0.9 5:0.0
+    2   1.7  MISS unsure, never settled   1:0.0 2:1.7 3:0.0 4:0.0 5:0.0
+    1   0.9  MISS sure only while outside the fence   1:0.9 2:0.0 3:0.0 4:0.0 5:0.0
+    1   0.9  MISS half hidden veto   1:0.9 2:0.0 3:0.0 4:0.0 5:0.0
+
+trigger flights 146 of 453: base missed 15 FA 3 | cand missed 14 FA 3
+cand not landed 0 | landing time mean 374.2 vs 372.8 | latest 381.0 | coverage 1.0 vs 1.0 | score 0.9667 vs 0.9535
+Tracebacks 0

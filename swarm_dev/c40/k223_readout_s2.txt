@@ -1,0 +1,16 @@
+stage 2: theft seeds with both flights 700 of 700 | empty nights flown 180 of 180
+  ALL theft nights       seeds  700 men 1058 | v215 missed  79 FA  31 = 110 (0.157/seed) | v223 missed  44 FA  14 =  58 (0.083/seed) | difference -0.0743 +- 0.0184 per seed, z -4.03
+  dark (v215 stood off)  seeds  152 men  238 | v215 missed  14 FA   4 =  18 (0.118/seed) | v223 missed   7 FA   2 =   9 (0.059/seed) | difference -0.0592 +- 0.0284 per seed, z -2.09
+  dim/moonlit            seeds  548 men  820 | v215 missed  65 FA  27 =  92 (0.168/seed) | v223 missed  37 FA  12 =  49 (0.089/seed) | difference -0.0785 +- 0.0222 per seed, z -3.54
+  crew of 1              seeds  462 men  462 | v215 missed  33 FA  16 =  49 (0.106/seed) | v223 missed   2 FA   4 =   6 (0.013/seed) | difference -0.0931 +- 0.0158 per seed, z -5.90
+  crew of 2              seeds  146 men  292 | v215 missed  15 FA   6 =  21 (0.144/seed) | v223 missed  13 FA   1 =  14 (0.096/seed) | difference -0.0479 +- 0.0427 per seed, z -1.12
+  crew of 3              seeds   69 men  207 | v215 missed  18 FA   4 =  22 (0.319/seed) | v223 missed  18 FA   6 =  24 (0.348/seed) | difference +0.0290 +- 0.1032 per seed, z +0.28
+  crew of 4              seeds   18 men   72 | v215 missed  11 FA   5 =  16 (0.889/seed) | v223 missed   8 FA   2 =  10 (0.556/seed) | difference -0.3333 +- 0.2557 per seed, z -1.30
+  crew of 5              seeds    5 men   25 | v215 missed   2 FA   0 =   2 (0.400/seed) | v223 missed   3 FA   1 =   4 (0.800/seed) | difference +0.4000 +- 0.2449 per seed, z +1.63
+  modes (v223, v215): {('night', 'legacy'): 548, ('night', 'night'): 152}
+  empty nights: v223 false alarms 0 on 180 seeds | flew the night patrol on 180 | seeds with threats (must be 0): 0
+  flights not landed or ended otherwise: 0 []
+  per 2000 seeds (400 theft nights, 600 empty nights; empties against 0 for v215): -29.7 mistakes, about +0.074 score
+  seed score (plain mean) theft nights: v215 0.9378 -> v223 0.9734 | empties v223 0.9895
+  act ms under load: p99 median 510, worst max 1051363
+  RULE: SHIP (pending the quiet-machine timing check) (z -4.03 against -2.18, empties FA 0 against 2)

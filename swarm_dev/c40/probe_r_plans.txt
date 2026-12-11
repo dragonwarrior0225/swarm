@@ -1,0 +1,4 @@
+v100|{"route":"v100","tilt":-45,"takeoff_s":0,"speed":5,"height":17,"weave":0,"lens":"thermal"}
+A3|{"route":"rings","insets":[7,19,7],"dir":1,"tilt":-45,"takeoff_s":0,"speed":5,"height":17,"weave":0,"lens":"thermal"}
+A3t30|{"route":"rings","insets":[7,19,7],"dir":1,"tilt":-30,"takeoff_s":0,"speed":5,"height":17,"weave":0,"lens":"thermal"}
+B3|{"route":"rings","insets":[7,19,7],"dir":-1,"tilt":-45,"takeoff_s":0,"speed":5,"height":17,"weave":0,"lens":"thermal"}

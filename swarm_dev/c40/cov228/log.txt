@@ -1,0 +1,26 @@
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "10310318150847403748966945335897934380", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9978, "verdicts": [], "end": "landed", "coverage": 0.9975, "max_h": 20.52, "act_ms_p99": 604.6, "act_ms_max": 780.5, "mode": "night"}
+{"seed": "100103349747223323848020461174129522957", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9983, "verdicts": [], "end": "landed", "coverage": 0.9981, "max_h": 20.52, "act_ms_p99": 590.9, "act_ms_max": 724.8, "mode": "night"}
+{"seed": "100994987826164667011803285747529690835", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9826, "verdicts": [], "end": "landed", "coverage": 0.9807, "max_h": 20.53, "act_ms_p99": 593.0, "act_ms_max": 815.9, "mode": "night"}
+{"seed": "42136231880093231770971587862064913160", "night": true, "threats": 1, "valid": 1, "fa": 0, "missed": 0, "score": 0.9733, "verdicts": ["valid"], "end": "landed", "coverage": 0.8664, "max_h": 20.53, "act_ms_p99": 602.5, "act_ms_max": 789.8, "mode": "night"}
+{"seed": "154794524656505962663478119115977365709", "night": true, "threats": 1, "valid": 1, "fa": 0, "missed": 0, "score": 0.9711, "verdicts": ["valid"], "end": "landed", "coverage": 0.8555, "max_h": 20.53, "act_ms_p99": 597.4, "act_ms_max": 735.2, "mode": "night"}
+{"seed": "186928083054567382335936780394025179468", "night": true, "threats": 3, "valid": 3, "fa": 0, "missed": 0, "score": 0.9579, "verdicts": ["valid", "valid", "valid"], "end": "landed", "coverage": 0.7896, "max_h": 20.52, "act_ms_p99": 597.8, "act_ms_max": 824.3, "mode": "night"}
+{"seed": "219368011604739119522118421521053244203", "night": true, "threats": 2, "valid": 2, "fa": 0, "missed": 0, "score": 0.9741, "verdicts": ["valid", "valid"], "end": "landed", "coverage": 0.8706, "max_h": 20.5, "act_ms_p99": 605.1, "act_ms_max": 843.4, "mode": "night"}
+{"seed": "19344874791743993290057651053123791455", "night": true, "threats": 1, "valid": 1, "fa": 0, "missed": 0, "score": 0.9999, "verdicts": ["valid"], "end": "landed", "coverage": 0.9997, "max_h": 20.52, "act_ms_p99": 598.0, "act_ms_max": 801.7, "mode": "night"}
+{"seed": "148561131119393921900955069160219967563", "night": true, "threats": 2, "valid": 2, "fa": 0, "missed": 0, "score": 0.9533, "verdicts": ["valid", "valid"], "end": "landed", "coverage": 0.7667, "max_h": 20.53, "act_ms_p99": 604.2, "act_ms_max": 794.0, "mode": "night"}
+{"seed": "218501673778365534220455518173701257963", "night": true, "threats": 2, "valid": 2, "fa": 0, "missed": 0, "score": 0.9795, "verdicts": ["valid", "valid"], "end": "landed", "coverage": 0.8975, "max_h": 20.53, "act_ms_p99": 607.0, "act_ms_max": 734.8, "mode": "night"}
+{"seed": "192823870098696947022844484723156115325", "night": true, "threats": 3, "valid": 3, "fa": 0, "missed": 0, "score": 0.9999, "verdicts": ["valid", "valid", "valid"], "end": "landed", "coverage": 0.9997, "max_h": 20.51, "act_ms_p99": 608.2, "act_ms_max": 716.4, "mode": "night"}
+{"seed": "12278870899747949136015786888899860797", "night": true, "threats": 2, "valid": 2, "fa": 0, "missed": 0, "score": 0.9375, "verdicts": ["valid", "valid"], "end": "landed", "coverage": 0.6873, "max_h": 20.5, "act_ms_p99": 613.5, "act_ms_max": 743.4, "mode": "night"}
+{"seed": "107688656393102320050192342810007822595", "night": true, "threats": 3, "valid": 3, "fa": 0, "missed": 0, "score": 0.9981, "verdicts": ["valid", "valid", "valid"], "end": "landed", "coverage": 0.9907, "max_h": 20.52, "act_ms_p99": 601.7, "act_ms_max": 786.2, "mode": "night"}

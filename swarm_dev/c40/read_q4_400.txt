@@ -1,0 +1,82 @@
+
+$ python3 dbg/an1209d/cmp_day.py c40/dev_day1209.json c40/tmp_q4_400
+== c40/tmp_q4_400 vs logged base: 400 paired day theft seeds
+   crew 1: seeds  172 | base   9 missed +   1 FA =  10 | cand  10 +   0 =  10 | diff +0.000 +- 0.008/seed
+   crew 2: seeds  144 | base  12 missed +   5 FA =  17 | cand  12 +   2 =  14 | diff -0.021 +- 0.032/seed
+   crew 3: seeds   56 | base   8 missed +   4 FA =  12 | cand   4 +   4 =   8 | diff -0.071 +- 0.050/seed
+   crew 4: seeds   21 | base   5 missed +   1 FA =   6 | cand   5 +   0 =   5 | diff -0.048 +- 0.048/seed
+   crew 5: seeds    7 | base   3 missed +   1 FA =   4 | cand   1 +   0 =   1 | diff -0.429 +- 0.297/seed
+   re-weighted per 2000 seeds: base 48.4 -> cand 37.4 | diff -11.0 +- 6.0 (z -1.85)
+   coverage 1.0000 -> 1.0000 | not landed 0 | cand verdicts {'valid': 715, 'no_object': 1, 'repeat': 5}
+
+$ python3 dbg/an1209d/day_funnel.py c40/tmp_q4_400 --crew
+day theft seeds 400 {1: 172, 2: 144, 3: 56, 4: 21, 5: 7}
+total per 2000: 37.4  (missed 31.8, FA 5.7)
+per 2000 by crew: {1: 10.5, 2: 13.6, 3: 7.4, 4: 4.8, 5: 1.1}
+    8   7.8  MISS held as a reported man   1:0.0 2:1.9 3:2.8 4:1.9 5:1.1
+    7   7.0  MISS sure only while outside the fence   1:3.1 2:2.9 3:0.0 4:1.0 5:0.0
+    5   5.0  MISS close-up never sure (p < 0.6)   1:2.1 2:2.9 3:0.0 4:0.0 5:0.0
+    5   4.7  FA repeat   1:0.0 2:1.0 3:3.7 4:0.0 5:0.0
+    4   4.0  MISS never close-up'd   1:2.1 2:0.0 3:0.9 4:1.0 5:0.0
+    3   3.0  MISS box gate wait, never settled   1:1.0 2:1.0 3:0.0 4:1.0 5:0.0
+    2   2.0  MISS half hidden veto   1:1.0 2:1.0 3:0.0 4:0.0 5:0.0
+    2   1.9  MISS unsure, never settled   1:0.0 2:1.9 3:0.0 4:0.0 5:0.0
+    1   1.0  MISS put off (fence / far) and not taken up   1:1.0 2:0.0 3:0.0 4:0.0 5:0.0
+    1   1.0  FA no_object   1:0.0 2:1.0 3:0.0 4:0.0 5:0.0
+
+$ python3 dbg/an1209d/lb_stats.py c40/tmp_q4_400
+flights 400 look-backs 38 mean s 1.1
+    1 ('new man is NOT M', 'alibi', "at M's place: M", 'no later close-up')
+    1 ('new man is NOT M', 'alibi', "at M's place: M", 'reported valid')
+    1 ('new man is NOT M', 'nobody him', "at M's place: M", 'reported valid')
+    1 ('new man is NOT M', 'nobody him', "at M's place: nobody boxed", 'held as M')
+    1 ('new man is NOT M', 'nobody him', "at M's place: nobody boxed", 'held as another man')
+    1 ('new man is NOT M', 'nobody him', "at M's place: nobody boxed", 'no later close-up')
+    1 ('new man is NOT M', 'nobody him', "at M's place: other (2)", 'no later close-up')
+    6 ('new man truly M', 'nobody him', "at M's place: nobody boxed", 'held as M')
+   17 ('new man truly M', 'nobody him', "at M's place: nobody boxed", 'no later close-up')
+    1 ('new man truly M', 'nobody him', "at M's place: other (0)", 'no later close-up')
+    1 ('new man unknown', 'alibi', "at M's place: M", 'no later close-up')
+    2 ('new man unknown', 'nobody him', "at M's place: nobody boxed", 'held as M')
+    3 ('new man unknown', 'nobody him', "at M's place: nobody boxed", 'no later close-up')
+    1 ('new man unknown', 'nobody him', "at M's place: nobody boxed", 'unsure')
+
+$ python3 dbg/an1209d/by_stats.py c40/tmp_q4_400
+flights 400
+    14 ('   why not reported:', 'not whole')
+    80 ('   why not reported:', 'outside/at fence')
+    17 ('   why not reported:', 'score < 0.85')
+     4 ('not a thief (badbox)', 'held WRONG')
+     5 ('not a thief (badbox)', 'new, not reported')
+     2 ('not a thief (badbox)', 'new, reported')
+     1 ('not a thief (none)', 'held WRONG')
+     2 ('not a thief (none)', 'new, not reported')
+    14 ('thief NOT yet reported', 'held WRONG')
+   111 ('thief NOT yet reported', 'new, not reported')
+    59 ('thief NOT yet reported', 'new, reported')
+   271 ('thief already reported', 'held right')
+     4 ('thief already reported', 'new, not reported')
+reports: {('bystander report', 'valid'): 61, ('main report', 'no_object'): 1, ('main report', 'repeat'): 5, ('main report', 'valid'): 654}
+reported men taken for new as bystanders:
+    ('23081374', 318.2, 0.963, 'look', 0.002, {'0': 1.479, '1': 0.981}, [1], False)
+    ('12485364', 265.8, 0.755, 'look', 0.112, {'0': 1.5, '1': 0.569, '2': 0.918}, [0], False)
+    ('91639499', 169.3, 0.692, 'look', 0.367, {'0': 1.981, '1': 1.405, '2': 1.308, '3': 1.29}, [2], False)
+    ('19838904', 127.8, 0.838, 'look', 0.28, {'0': 1.412, '1': 1.009, '2': 1.013}, [0], False)
+unreported whole inside bystanders scored < 0.85: (p, refiner q, raw IoU, refined IoU)
+    (0.659, None, 0.869, None)
+    (0.698, None, 0.83, None)
+    (0.675, None, 0.796, None)
+    (0.657, None, 0.839, None)
+    (0.621, None, 0.853, None)
+    (0.665, None, 0.668, None)
+    (0.692, None, 0.543, None)
+    (0.677, None, 0.903, None)
+    (0.734, None, 0.841, None)
+    (0.63, None, 0.614, None)
+    (0.647, None, 0.545, None)
+    (0.646, None, 0.54, None)
+    (0.631, None, 0.721, None)
+    (0.676, None, 0.782, None)
+    (0.641, None, 0.562, None)
+    (0.666, None, 0.754, None)
+    (0.798, None, 0.768, None)

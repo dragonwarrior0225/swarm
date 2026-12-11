@@ -1,0 +1,1 @@
+{"takeoff_s": 0, "start_s": 228, "route": "loop", "inset": 19.5, "dir": 1, "overlap_m": 40, "speed": 5, "height": 19.5, "tilt": -25, "weave": 30, "weave_s": 4, "lens": "thermal", "lighthouse": {"rate": 45, "tilts": [-20, -20, -48]}}

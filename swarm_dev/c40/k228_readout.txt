@@ -1,0 +1,5 @@
+empty: pairs 90 (missing 0) | all landed True | latest landing 374 s | mop-up ran in 89 | verdict lists equal in 90
+     mistakes v223 0 -> v228 0 | false alarms 0 -> 0 | coverage 0.9876 -> 0.9927 (+0.0051) | seed score 0.9888 -> 0.9934 (+0.0046)
+theft: pairs 90 (missing 0) | all landed True | latest landing 376 s | mop-up ran in 50 | verdict lists equal in 90
+     mistakes v223 9 -> v228 9 | false alarms 1 -> 1 | coverage 0.9654 -> 0.9704 (+0.0050) | seed score 0.9679 -> 0.9689 (+0.0010)
+rule (a) landings True | (b) mistakes True | (c) coverage True | (d) timing: run dbg/time_agent.py | flights only: PASS

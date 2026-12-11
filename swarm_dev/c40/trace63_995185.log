@@ -1,0 +1,160 @@
+pybullet build time: Nov 22 2026 16:11:21
+  40.1 T -20 v3.0 men 0 | m0  125m in  --    arrival       
+  40.6 T -45 v2.1 men 0 | m0  124m in  --    arrival       
+  41.1 C -45 v1.7 men 0 | m0  123m in  --    arrival       
+  41.6 T -20 v2.3 men 0 | m0  121m in  --    arrival       
+  42.1 T -45 v3.4 men 0 | m0  120m in  --    arrival       
+  42.6 C -45 v4.2 men 0 | m0  119m in  --    arrival       
+  43.1 T -20 v4.8 men 0 | m0  118m in  --    arrival       
+  43.6 T -45 v4.9 men 0 | m0  116m in  --    arrival       
+  44.1 C -45 v4.9 men 0 | m0  115m in  --    arrival       
+  44.6 T -20 v4.9 men 0 | m0  113m in  --    arrival       
+  45.1 T -45 v4.9 men 0 | m0  112m in  --    arrival       
+  45.6 C -45 v4.9 men 0 | m0  111m in  --    arrival       
+  46.1 T -20 v4.9 men 0 | m0  110m in  --    arrival       
+  46.6 T -45 v4.9 men 0 | m0  109m in  --    arrival       
+  47.1 C -45 v4.9 men 0 | m0  108m in  --    arrival       
+  47.6 T -20 v4.9 men 0 | m0  107m in  --    arrival       
+  48.1 T -45 v4.9 men 0 | m0  106m in  --    arrival       
+  48.6 C -45 v4.9 men 0 | m0  106m in  --    arrival       
+  49.1 T -20 v4.9 men 0 | m0  105m in  --    arrival       
+  49.6 T -45 v4.9 men 0 | m0  104m in  --    arrival       
+  50.1 C -45 v4.9 men 0 | m0  103m in  --    arrival       
+  50.6 T -20 v4.9 men 0 | m0  103m in  --    arrival       
+  51.1 T -45 v4.2 men 0 | m0  102m in  --    arrival       
+  51.6 C -45 v3.4 men 0 | m0  101m in  --    arrival       
+  52.1 T -20 v2.4 men 0 | m0  101m in  --    arrival       
+  52.6 T -45 v1.7 men 0 | m0  100m in  --    arrival       
+  53.1 C -45 v2.0 men 0 | m0   99m in  --    arrival        box   9px (no track)
+  53.6 T -20 v3.1 men 0 | m0   97m in  --    arrival        box  13px (no track)
+  54.1 T -45 v4.1 men 0 | m0   94m in  --    arrival       
+  54.6 C -45 v4.8 men 0 | m0   92m in  --    arrival        box  10px (no track)
+  55.1 T -20 v4.9 men 0 | m0   89m in  --    arrival        box  12px trk6 sc 0.57 iou 0.42 err  0.3m man None z0
+  55.6 T -45 v4.9 men 1 | m0   86m in  --    arrival       
+  56.1 C -45 v4.9 men 1 | m0   83m in  --    arrival        box  11px (no track)
+  56.6 T -20 v4.9 men 1 | m0   80m in  --    arrival        box  22px trk8 sc 0.82 iou 0.81 err  0.9m man None z0
+  57.1 T -45 v4.9 men 1 | m0   77m in  --    arrival       
+  57.6 C -45 v4.3 men 1 | m0   75m in  --    arrival        box  12px (no track)
+  58.1 T -20 v3.5 men 1 | m0   73m in  --    cutting cable 
+  58.6 T -45 v2.5 men 1 | m0   72m in  --    cutting cable 
+  59.1 C -45 v1.5 men 1 | m0   71m in  --    cutting cable  box  11px (no track)
+  59.6 T -20 v1.3 men 1 | m0   71m in  --    cutting cable 
+  60.1 T -45 v2.3 men 1 | m0   71m in  --    cutting cable 
+  60.6 C -45 v3.3 men 1 | m0   71m in  --    cutting cable 
+  61.1 T -20 v4.2 men 1 | m0   71m in  --    cutting cable 
+  61.6 T -45 v4.7 men 1 | m0   71m in  --    cutting cable 
+  62.1 C -45 v4.9 men 1 | m0   70m in  --    cutting cable 
+  62.6 T -20 v4.9 men 1 | m0   70m in  --    cutting cable 
+  63.1 T -45 v4.9 men 1 | m0   70m in  --    cutting cable 
+  63.6 C -45 v4.9 men 1 | m0   71m in  --    cutting cable 
+  64.1 T -20 v4.9 men 1 | m0   71m in  --    cutting cable 
+  64.6 T -45 v4.9 men 1 | m0   71m in  --    cutting cable 
+  65.1 C -45 v4.9 men 1 | m0   72m in  --    cutting cable 
+  65.6 T -20 v4.9 men 1 | m0   72m in  --    cutting cable 
+  66.1 T -45 v4.9 men 1 | m0   73m in  --    cutting cable 
+  66.6 C -45 v4.9 men 1 | m0   73m in  --    cutting cable 
+  67.1 T -20 v4.9 men 1 | m0   74m in  --    cutting cable 
+  67.6 T -45 v4.7 men 1 | m0   75m in  --    cutting cable 
+  68.1 C -45 v4.0 men 1 | m0   76m in  --    cutting cable 
+  68.6 T -20 v3.1 men 1 | m0   76m in  --    cutting cable 
+  69.1 T -45 v2.2 men 1 | m0   77m in  --    cutting cable 
+  69.6 C -45 v1.4 men 1 | m0   77m in  --    cutting cable 
+  70.1 T -20 v1.0 men 1 | m0   76m in  --    cutting cable 
+  70.6 T -45 v2.2 men 1 | m0   76m in  --    cutting cable 
+  71.1 C -45 v3.5 men 1 | m0   74m in  --    cutting cable  box  13px (no track)
+  71.6 T -20 v4.5 men 1 | m0   72m in  --    cutting cable  box  23px trk8 sc 0.70 iou 0.94 err  0.5m man 0 z1
+  72.1 T -45 v4.8 men 1 | m0   70m in  --    cutting cable 
+  72.6 C -45 v4.9 men 1 | m0   67m in  --    cutting cable  box  12px (no track)
+  73.1 T -20 v4.9 men 1 | m0   65m in  --    cutting cable  box  23px trk8 sc 0.74 iou 0.81 err  0.3m man 0 z1
+  73.6 T -45 v4.9 men 1 | m0   62m in  --    cutting cable 
+  74.1 C -45 v4.9 men 1 | m0   60m in  --    cutting cable  box  13px trk8 sc 0.60 iou 0.42 err  0.9m man 0 z1
+  74.6 T -20 v4.9 men 1 | m0   57m in  --    cutting cable  box  25px trk8 sc 0.78 iou 0.79 err  0.6m man 0 z1
+  75.1 T -45 v4.6 men 1 | m0   55m in  --    cutting cable 
+  75.6 C -45 v3.8 men 1 | m0   53m in  --    cutting cable  box  14px trk8 sc 0.60 iou 0.60 err  1.1m man 0 z1
+  76.1 T -20 v2.9 men 1 | m0   51m in  --    cutting cable  box  26px trk8 sc 0.86 iou 0.78 err  0.4m man 0 z1
+  76.6 T -45 v2.3 men 1 | m0   50m in  --    cutting cable 
+  77.1 C -45 v2.7 men 1 | m0   49m in  --    cutting cable 
+  77.6 T -20 v3.7 men 1 | m0   49m in  --    cutting cable 
+  78.1 T -45 v4.6 men 1 | m0   48m in  --    cutting cable 
+  78.6 C -45 v4.9 men 1 | m0   48m in  --    cutting cable 
+  79.1 T -20 v4.9 men 1 | m0   47m in  --    cutting cable 
+  79.6 T -45 v4.9 men 1 | m0   47m in  --    cutting cable 
+  80.1 C -45 v4.9 men 1 | m0   46m in  --    cutting cable 
+  80.6 T -20 v4.9 men 1 | m0   46m in  --    cutting cable 
+  81.1 T -45 v4.9 men 1 | m0   46m in  --    cutting cable 
+  81.6 C -45 v4.9 men 1 | m0   46m in  --    cutting cable 
+  82.1 T -20 v4.9 men 1 | m0   46m in  --    cutting cable 
+  82.6 T -45 v4.9 men 1 | m0   47m in  --    cutting cable 
+  83.1 C -45 v4.9 men 1 | m0   47m in  --    cutting cable 
+  83.6 T -20 v4.9 men 1 | m0   48m in  --    cutting cable 
+  84.1 T -45 v4.9 men 1 | m0   48m in  --    cutting cable 
+  84.6 C -45 v4.9 men 1 | m0   49m in  --    cutting cable 
+  85.1 T -20 v4.9 men 1 | m0   50m in  --    cutting cable 
+  85.6 T -45 v4.7 men 1 | m0   51m in  --    cutting cable 
+  86.1 C -45 v4.0 men 1 | m0   52m in  --    cutting cable 
+  86.6 T -20 v3.1 men 1 | m0   53m in  --    cutting cable 
+  87.1 T -45 v2.2 men 1 | m0   53m in  --    cutting cable 
+  87.6 C -45 v1.9 men 1 | m0   53m in  --    cutting cable 
+  88.1 T -20 v2.9 men 1 | m0   53m in  --    cutting cable 
+  88.6 T -45 v3.9 men 1 | m0   52m in  --    cutting cable 
+  89.1 C -45 v4.8 men 1 | m0   51m in  --    cutting cable 
+  89.6 T -20 v4.9 men 1 | m0   50m in  --    cutting cable 
+  90.1 T -45 v4.9 men 1 | m0   49m in  --    cutting cable 
+  90.6 C -45 v4.9 men 1 | m0   48m in  --    cutting cable 
+  91.1 T -20 v4.9 men 1 | m0   48m in  --    cutting cable 
+  91.6 T -45 v4.9 men 1 | m0   47m in  --    cutting cable 
+  92.1 C -45 v4.9 men 1 | m0   46m in  --    cutting cable 
+  92.6 T -20 v4.5 men 1 | m0   46m in  --    cutting cable 
+  93.1 T -45 v3.7 men 1 | m0   46m in  --    cutting cable 
+  93.6 C -45 v2.7 men 1 | m0   46m in  --    cutting cable 
+  94.1 T -20 v1.5 men 1 | m0   45m in  --    cutting cable 
+  94.6 T -45 v0.8 men 1 | m0   45m in  --    cutting cable 
+  95.1 C -45 v1.6 men 1 | m0   45m in  --    cutting cable  box   8px trk8 sc 0.88 iou 0.53 err  0.7m man 0 z1
+  95.6 T -20 v2.7 men 1 | m0   44m in  --    cutting cable 
+  96.1 T -45 v3.7 men 1 | m0   43m in  --    cutting cable 
+  96.6 C -45 v4.5 men 1 | m0   41m in  --    cutting cable  box   4px (no track)
+  97.1 T -20 v4.9 men 1 | m0   39m in  --    cutting cable 
+  97.6 T -45 v4.9 men 1 | m0   37m in  --    cutting cable 
+  98.1 C -45 v4.9 men 1 | m0   35m in  --    cutting cable  box  12px trk8 sc 0.82 iou 0.75 err  1.0m man 0 z1
+  98.6 T -20 v4.9 men 1 | m0   33m in  --    cutting cable 
+  99.1 T -45 v4.9 men 1 | m0   31m in  --    cutting cable 
+  99.6 C -45 v4.9 men 1 | m0   29m in  --    cutting cable 
+ 100.1 T -20 v4.9 men 1 | m0   28m in  H-    cutting cable 
+ 100.6 T -45 v4.9 men 1 | m0   26m in  H-    cutting cable 
+ 101.1 C -45 v4.9 men 1 | m0   25m in  H-    cutting cable 
+ 101.6 T -20 v4.9 men 1 | m0   24m in  H-    cutting cable 
+ 102.1 T -45 v4.9 men 1 | m0   23m in  H-    cutting cable 
+ 102.6 C -45 v4.9 men 1 | m0   22m in  H-    cutting cable 
+ 103.1 T -20 v4.9 men 1 | m0   22m in  H-    cutting cable 
+ 103.6 T -45 v4.9 men 1 | m0   22m in  Hrun  reaction: run 
+ 104.1 C -45 v4.9 men 1 | m0   22m in  Hrun  reaction: run 
+ 104.6 T -20 v4.7 men 1 | m0   22m in  Hrun  reaction: run 
+ 105.1 T -45 v3.9 men 1 | m0   21m in  Hrun  reaction: run 
+ 105.6 C -45 v3.0 men 1 | m0   22m in  Hrun  reaction: run 
+ 106.1 T -20 v2.1 men 1 | m0   25m in  Hrun  reaction: run 
+ 106.6 T -45 v1.3 men 1 | m0   27m in  Hrun  reaction: run 
+ 107.1 C -45 v1.2 men 1 | m0   29m in  Hrun  reaction: run  box  27px trk18 sc 0.80 iou 0.62 err  0.7m man None z0
+ 107.6 T -20 v2.4 men 1 | m0   31m in  Hrun  reaction: run  box  55px trk18 sc 0.91 iou 0.95 err  1.2m man None z1 U
+ 108.1 T -45 v3.8 men 1 | m0   31m in  -run  reaction: run 
+ 108.6 C -45 v4.5 men 1 | m0   31m in  Hrun  reaction: run  box  19px trk21 sc 0.75 iou 0.83 err  0.9m man None z0
+ 109.1 T -20 v4.8 men 1 | m0   31m in  Hrun  reaction: run  box  47px trk21 sc 0.97 iou 0.93 err  0.7m man None z1 U
+ 109.6 T -45 v4.9 men 1 | m0   30m in  Hrun  reaction: run 
+ 110.1 C -45 v4.9 men 1 | m0   30m in  Hrun  reaction: run  box  28px trk22 sc 0.92 iou 0.72 err  0.5m man None z0
+ 110.6 T -20 v4.9 men 1 | m0   30m in  Hrun  reaction: run 
+ 111.1 T -45 v4.9 men 1 | m0   30m in  Hrun  reaction: run 
+ 111.6 C -45 v4.9 men 1 | m0   30m in  Hrun  reaction: run 
+ 112.1 T -20 v4.4 men 1 | m0   31m in  Hrun  reaction: run 
+ 112.6 T -45 v3.5 men 1 | m0   32m in  Hrun  reaction: run 
+ 113.1 C -45 v2.5 men 1 | m0   34m in  -run  reaction: run 
+ 113.6 T -20 v2.1 men 1 | m0   35m in  -run  reaction: run 
+ 114.1 T -45 v2.7 men 1 | m0   37m in  -run  reaction: run 
+ 114.6 C -45 v3.8 men 1 | m0   38m in  -run  reaction: run  box  25px (no track)
+ 115.1 T -20 v4.6 men 1 | m0   38m in  -run  reaction: run  box  45px trk15 sc 0.97 iou 0.96 err  3.5m man None z0
+ 115.6 T -45 v4.9 men 2 | m0   38m in  -run  reaction: run 
+ 116.1 C -45 v4.9 men 2 | m0   38m in  -run  reaction: run  box  15px (no track)
+ 116.6 T -20 v4.9 men 2 | m0   38m in  -run  reaction: run  box  46px trk24 sc 0.94 iou 0.92 err  0.3m man None z0
+ 117.1 T -45 v4.9 men 2 | m0   38m in  -run  reaction: run 
+ 117.6 C -45 v4.9 men 2 | m0   38m out -run  reaction: run  box  13px (no track)
+ 118.1 T -20 v4.9 men 2 | m0   38m out -run  reaction: run  box  47px trk25 sc 0.96 iou 0.88 err  0.2m man None z0
+ 119.6 T -20 v4.9 men 2 | m0   37m out -run  reaction: run  box  33px trk26 sc 0.91 iou 0.67 err  0.3m man None z0
+{"night": true, "threats": 1, "valid": 1, "false_alarms": 1, "missed": 0, "end": "", "time_s": 125.0}

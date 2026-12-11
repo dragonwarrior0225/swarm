@@ -1,0 +1,16 @@
+stage 1: theft seeds with both flights 420 of 420 | empty nights flown 180 of 180
+  ALL theft nights       seeds  420 men  651 | v215 missed  45 FA  14 =  59 (0.140/seed) | v223 missed  35 FA  10 =  45 (0.107/seed) | difference -0.0333 +- 0.0243 per seed, z -1.37
+  dark (v215 stood off)  seeds   92 men  144 | v215 missed   6 FA   3 =   9 (0.098/seed) | v223 missed   3 FA   0 =   3 (0.033/seed) | difference -0.0652 +- 0.0301 per seed, z -2.16
+  dim/moonlit            seeds  328 men  507 | v215 missed  39 FA  11 =  50 (0.152/seed) | v223 missed  32 FA  10 =  42 (0.128/seed) | difference -0.0244 +- 0.0299 per seed, z -0.82
+  crew of 1              seeds  269 men  269 | v215 missed  18 FA   8 =  26 (0.097/seed) | v223 missed   2 FA   4 =   6 (0.022/seed) | difference -0.0743 +- 0.0206 per seed, z -3.61
+  crew of 2              seeds   87 men  174 | v215 missed   8 FA   0 =   8 (0.092/seed) | v223 missed   8 FA   0 =   8 (0.092/seed) | difference +0.0000 +- 0.0490 per seed, z +0.00
+  crew of 3              seeds   51 men  153 | v215 missed  14 FA   4 =  18 (0.353/seed) | v223 missed  17 FA   6 =  23 (0.451/seed) | difference +0.0980 +- 0.1321 per seed, z +0.74
+  crew of 4              seeds   10 men   40 | v215 missed   5 FA   2 =   7 (0.700/seed) | v223 missed   6 FA   0 =   6 (0.600/seed) | difference -0.1000 +- 0.2769 per seed, z -0.36
+  crew of 5              seeds    3 men   15 | v215 missed   0 FA   0 =   0 (0.000/seed) | v223 missed   2 FA   0 =   2 (0.667/seed) | difference +0.6667 +- 0.3333 per seed, z +2.00
+  modes (v223, v215): {('night', 'legacy'): 328, ('night', 'night'): 92}
+  empty nights: v223 false alarms 0 on 180 seeds | flew the night patrol on 180 | seeds with threats (must be 0): 0
+  flights not landed or ended otherwise: 0 []
+  per 2000 seeds (400 theft nights, 600 empty nights; empties against 0 for v215): -13.3 mistakes, about +0.033 score
+  seed score (plain mean) theft nights: v215 0.9429 -> v223 0.9669 | empties v223 0.9895
+  act ms under load: p99 median 542, worst max 1157
+  RULE: not decisive at this stage (z -1.37 against -2.18, empties FA 0 against 2)

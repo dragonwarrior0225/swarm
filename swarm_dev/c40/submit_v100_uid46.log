@@ -1,0 +1,10 @@
+Model: /root/swarm/Submission/submission.zip
+Compliant: True
+Status: legitimate
+Reason: RPC submission validated
+Size: 36358049 bytes (limit 52428800)
+Policy contract: True (ok)
+Policy family: cf_solar_patrol
+Policy interface: submission_zip.v1
+Runtime smoke: True (ok)
+

@@ -1,0 +1,500 @@
+pybullet build time: Nov 22 2026 16:11:21
+ 137.1 C -45 v4.9 men 0 | m0   87m in  --    arrival       
+ 137.6 T -20 v4.9 men 0 | m0   87m in  --    arrival       
+ 138.1 T -45 v4.9 men 0 | m0   86m in  --    arrival       
+ 138.6 C -45 v4.9 men 0 | m0   85m in  --    arrival       
+ 139.1 T -20 v4.4 men 0 | m0   84m in  --    arrival        | m1   87m in  --    getting in    
+ 139.6 T -45 v3.6 men 0 | m0   84m in  --    arrival        | m1   86m in  --    getting in    
+ 140.1 C -45 v2.7 men 0 | m0   84m in  --    arrival        | m1   86m in  --    getting in    
+ 140.6 T -20 v1.8 men 0 | m0   84m in  --    arrival        | m1   86m in  --    getting in    
+ 141.1 T -45 v1.4 men 0 | m0   84m in  --    arrival        | m1   86m in  --    getting in    
+ 141.6 C -45 v2.3 men 0 | m0   84m in  --    arrival        | m1   86m in  --    getting in    
+ 142.1 T -20 v3.5 men 0 | m0   85m in  --    arrival        | m1   88m in  --    getting in    
+ 142.6 T -45 v4.2 men 0 | m0   86m in  --    arrival        | m1   90m in  --    arrival        | m2   92m in  --    getting in    
+ 143.1 C -45 v4.7 men 0 | m0   88m in  --    arrival        | m1   92m in  --    arrival        | m2   94m in  --    getting in    
+ 143.6 T -20 v4.9 men 0 | m0   89m in  --    arrival        | m1   94m in  --    arrival        | m2   95m in  --    getting in    
+ 144.1 T -45 v4.9 men 0 | m0   91m in  --    arrival        | m1   96m in  --    arrival        | m2   97m in  --    getting in    
+ 144.6 C -45 v4.9 men 0 | m0   92m in  --    arrival        | m1   97m in  --    arrival        | m2   98m in  --    getting in    
+ 145.1 T -20 v4.9 men 0 | m0   94m in  --    arrival        | m1   99m in  --    arrival        | m2   99m in  --    getting in    
+ 145.6 T -45 v4.9 men 0 | m0   95m in  --    arrival        | m1  100m in  --    arrival        | m2  100m in  --    getting in    
+ 146.1 C -45 v4.9 men 0 | m0   96m in  --    arrival        | m1  102m in  --    arrival        | m2  102m in  --    getting in    
+ 146.6 T -20 v4.7 men 0 | m0   97m in  --    arrival        | m1  103m in  --    arrival        | m2  104m in  --    getting in     | m3  108m in  --    getting in    
+ 147.1 T -45 v4.1 men 0 | m0   99m in  --    arrival        | m1  105m in  --    arrival        | m2  106m in  --    getting in     | m3  109m in  --    getting in    
+ 147.6 C -45 v3.3 men 0 | m0  100m in  --    arrival        | m1  106m in  --    arrival        | m2  107m in  --    arrival        | m3  111m in  --    getting in    
+ 148.1 T -20 v2.1 men 0 | m0  100m in  --    arrival        | m1  107m in  --    arrival        | m2  108m in  --    arrival        | m3  112m in  --    getting in    
+ 148.6 T -45 v1.4 men 0 | m0  100m in  --    arrival        | m1  108m in  --    arrival        | m2  109m in  --    arrival        | m3  112m in  --    getting in    
+ 149.1 C -45 v2.0 men 0 | m0  100m in  --    arrival        | m1  107m in  --    arrival        | m2  109m in  --    arrival        | m3  112m in  --    getting in    
+ 149.6 T -20 v3.2 men 0 | m0   99m in  --    arrival        | m1  107m in  --    arrival        | m2  108m in  --    arrival        | m3  111m in  --    getting in    
+ 150.1 T -45 v4.1 men 0 | m0   98m in  --    arrival        | m1  107m in  --    arrival        | m2  107m in  --    arrival        | m3  111m in  --    getting in    
+ 150.6 C -45 v4.8 men 0 | m0   97m in  --    arrival        | m1  107m in  --    arrival        | m2  107m in  --    arrival        | m3  111m in  --    getting in    
+ 151.1 T -20 v4.9 men 0 | m0   97m in  --    arrival        | m1  107m in  --    arrival        | m2  108m in  --    arrival        | m3  111m in  --    getting in    
+ 151.6 T -45 v4.9 men 0 | m0   97m in  --    arrival        | m1  108m in  --    arrival        | m2  108m in  --    arrival        | m3  112m in  --    getting in    
+ 152.1 C -45 v4.9 men 0 | m0   98m in  --    arrival        | m1  109m in  --    arrival        | m2  109m in  --    arrival        | m3  112m in  --    getting in    
+ 152.6 T -20 v4.9 men 0 | m0   97m in  --    arrival        | m1  109m in  --    arrival        | m2  110m in  --    arrival        | m3  113m in  --    getting in    
+ 153.1 T -45 v4.9 men 0 | m0   97m in  --    arrival        | m1  110m in  --    arrival        | m2  110m in  --    arrival        | m3  113m in  --    getting in    
+ 153.6 C -45 v4.9 men 0 | m0   97m in  --    arrival        | m1  111m in  --    arrival        | m2  110m in  --    arrival        | m3  113m in  --    getting in    
+ 154.1 T -20 v4.9 men 0 | m0   96m in  --    arrival        | m1  111m in  --    arrival        | m2  111m in  --    arrival        | m3  113m in  --    getting in    
+ 154.6 T -45 v4.9 men 0 | m0   96m in  --    arrival        | m1  112m in  --    arrival        | m2  111m in  --    arrival        | m3  114m in  --    getting in    
+ 155.1 C -45 v4.9 men 0 | m0   97m in  --    arrival        | m1  114m in  --    arrival        | m2  112m in  --    arrival        | m3  115m in  --    getting in    
+ 155.6 T -20 v4.9 men 0 | m0   97m in  --    arrival        | m1  115m in  --    arrival        | m2  114m in  --    arrival        | m3  116m in  --    getting in    
+ 156.1 T -45 v4.9 men 0 | m0   97m in  --    arrival        | m1  117m in  --    arrival        | m2  115m in  --    arrival        | m3  117m in  --    getting in    
+ 156.6 C -45 v4.9 men 0 | m0   97m in  --    arrival        | m1  118m in  --    arrival        | m2  116m in  --    arrival        | m3  117m in  --    getting in    
+ 157.1 T -20 v4.9 men 0 | m0   97m in  --    arrival        | m1  119m in  --    arrival        | m2  118m in  --    arrival        | m3  118m in  --    getting in    
+ 157.6 T -45 v4.9 men 0 | m0   97m in  --    arrival        | m1  120m in  --    arrival        | m2  119m in  --    arrival        | m3  118m in  --    getting in    
+ 158.1 C -45 v4.9 men 0 | m0   98m in  --    arrival        | m1  122m in  --    arrival        | m2  121m in  --    arrival        | m3  119m in  --    getting in    
+ 158.6 T -20 v4.9 men 0 | m0   98m in  --    arrival        | m1  124m in  --    arrival        | m2  123m in  --    arrival        | m3  121m in  --    getting in    
+ 159.1 T -45 v4.9 men 0 | m0   99m in  --    arrival        | m1  125m in  --    arrival        | m2  125m in  --    arrival        | m3  122m in  --    getting in    
+ 159.6 C -45 v4.9 men 0 | m0   99m in  --    arrival        | m1  127m in  --    arrival        | m2  126m in  --    arrival        | m3  123m in  --    getting in    
+ 160.1 T -20 v4.9 men 0 | m0   99m in  --    arrival        | m1  128m in  --    arrival        | m2  128m in  --    arrival        | m3  124m in  --    getting in    
+ 160.6 T -45 v4.9 men 0 | m0  100m in  --    arrival        | m1  130m in  --    arrival        | m2  130m in  --    arrival        | m3  126m in  --    getting in    
+ 161.1 C -45 v4.9 men 0 | m0  101m in  --    arrival        | m1  132m in  --    arrival        | m2  132m in  --    arrival        | m3  127m in  --    getting in    
+ 161.6 T -20 v4.9 men 0 | m0  102m in  --    arrival        | m1  134m in  --    arrival        | m2  134m in  --    arrival        | m3  129m in  --    getting in    
+ 162.1 T -45 v4.9 men 0 | m0  102m in  --    arrival        | m1  136m in  --    arrival        | m2  136m in  --    arrival        | m3  130m in  --    getting in    
+ 162.6 C -45 v4.4 men 0 | m0  103m in  --    arrival        | m1  137m in  --    arrival        | m2  138m in  --    arrival        | m3  131m in  --    getting in    
+ 163.1 T -20 v3.6 men 0 | m0  103m in  --    arrival        | m1  139m in  --    arrival        | m2  140m in  --    arrival        | m3  132m in  --    getting in    
+ 163.6 T -45 v2.7 men 0 | m0  104m in  --    arrival        | m1  140m in  --    arrival        | m2  142m in  --    arrival        | m3  133m in  --    getting in    
+ 164.1 C -45 v1.8 men 0 | m0  104m in  --    arrival        | m1  142m in  --    arrival        | m2  143m in  --    arrival        | m3  134m in  --    arrival       
+ 164.6 T -20 v1.5 men 0 | m0  104m in  --    arrival        | m1  143m in  --    arrival        | m2  144m in  --    arrival        | m3  135m in  --    arrival       
+ 165.1 T -45 v2.4 men 0 | m0  104m in  --    arrival        | m1  144m in  --    arrival        | m2  145m in  --    arrival        | m3  136m in  --    arrival       
+ 165.6 C -45 v3.7 men 0 | m0  105m in  --    arrival        | m1  145m in  --    arrival        | m2  147m in  --    arrival        | m3  136m in  --    arrival       
+ 166.1 T -20 v4.3 men 0 | m0  105m in  --    arrival        | m1  146m in  --    arrival        | m2  148m in  --    arrival        | m3  137m in  --    arrival       
+ 166.6 T -45 v4.8 men 0 | m0  106m in  --    arrival        | m1  147m in  --    arrival        | m2  149m in  --    arrival        | m3  139m in  --    arrival       
+ 167.1 C -45 v4.9 men 0 | m0  107m in  --    arrival        | m1  148m in  --    arrival        | m2  151m in  --    arrival        | m3  140m in  --    arrival       
+ 167.6 T -20 v4.9 men 0 | m0  108m in  --    arrival        | m1  150m in  --    arrival        | m2  152m in  --    arrival        | m3  142m in  --    arrival       
+ 168.1 T -45 v4.9 men 0 | m0  109m in  --    arrival        | m1  151m in  --    arrival        | m2  153m in  --    arrival        | m3  143m in  --    arrival       
+ 168.6 C -45 v4.9 men 0 | m0  110m in  --    arrival        | m1  152m in  --    arrival        | m2  154m in  --    arrival        | m3  144m in  --    arrival       
+ 169.1 T -20 v4.9 men 0 | m0  111m in  --    arrival        | m1  152m in  --    arrival        | m2  155m in  --    arrival        | m3  145m in  --    arrival       
+ 169.6 T -45 v4.7 men 0 | m0  112m in  --    arrival        | m1  153m in  --    arrival        | m2  156m in  --    arrival        | m3  146m in  --    arrival       
+ 170.1 C -45 v3.9 men 0 | m0  113m in  --    arrival        | m1  155m in  --    arrival        | m2  157m in  --    arrival        | m3  147m in  --    arrival       
+ 170.6 T -20 v2.9 men 0 | m0  115m in  --    arrival        | m1  156m in  --    arrival        | m2  159m in  --    arrival        | m3  148m in  --    arrival       
+ 171.1 T -45 v2.2 men 0 | m0  116m in  --    arrival        | m1  157m in  --    arrival        | m2  160m in  --    arrival        | m3  149m in  --    arrival       
+ 171.6 C -45 v1.4 men 0 | m0  117m in  --    arrival        | m1  157m in  --    arrival        | m2  160m in  --    arrival        | m3  149m in  --    arrival       
+ 172.1 T -20 v1.0 men 0 | m0  117m in  --    arrival        | m1  157m in  --    arrival        | m2  161m in  --    arrival        | m3  149m in  --    arrival       
+ 172.6 T -45 v1.3 men 0 | m0  117m in  --    arrival        | m1  157m in  --    arrival        | m2  161m in  --    arrival        | m3  149m in  --    arrival       
+ 173.1 C -45 v2.4 men 0 | m0  116m in  --    arrival        | m1  156m in  --    arrival        | m2  160m in  --    arrival        | m3  148m in  --    arrival       
+ 173.6 T -20 v3.4 men 0 | m0  115m in  --    arrival        | m1  155m in  --    arrival        | m2  159m in  --    arrival        | m3  147m in  --    arrival       
+ 174.1 T -45 v4.1 men 0 | m0  115m in  --    arrival        | m1  154m in  --    arrival        | m2  158m in  --    arrival        | m3  146m in  --    arrival       
+ 174.6 C -45 v3.8 men 0 | m0  114m in  --    arrival        | m1  153m in  --    arrival        | m2  158m in  --    arrival        | m3  145m in  --    arrival       
+ 175.1 T -20 v4.5 men 0 | m0  114m in  --    arrival        | m1  153m in  --    arrival        | m2  157m in  --    arrival        | m3  144m in  --    arrival       
+ 175.6 T -45 v4.9 men 0 | m0  113m in  --    arrival        | m1  152m in  --    arrival        | m2  156m in  --    arrival        | m3  143m in  --    arrival       
+ 176.1 C -45 v4.9 men 0 | m0  113m in  --    arrival        | m1  151m in  --    arrival        | m2  155m in  --    arrival        | m3  143m in  --    arrival       
+ 176.6 T -20 v4.9 men 0 | m0  112m in  --    arrival        | m1  150m in  --    arrival        | m2  153m in  --    arrival        | m3  141m in  --    arrival       
+ 177.1 T -45 v4.9 men 0 | m0  111m in  --    arrival        | m1  149m in  --    arrival        | m2  151m in  --    arrival        | m3  140m in  --    arrival       
+ 177.6 C -45 v4.9 men 0 | m0  110m in  --    arrival        | m1  147m in  --    arrival        | m2  149m in  --    arrival        | m3  139m in  --    arrival       
+ 178.1 T -20 v4.6 men 0 | m0  109m in  --    arrival        | m1  146m in  --    arrival        | m2  148m in  --    arrival        | m3  138m in  --    arrival       
+ 178.6 T -45 v3.9 men 0 | m0  109m in  --    arrival        | m1  146m in  --    arrival        | m2  146m in  --    arrival        | m3  137m in  --    arrival       
+ 179.1 C -45 v3.0 men 0 | m0  109m in  --    arrival        | m1  145m in  --    arrival        | m2  146m in  --    arrival        | m3  137m in  --    arrival       
+ 179.6 T -20 v2.0 men 0 | m0  109m in  --    arrival        | m1  145m in  --    arrival        | m2  145m in  --    arrival        | m3  136m in  --    arrival       
+ 180.1 T -45 v1.0 men 0 | m0  109m in  --    arrival        | m1  145m in  --    arrival        | m2  144m in  --    arrival        | m3  136m in  --    arrival       
+ 180.6 C -45 v0.3 men 0 | m0  109m in  --    arrival        | m1  145m in  --    arrival        | m2  143m in  --    arrival        | m3  136m in  --    arrival       
+ 181.1 T -20 v1.2 men 0 | m0  109m in  --    arrival        | m1  145m in  --    arrival        | m2  143m in  --    arrival        | m3  136m in  --    arrival       
+ 181.6 T -45 v2.2 men 0 | m0  109m in  --    arrival        | m1  145m in  --    arrival        | m2  142m in  --    arrival        | m3  136m in  --    arrival       
+ 182.1 C -45 v3.1 men 0 | m0  109m in  --    arrival        | m1  146m in  --    arrival        | m2  142m in  --    arrival        | m3  136m in  --    arrival       
+ 182.6 T -20 v3.5 men 0 | m0  110m in  --    arrival        | m1  147m in  --    arrival        | m2  143m in  --    arrival        | m3  137m in  --    arrival       
+ 183.1 T -45 v4.1 men 0 | m0  112m in  --    arrival        | m1  148m in  --    arrival        | m2  144m in  --    arrival        | m3  138m in  --    arrival       
+ 183.6 C -45 v4.8 men 0 | m0  113m in  --    arrival        | m1  150m in  --    arrival        | m2  145m in  --    arrival        | m3  139m in  --    arrival       
+ 184.1 T -20 v4.9 men 0 | m0  115m in  --    arrival        | m1  152m in  --    arrival        | m2  146m in  --    arrival        | m3  141m in  --    arrival       
+ 184.6 T -45 v4.9 men 0 | m0  117m in  --    arrival        | m1  153m in  --    arrival        | m2  147m in  --    arrival        | m3  143m in  --    arrival       
+ 185.1 C -45 v4.9 men 0 | m0  118m in  --    arrival        | m1  154m in  --    arrival        | m2  148m in  --    arrival        | m3  144m in  --    arrival       
+ 185.6 T -20 v4.9 men 0 | m0  119m in  --    arrival        | m1  155m in  --    arrival        | m2  149m in  --    arrival        | m3  145m in  --    arrival       
+ 186.1 T -45 v4.9 men 0 | m0  121m in  --    arrival        | m1  155m in  --    arrival        | m2  150m in  --    arrival        | m3  146m in  --    arrival       
+ 186.6 C -45 v4.9 men 0 | m0  123m in  --    arrival        | m1  157m in  --    arrival        | m2  151m in  --    arrival        | m3  147m in  --    arrival       
+ 187.1 T -20 v4.5 men 0 | m0  125m in  --    arrival        | m1  158m in  --    arrival        | m2  152m in  --    arrival        | m3  149m in  --    arrival       
+ 187.6 T -45 v3.7 men 0 | m0  126m in  --    arrival        | m1  159m in  --    arrival        | m2  153m in  --    arrival        | m3  151m in  --    arrival       
+ 188.1 C -45 v2.9 men 0 | m0  128m in  --    arrival        | m1  160m in  --    arrival        | m2  153m in  --    arrival        | m3  152m in  --    arrival       
+ 188.6 T -20 v2.0 men 0 | m0  129m in  --    arrival        | m1  160m in  --    arrival        | m2  153m in  --    arrival        | m3  153m in  --    arrival       
+ 189.1 T -45 v1.3 men 0 | m0  129m in  --    arrival        | m1  160m in  --    arrival        | m2  153m in  --    arrival        | m3  153m in  --    arrival       
+ 189.6 C -45 v2.1 men 0 | m0  129m in  --    arrival        | m1  159m in  --    arrival        | m2  152m in  --    arrival        | m3  153m in  --    arrival       
+ 190.1 T -20 v3.1 men 0 | m0  129m in  --    arrival        | m1  158m in  --    arrival        | m2  150m in  --    arrival        | m3  152m in  --    arrival       
+ 190.6 T -45 v4.2 men 0 | m0  128m in  --    arrival        | m1  156m in  --    arrival        | m2  149m in  --    arrival        | m3  151m in  --    arrival       
+ 191.1 C -45 v4.9 men 0 | m0  128m in  --    arrival        | m1  155m in  --    arrival        | m2  147m in  --    arrival        | m3  150m in  --    arrival       
+ 191.6 T -20 v4.8 men 0 | m0  127m in  --    arrival        | m1  154m in  --    arrival        | m2  146m in  --    arrival        | m3  150m in  --    arrival       
+ 192.1 T -45 v4.9 men 0 | m0  127m in  --    arrival        | m1  153m in  --    arrival        | m2  145m in  --    arrival        | m3  149m in  --    arrival       
+ 192.6 C -45 v4.9 men 0 | m0  126m in  --    arrival        | m1  152m in  --    arrival        | m2  144m in  --    arrival        | m3  148m in  --    arrival       
+ 193.1 T -20 v4.9 men 0 | m0  125m in  --    cutting cable  | m1  150m in  --    arrival        | m2  143m in  --    arrival        | m3  148m in  --    arrival       
+ 193.6 T -45 v4.9 men 0 | m0  124m in  --    cutting cable  | m1  149m in  --    arrival        | m2  142m in  --    arrival        | m3  146m in  --    arrival       
+ 194.1 C -45 v4.7 men 0 | m0  123m in  --    cutting cable  | m1  147m in  --    arrival        | m2  140m in  --    arrival        | m3  145m in  --    arrival       
+ 194.6 T -20 v4.0 men 0 | m0  122m in  --    cutting cable  | m1  146m in  --    arrival        | m2  139m in  --    arrival        | m3  145m in  --    arrival       
+ 195.1 T -45 v3.2 men 0 | m0  122m in  --    cutting cable  | m1  145m in  --    arrival        | m2  138m in  --    arrival        | m3  144m in  --    arrival       
+ 195.6 C -45 v2.1 men 0 | m0  122m in  --    cutting cable  | m1  144m in  --    arrival        | m2  137m in  --    arrival        | m3  144m in  --    arrival       
+ 196.1 T -20 v0.7 men 0 | m0  121m in  --    cutting cable  | m1  144m in  --    arrival        | m2  137m in  --    arrival        | m3  145m in  --    arrival       
+ 196.6 T -45 v0.8 men 0 | m0  121m in  --    cutting cable  | m1  143m in  --    arrival        | m2  136m in  --    arrival        | m3  145m in  --    arrival       
+ 197.1 C -45 v1.0 men 0 | m0  121m in  --    cutting cable  | m1  143m in  --    cutting cable  | m2  135m in  --    arrival        | m3  145m in  --    arrival       
+ 197.6 T -20 v1.1 men 0 | m0  121m in  --    cutting cable  | m1  143m in  --    cutting cable  | m2  134m in  --    arrival        | m3  145m in  --    arrival       
+ 198.1 T -45 v2.1 men 0 | m0  120m in  --    cutting cable  | m1  142m in  --    cutting cable  | m2  133m in  --    arrival        | m3  144m in  --    arrival       
+ 198.6 C -45 v3.1 men 0 | m0  120m in  --    cutting cable  | m1  142m in  --    cutting cable  | m2  131m in  --    arrival        | m3  144m in  --    arrival       
+ 199.1 T -20 v4.0 men 0 | m0  118m in  --    cutting cable  | m1  141m in  --    cutting cable  | m2  129m in  --    arrival        | m3  143m in  --    arrival       
+ 199.6 T -45 v4.6 men 0 | m0  117m in  --    cutting cable  | m1  139m in  --    cutting cable  | m2  127m in  --    arrival        | m3  142m in  --    arrival       
+ 200.1 C -45 v4.9 men 0 | m0  115m in  --    cutting cable  | m1  137m in  --    cutting cable  | m2  124m in  --    arrival        | m3  140m in  --    arrival       
+ 200.6 T -20 v4.9 men 0 | m0  113m in  --    cutting cable  | m1  135m in  --    cutting cable  | m2  122m in  --    arrival        | m3  139m in  --    arrival       
+ 201.1 T -45 v4.9 men 0 | m0  111m in  --    cutting cable  | m1  133m in  --    cutting cable  | m2  119m in  --    arrival        | m3  137m in  --    arrival       
+ 201.6 C -45 v4.9 men 0 | m0  109m in  --    cutting cable  | m1  131m in  --    cutting cable  | m2  117m in  --    arrival        | m3  136m in  --    arrival       
+ 202.1 T -20 v4.9 men 0 | m0  107m in  --    cutting cable  | m1  130m in  --    cutting cable  | m2  114m in  --    arrival        | m3  135m in  --    arrival       
+ 202.6 T -45 v4.9 men 0 | m0  106m in  --    cutting cable  | m1  128m in  --    cutting cable  | m2  112m in  --    arrival        | m3  133m in  --    arrival       
+ 203.1 C -45 v4.9 men 0 | m0  104m in  --    cutting cable  | m1  126m in  --    cutting cable  | m2  109m in  --    arrival        | m3  132m in  --    arrival       
+ 203.6 T -20 v4.9 men 0 | m0  103m in  --    cutting cable  | m1  125m in  --    cutting cable  | m2  107m in  --    arrival        | m3  131m in  --    arrival       
+ 204.1 T -45 v4.9 men 0 | m0  101m in  --    cutting cable  | m1  123m in  --    cutting cable  | m2  104m in  --    arrival        | m3  129m in  --    arrival       
+ 204.6 C -45 v4.9 men 0 | m0   99m in  --    cutting cable  | m1  121m in  --    cutting cable  | m2  102m in  --    arrival        | m3  128m in  --    arrival       
+ 205.1 T -20 v4.9 men 0 | m0   98m in  --    cutting cable  | m1  120m in  --    cutting cable  | m2   99m in  --    arrival        | m3  127m in  --    arrival       
+ 205.6 T -45 v4.9 men 0 | m0   96m in  --    cutting cable  | m1  118m in  --    cutting cable  | m2   97m in  --    arrival        | m3  125m in  --    arrival       
+ 206.1 C -45 v4.9 men 0 | m0   95m in  --    cutting cable  | m1  116m in  --    cutting cable  | m2   94m in  --    arrival        | m3  124m in  --    arrival       
+ 206.6 T -20 v4.9 men 0 | m0   94m in  --    cutting cable  | m1  115m in  --    cutting cable  | m2   92m in  --    arrival        | m3  123m in  --    arrival       
+ 207.1 T -45 v4.9 men 0 | m0   92m in  --    cutting cable  | m1  114m in  --    cutting cable  | m2   90m in  --    arrival        | m3  122m in  --    arrival       
+ 207.6 C -45 v4.9 men 0 | m0   91m in  --    cutting cable  | m1  112m in  --    cutting cable  | m2   87m in  --    arrival        | m3  121m in  --    arrival       
+ 208.1 T -20 v4.9 men 0 | m0   90m in  --    cutting cable  | m1  111m in  --    cutting cable  | m2   85m in  --    arrival        | m3  120m in  --    arrival       
+ 208.6 T -45 v4.9 men 0 | m0   88m in  --    cutting cable  | m1  109m in  --    cutting cable  | m2   82m in  --    arrival        | m3  118m in  --    arrival       
+ 209.1 C -45 v4.5 men 0 | m0   87m in  --    cutting cable  | m1  108m in  --    cutting cable  | m2   80m in  --    arrival        | m3  117m in  --    arrival       
+ 209.6 T -20 v3.5 men 0 | m0   86m in  --    cutting cable  | m1  107m in  --    cutting cable  | m2   78m in  --    arrival        | m3  116m in  --    arrival       
+ 210.1 T -45 v3.0 men 0 | m0   85m in  --    cutting cable  | m1  106m in  --    cutting cable  | m2   76m in  --    arrival        | m3  116m in  --    arrival       
+ 210.6 C -45 v3.9 men 0 | m0   85m in  --    cutting cable  | m1  106m in  --    cutting cable  | m2   75m in  --    arrival        | m3  115m in  --    arrival       
+ 211.1 T -20 v4.8 men 0 | m0   85m in  --    cutting cable  | m1  105m in  --    cutting cable  | m2   73m in  --    arrival        | m3  115m in  --    arrival       
+ 211.6 T -45 v4.8 men 0 | m0   84m in  --    cutting cable  | m1  104m in  --    cutting cable  | m2   71m in  --    arrival        | m3  114m in  --    arrival       
+ 212.1 C -45 v4.0 men 0 | m0   83m in  --    cutting cable  | m1  103m in  --    cutting cable  | m2   69m in  --    arrival        | m3  113m in  --    arrival       
+ 212.6 T -20 v3.3 men 0 | m0   82m in  --    cutting cable  | m1  102m in  --    cutting cable  | m2   67m in  --    arrival        | m3  112m in  --    arrival       
+ 213.1 T -45 v2.6 men 0 | m0   81m in  --    cutting cable  | m1  101m in  --    cutting cable  | m2   65m in  --    arrival        | m3  111m in  --    arrival       
+ 213.6 C -45 v2.8 men 0 | m0   80m in  --    cutting cable  | m1  100m in  --    cutting cable  | m2   64m in  --    arrival        | m3  109m in  --    arrival       
+ 214.1 T -20 v3.8 men 0 | m0   78m in  --    cutting cable  | m1   98m in  --    cutting cable  | m2   61m in  --    arrival        | m3  107m in  --    arrival       
+ 214.6 T -45 v4.7 men 0 | m0   76m in  --    cutting cable  | m1   96m in  --    cutting cable  | m2   58m in  --    arrival        | m3  105m in  --    arrival       
+ 215.1 C -45 v4.9 men 0 | m0   74m in  --    cutting cable  | m1   93m in  --    cutting cable  | m2   55m in  --    arrival        | m3  103m in  --    arrival       
+ 215.6 T -20 v4.9 men 0 | m0   72m in  --    cutting cable  | m1   91m in  --    cutting cable  | m2   52m in  --    arrival        | m3  100m in  --    arrival       
+ 216.1 T -45 v4.9 men 0 | m0   70m in  --    cutting cable  | m1   89m in  --    cutting cable  | m2   49m in  H-    arrival        | m3   98m in  --    arrival       
+ 216.6 C -45 v4.9 men 0 | m0   67m in  --    cutting cable  | m1   86m in  --    cutting cable  | m2   46m in  H-    arrival        box   8px (no track) | m3   95m in  --    arrival       
+ 217.1 T -20 v4.9 men 0 | m0   65m in  --    cutting cable  box   5px trk44 sc 0.27 iou 0.67 err  4.9m man None z0 | m1   84m in  --    cutting cable  box   8px (no track) | m2   43m in  H-    arrival        box  42px trk43 sc 0.91 iou 0.95 err  0.3m man None z0 | m3   92m in  --    arrival       
+ 217.6 T -45 v4.7 men 1 | m0   63m in  --    cutting cable  | m1   81m in  --    cutting cable  | m2   40m in  Hhide reaction: hide | m3   90m in  --    arrival       
+ 218.1 T -19 v3.6 men 1 | m0   61m in  --    cutting cable  box   7px trk44 sc 0.56 iou 0.67 err  4.5m man None z0 | m1   79m in  --    cutting cable  | m2   37m in  Hhide reaction: hide | m3   88m in  --    arrival       
+ 218.6 T -21 v2.6 men 1 | m0   59m in  --    cutting cable  box   8px trk44 sc 0.44 iou 0.61 err  4.2m man None z1 | m1   78m in  --    cutting cable  box   7px (no track) | m2   35m in  Hhide reaction: hide box  30px trk43 sc 0.78 iou 0.92 err  0.4m man 0 z1 | m3   86m in  --    arrival        box   1px (no track)
+ 219.1 T -21 v1.6 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  box   6px (no track) | m2   34m in  Hhide reaction: hide box  33px trk43 sc 0.94 iou 0.91 err  0.2m man 0 z1 | m3   85m in  --    arrival       
+ 219.6 T -22 v0.6 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  box   1px (no track) | m2   34m in  Hhide reaction: hide box  28px trk43 sc 0.66 iou 0.92 err  0.6m man 0 z1 | m3   84m in  --    arrival       
+ 220.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  28px trk43 sc 0.63 iou 0.92 err  0.8m man 0 z1 | m3   84m in  --    arrival       
+ 220.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  30px trk43 sc 0.73 iou 0.92 err  0.8m man 0 z1 | m3   84m in  --    arrival       
+ 221.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.83 iou 0.96 err  0.9m man 0 z1 | m3   83m in  --    arrival       
+ 221.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.85 iou 0.94 err  0.9m man 0 z1 | m3   83m in  --    arrival       
+ 222.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.83 iou 0.95 err  0.9m man 0 z1 | m3   83m in  --    arrival       
+ 222.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.84 iou 0.94 err  0.9m man 0 z1 | m3   82m in  --    arrival       
+ 223.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.81 iou 0.92 err  0.9m man 0 z1 | m3   82m in  --    arrival       
+ 223.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.71 iou 0.95 err  0.9m man 0 z1 | m3   82m in  --    arrival       
+ 224.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  30px trk43 sc 0.79 iou 0.95 err  0.9m man 0 z1 | m3   81m in  --    arrival       
+ 224.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.71 iou 0.95 err  0.9m man 0 z1 | m3   81m in  --    arrival       
+ 225.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.74 iou 0.96 err  0.9m man 0 z1 | m3   81m in  --    arrival       
+ 225.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.80 iou 0.98 err  0.9m man 0 z1 | m3   80m in  --    arrival       
+ 226.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.77 iou 0.93 err  0.9m man 0 z1 | m3   80m in  --    arrival        box   1px (no track)
+ 226.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.65 iou 0.94 err  0.9m man 0 z1 | m3   80m in  --    arrival        box   3px trk46 sc 0.43 iou 0.88 err  0.1m man None z0
+ 227.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  30px trk43 sc 0.83 iou 0.95 err  0.9m man 0 z1 | m3   79m in  --    arrival        box   5px trk46 sc 0.59 iou 0.85 err  1.1m man None z1
+ 227.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.75 iou 0.94 err  0.8m man 0 z1 | m3   79m in  --    arrival        box   7px trk46 sc 0.51 iou 0.71 err  0.3m man None z1
+ 228.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.53 iou 0.92 err  0.8m man 0 z1 | m3   78m in  --    arrival        box   8px trk46 sc 0.54 iou 0.76 err  0.2m man None z1
+ 228.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.52 iou 0.95 err  0.8m man 0 z1 | m3   78m in  --    arrival        box  11px trk46 sc 0.57 iou 0.87 err  0.3m man None z1
+ 229.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.54 iou 0.93 err  0.8m man 0 z1 | m3   78m in  --    arrival        box  13px trk46 sc 0.65 iou 0.77 err  0.2m man None z1
+ 229.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.78 iou 0.94 err  0.9m man 0 z1 | m3   77m in  --    arrival        box  15px trk46 sc 0.71 iou 0.88 err  0.3m man None z1
+ 230.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.77 iou 0.96 err  0.9m man 0 z1 | m3   77m in  --    arrival        box  17px trk46 sc 0.72 iou 0.91 err  0.4m man None z1
+ 230.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.83 iou 0.95 err  0.9m man 0 z1 | m3   77m in  --    arrival        box  19px trk46 sc 0.81 iou 0.89 err  0.1m man None z2
+ 231.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  30px trk43 sc 0.80 iou 0.92 err  0.9m man 0 z1 | m3   76m in  --    arrival        box  21px trk46 sc 0.76 iou 0.86 err  0.1m man None z2
+ 231.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.82 iou 0.98 err  0.9m man 0 z1 | m3   76m in  --    arrival        box  21px trk46 sc 0.55 iou 0.89 err  0.2m man None z2
+ 232.1 T -23 v0.0 men 1 | m0   57m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.83 iou 0.95 err  0.9m man 0 z1 | m3   75m in  --    arrival        box  21px trk46 sc 0.66 iou 0.92 err  0.1m man None z2
+ 232.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.83 iou 0.96 err  0.9m man 0 z1 | m3   75m in  --    arrival        box  22px trk46 sc 0.60 iou 0.85 err  0.1m man None z2
+ 233.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.86 iou 0.96 err  0.9m man 0 z1 | m3   75m in  --    arrival        box  22px trk46 sc 0.62 iou 0.88 err  0.1m man None z2
+ 233.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.79 iou 0.98 err  0.9m man 0 z1 | m3   74m in  --    arrival        box  22px trk46 sc 0.68 iou 0.93 err  0.0m man None z2
+ 234.1 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.85 iou 0.96 err  0.9m man 0 z1 | m3   74m in  --    arrival        box  21px trk46 sc 0.67 iou 0.96 err  0.1m man None z3
+ 234.6 T -23 v0.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  29px trk43 sc 0.83 iou 0.95 err  0.9m man 0 z1 | m3   73m in  --    arrival        box  22px trk46 sc 0.65 iou 0.95 err  0.0m man None z3
+ 235.1 T -23 v0.0 men 1 | m0   57m in  --    cutting cable  | m1   76m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  30px trk43 sc 0.81 iou 0.93 err  0.9m man 0 z1 | m3   73m in  --    arrival        box  21px trk46 sc 0.69 iou 0.94 err  0.2m man None z3
+ 235.6 T -45 v0.4 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide | m3   73m in  --    arrival       
+ 236.1 C -45 v1.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   34m in  Hhide reaction: hide box  18px (no track) | m3   73m in  --    arrival       
+ 236.6 T -20 v1.0 men 1 | m0   58m in  --    cutting cable  | m1   77m in  --    cutting cable  | m2   35m in  Hhide reaction: hide | m3   73m in  --    arrival       
+ 237.1 T -45 v1.4 men 1 | m0   59m in  --    cutting cable  | m1   78m in  --    cutting cable  | m2   35m in  Hhide reaction: hide | m3   73m in  --    arrival       
+ 237.6 C -45 v2.7 men 1 | m0   60m in  --    cutting cable  | m1   79m in  --    cutting cable  | m2   36m in  Hhide reaction: hide | m3   74m in  --    arrival       
+ 238.1 T -20 v4.0 men 1 | m0   61m in  --    cutting cable  | m1   81m in  --    cutting cable  | m2   38m in  Hhide reaction: hide | m3   75m in  --    arrival       
+ 238.6 T -45 v4.5 men 1 | m0   63m in  --    cutting cable  | m1   83m in  --    cutting cable  | m2   40m in  Hhide reaction: hide | m3   77m in  --    arrival       
+ 239.1 C -45 v4.9 men 1 | m0   65m in  --    cutting cable  | m1   84m in  --    cutting cable  | m2   42m in  Hhide reaction: hide | m3   78m in  --    arrival       
+ 239.6 T -20 v4.9 men 1 | m0   66m in  --    cutting cable  | m1   86m in  --    cutting cable  | m2   44m in  Hhide reaction: hide | m3   80m in  --    arrival       
+ 240.1 T -45 v4.9 men 1 | m0   67m in  --    cutting cable  | m1   88m in  --    cutting cable  | m2   46m in  Hhide reaction: hide | m3   81m in  --    arrival       
+ 240.6 C -45 v4.9 men 1 | m0   69m in  --    cutting cable  | m1   89m in  --    cutting cable  | m2   49m in  Hhide reaction: hide | m3   83m in  --    arrival       
+ 241.1 T -20 v4.9 men 1 | m0   71m in  --    cutting cable  | m1   91m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   84m in  --    arrival       
+ 241.6 T -45 v4.9 men 1 | m0   72m in  --    cutting cable  | m1   93m in  --    cutting cable  | m2   53m in  -hide reaction: hide | m3   86m in  --    arrival       
+ 242.1 C -45 v4.9 men 1 | m0   74m in  --    cutting cable  | m1   95m in  --    cutting cable  | m2   55m in  -hide reaction: hide | m3   88m in  --    arrival       
+ 242.6 T -20 v4.8 men 1 | m0   76m in  --    cutting cable  | m1   97m in  --    cutting cable  | m2   58m in  -hide reaction: hide | m3   90m in  --    arrival       
+ 243.1 T -45 v4.9 men 1 | m0   78m in  --    cutting cable  | m1   99m in  --    cutting cable  | m2   60m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 243.6 C -45 v4.9 men 1 | m0   79m in  --    cutting cable  | m1  101m in  --    cutting cable  | m2   62m in  -hide reaction: hide | m3   93m in  --    arrival       
+ 244.1 T -20 v4.9 men 1 | m0   81m in  --    cutting cable  | m1  102m in  --    cutting cable  | m2   64m in  -hide reaction: hide | m3   94m in  --    arrival       
+ 244.6 T -45 v4.8 men 1 | m0   82m in  --    cutting cable  | m1  103m in  --    cutting cable  | m2   66m in  -hide reaction: hide | m3   96m in  --    arrival       
+ 245.1 C -45 v4.9 men 1 | m0   83m in  --    cutting cable  | m1  104m in  --    cutting cable  | m2   67m in  -hide reaction: hide | m3   96m in  --    arrival       
+ 245.6 T -20 v4.9 men 1 | m0   83m in  --    cutting cable  | m1  105m in  --    cutting cable  | m2   68m in  -hide reaction: hide | m3   97m in  --    arrival       
+ 246.1 T -45 v4.8 men 1 | m0   83m in  --    cutting cable  | m1  105m in  --    cutting cable  | m2   69m in  -hide reaction: hide | m3   97m in  --    arrival       
+ 246.6 C -45 v4.7 men 1 | m0   83m in  --    cutting cable  | m1  105m in  --    cutting cable  | m2   70m in  -hide reaction: hide | m3   97m in  --    arrival       
+ 247.1 T -20 v4.8 men 1 | m0   82m in  --    cutting cable  | m1  104m in  --    cutting cable  | m2   70m in  -hide reaction: hide | m3   96m in  --    arrival       
+ 247.6 T -45 v4.0 men 1 | m0   81m in  --    cutting cable  | m1  103m in  --    cutting cable  | m2   69m in  -hide reaction: hide | m3   95m in  --    arrival       
+ 248.1 C -45 v2.8 men 1 | m0   80m in  --    cutting cable  | m1  102m in  --    cutting cable  | m2   69m in  -hide reaction: hide | m3   93m in  --    arrival       
+ 248.6 T -20 v1.9 men 1 | m0   79m in  --    cutting cable  | m1  101m in  --    cutting cable  | m2   68m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 249.1 T -45 v1.0 men 1 | m0   79m in  --    cutting cable  | m1  101m in  --    cutting cable  | m2   68m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 249.6 C -45 v0.7 men 1 | m0   79m in  --    cutting cable  | m1  101m in  --    cutting cable  | m2   68m in  -hide reaction: hide | m3   91m in  --    arrival       
+ 250.1 T -20 v1.2 men 1 | m0   79m in  --    cutting cable  | m1  101m in  --    cutting cable  | m2   69m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 250.6 T -45 v2.2 men 1 | m0   80m in  --    cutting cable  | m1  102m in  --    cutting cable  | m2   69m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 251.1 C -45 v2.8 men 1 | m0   80m in  --    cutting cable  | m1  103m in  --    pulling cable  | m2   69m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 251.6 T -20 v3.7 men 1 | m0   81m in  --    cutting cable  | m1  103m in  --    pulling cable  | m2   69m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 252.1 T -45 v4.7 men 1 | m0   82m in  --    cutting cable  | m1  104m in  --    pulling cable  | m2   69m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 252.6 C -45 v4.9 men 1 | m0   83m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   69m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 253.1 T -20 v4.4 men 1 | m0   84m in  --    cutting cable  | m1  106m in  --    pulling cable  | m2   70m in  -hide reaction: hide | m3   93m in  --    arrival       
+ 253.6 T -45 v3.3 men 1 | m0   85m in  --    cutting cable  | m1  107m in  --    pulling cable  | m2   71m in  -hide reaction: hide | m3   93m in  --    arrival       
+ 254.1 C -45 v2.5 men 1 | m0   87m in  --    cutting cable  | m1  108m in  --    pulling cable  | m2   72m in  -hide reaction: hide | m3   94m in  --    arrival       
+ 254.6 T -20 v1.9 men 1 | m0   88m in  --    cutting cable  | m1  109m in  --    pulling cable  | m2   73m in  -hide reaction: hide | m3   95m in  --    arrival       
+ 255.1 T -45 v2.3 men 1 | m0   88m in  --    cutting cable  | m1  109m in  --    pulling cable  | m2   74m in  -hide reaction: hide | m3   96m in  --    arrival       
+ 255.6 C -45 v3.2 men 1 | m0   89m in  --    cutting cable  | m1  110m in  --    pulling cable  | m2   75m in  -hide reaction: hide | m3   96m in  --    arrival       
+ 256.1 T -20 v3.3 men 1 | m0   90m in  --    cutting cable  | m1  111m in  --    pulling cable  | m2   76m in  -hide reaction: hide | m3   97m in  --    arrival       
+ 256.6 T -45 v3.5 men 1 | m0   89m in  --    cutting cable  | m1  110m in  --    pulling cable  | m2   76m in  -hide reaction: hide | m3   97m in  --    arrival       
+ 257.1 C -45 v4.1 men 1 | m0   89m in  --    cutting cable  | m1  110m in  --    pulling cable  | m2   76m in  -hide reaction: hide | m3   96m in  --    arrival       
+ 257.6 T -20 v4.8 men 1 | m0   88m in  --    cutting cable  | m1  109m in  --    pulling cable  | m2   76m in  -hide reaction: hide | m3   95m in  --    arrival       
+ 258.1 T -45 v4.4 men 1 | m0   87m in  --    cutting cable  | m1  108m in  --    pulling cable  | m2   76m in  -hide reaction: hide | m3   94m in  --    arrival       
+ 258.6 C -45 v3.1 men 1 | m0   86m in  --    cutting cable  | m1  107m in  --    pulling cable  | m2   76m in  -hide reaction: hide | m3   94m in  --    arrival       
+ 259.1 T -20 v2.0 men 1 | m0   86m in  --    cutting cable  | m1  106m in  --    pulling cable  | m2   75m in  -hide reaction: hide | m3   93m in  --    arrival       
+ 259.6 T -45 v1.1 men 1 | m0   85m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   75m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 260.1 C -45 v1.0 men 1 | m0   85m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   74m in  -hide reaction: hide | m3   91m in  --    arrival       
+ 260.6 T -20 v1.7 men 1 | m0   84m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   74m in  -hide reaction: hide | m3   91m in  --    arrival       
+ 261.1 T -45 v2.8 men 1 | m0   84m in  --    cutting cable  | m1  104m in  --    pulling cable  | m2   73m in  -hide reaction: hide | m3   90m in  --    arrival       
+ 261.6 C -45 v3.9 men 1 | m0   84m in  --    cutting cable  | m1  104m in  --    pulling cable  | m2   73m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 262.1 T -20 v4.7 men 1 | m0   85m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   72m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 262.6 T -45 v4.9 men 1 | m0   85m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   72m in  -hide reaction: hide | m3   88m in  --    arrival       
+ 263.1 C -45 v4.3 men 1 | m0   86m in  --    cutting cable  | m1  106m in  --    pulling cable  | m2   72m in  -hide reaction: hide | m3   88m in  --    arrival       
+ 263.6 T -20 v3.1 men 1 | m0   87m in  --    cutting cable  | m1  106m in  --    pulling cable  | m2   72m in  -hide reaction: hide | m3   88m in  --    arrival       
+ 264.1 T -45 v1.8 men 1 | m0   87m in  --    cutting cable  | m1  107m in  --    pulling cable  | m2   73m in  -hide reaction: hide | m3   88m in  --    arrival       
+ 264.6 C -45 v1.2 men 1 | m0   88m in  --    cutting cable  | m1  107m in  --    pulling cable  | m2   73m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 265.1 T -20 v1.9 men 1 | m0   88m in  --    cutting cable  | m1  108m in  --    pulling cable  | m2   74m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 265.6 T -45 v3.0 men 1 | m0   89m in  --    cutting cable  | m1  108m in  --    pulling cable  | m2   75m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 266.1 C -45 v3.5 men 1 | m0   89m in  --    cutting cable  | m1  108m in  --    pulling cable  | m2   75m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 266.6 T -20 v3.9 men 1 | m0   89m in  --    cutting cable  | m1  108m in  --    pulling cable  | m2   75m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 267.1 T -45 v4.5 men 1 | m0   88m in  --    cutting cable  | m1  107m in  --    pulling cable  | m2   74m in  -hide reaction: hide | m3   88m in  --    arrival       
+ 267.6 C -45 v4.8 men 1 | m0   87m in  --    cutting cable  | m1  106m in  --    pulling cable  | m2   73m in  --    arrival        | m3   88m in  --    arrival       
+ 268.1 T -20 v3.9 men 1 | m0   86m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   72m in  --    arrival        | m3   87m in  --    arrival       
+ 268.6 T -45 v2.7 men 1 | m0   85m in  --    cutting cable  | m1  104m in  --    pulling cable  | m2   71m in  --    arrival        | m3   86m in  --    arrival       
+ 269.1 C -45 v1.8 men 1 | m0   84m in  --    cutting cable  | m1  103m in  --    pulling cable  | m2   70m in  --    arrival        | m3   85m in  --    arrival       
+ 269.6 T -20 v1.1 men 1 | m0   84m in  --    cutting cable  | m1  102m in  --    pulling cable  | m2   69m in  --    arrival        | m3   84m in  --    arrival       
+ 270.1 T -45 v1.3 men 1 | m0   83m in  --    cutting cable  | m1  102m in  --    pulling cable  | m2   68m in  --    arrival        | m3   83m in  --    arrival       
+ 270.6 C -45 v2.2 men 1 | m0   83m in  --    cutting cable  | m1  101m in  --    pulling cable  | m2   67m in  --    arrival        | m3   83m in  --    arrival       
+ 271.1 T -20 v3.2 men 1 | m0   83m in  --    cutting cable  | m1  101m in  --    pulling cable  | m2   65m in  --    arrival        | m3   82m in  --    arrival       
+ 271.6 T -45 v4.2 men 1 | m0   83m in  --    cutting cable  | m1  101m in  --    pulling cable  | m2   64m in  --    arrival        | m3   81m in  --    arrival       
+ 272.1 C -45 v4.9 men 1 | m0   83m in  --    cutting cable  | m1  101m in  --    pulling cable  | m2   63m in  --    arrival        | m3   80m in  --    arrival       
+ 272.6 T -20 v4.9 men 1 | m0   84m in  --    cutting cable  | m1  102m in  --    pulling cable  | m2   62m in  --    arrival        | m3   80m in  --    arrival       
+ 273.1 T -45 v3.9 men 1 | m0   85m in  --    cutting cable  | m1  103m in  --    pulling cable  | m2   62m in  --    arrival        | m3   81m in  --    arrival       
+ 273.6 C -45 v2.9 men 1 | m0   87m in  --    cutting cable  | m1  104m in  --    pulling cable  | m2   62m in  --    arrival        | m3   81m in  --    arrival       
+ 274.1 T -20 v2.1 men 1 | m0   88m in  --    cutting cable  | m1  105m in  --    pulling cable  | m2   62m in  --    arrival        | m3   82m in  --    arrival       
+ 274.6 T -45 v1.9 men 1 | m0   89m in  --    cutting cable  | m1  106m in  --    pulling cable  | m2   63m in  --    arrival        | m3   82m in  --    arrival       
+ 275.1 C -45 v2.7 men 1 | m0   89m in  --    cutting cable  | m1  107m in  --    pulling cable  | m2   63m in  --    arrival        | m3   83m in  --    arrival       
+ 275.6 T -20 v3.3 men 1 | m0   90m in  --    cutting cable  | m1  107m in  --    pulling cable  | m2   64m in  --    arrival        | m3   84m in  --    arrival       
+ 276.1 T -45 v3.4 men 1 | m0   90m in  --    pulling cable  | m1  107m in  --    pulling cable  | m2   64m in  --    arrival        | m3   84m in  --    arrival       
+ 276.6 C -45 v3.8 men 1 | m0   90m in  --    pulling cable  | m1  107m in  --    pulling cable  | m2   63m in  --    arrival        | m3   84m in  --    arrival       
+ 277.1 T -20 v4.5 men 1 | m0   89m in  --    pulling cable  | m1  106m in  --    pulling cable  | m2   63m in  --    arrival        | m3   83m in  --    arrival       
+ 277.6 T -45 v4.8 men 1 | m0   88m in  --    pulling cable  | m1  105m in  --    pulling cable  | m2   62m in  --    arrival        | m3   83m in  --    arrival       
+ 278.1 C -45 v3.9 men 1 | m0   88m in  --    pulling cable  | m1  104m in  --    pulling cable  | m2   61m in  --    arrival        | m3   82m in  --    arrival       
+ 278.6 T -20 v2.6 men 1 | m0   87m in  --    pulling cable  | m1  103m in  --    pulling cable  | m2   60m in  --    arrival        box   2px (no track) | m3   82m in  --    arrival        box  12px trk59 sc 0.35 iou 0.62 err 11.8m man None z0
+ 279.1 T -45 v1.6 men 1 | m0   87m in  --    pulling cable  | m1  102m in  --    pulling cable  | m2   59m in  --    arrival        | m3   81m in  --    arrival       
+ 279.6 C -45 v0.9 men 1 | m0   86m in  --    pulling cable  | m1  102m in  --    pulling cable  | m2   58m in  --    arrival        | m3   81m in  --    arrival       
+ 280.1 T -20 v1.1 men 1 | m0   86m in  --    pulling cable  | m1  101m in  --    pulling cable  | m2   57m in  --    arrival        | m3   80m in  --    arrival       
+ 280.6 T -45 v2.1 men 1 | m0   86m in  --    pulling cable  | m1  101m in  --    pulling cable  | m2   56m in  --    arrival        | m3   79m in  --    arrival       
+ 281.1 C -45 v2.8 men 1 | m0   86m in  --    pulling cable  | m1  101m in  --    pulling cable  | m2   55m in  --    arrival        | m3   79m in  --    arrival       
+ 281.6 T -20 v3.8 men 1 | m0   87m in  --    pulling cable  | m1  102m in  --    pulling cable  | m2   55m in  --    arrival        | m3   78m in  --    arrival       
+ 282.1 T -45 v4.8 men 1 | m0   87m in  --    pulling cable  | m1  102m in  --    pulling cable  | m2   54m in  H-    arrival        | m3   78m in  --    arrival       
+ 282.6 C -45 v4.9 men 1 | m0   88m in  --    pulling cable  | m1  102m in  --    pulling cable  | m2   53m in  H-    arrival        | m3   77m in  --    arrival       
+ 283.1 T -20 v4.3 men 1 | m0   88m in  --    pulling cable  | m1  103m in  --    pulling cable  | m2   52m in  H-    arrival        | m3   76m in  --    arrival       
+ 283.6 T -45 v3.0 men 1 | m0   89m in  --    pulling cable  | m1  104m in  --    pulling cable  | m2   52m in  Hhide reaction: hide | m3   76m in  --    arrival       
+ 284.1 C -45 v1.8 men 1 | m0   90m in  --    pulling cable  | m1  104m in  --    pulling cable  | m2   52m in  Hhide reaction: hide | m3   76m in  --    arrival       
+ 284.6 T -20 v1.2 men 1 | m0   90m in  --    pulling cable  | m1  105m in  --    pulling cable  | m2   52m in  Hhide reaction: hide | m3   76m in  --    arrival       
+ 285.1 T -45 v1.8 men 1 | m0   91m in  --    pulling cable  | m1  105m in  --    pulling cable  | m2   52m in  Hhide reaction: hide | m3   77m in  --    arrival       
+ 285.6 C -45 v3.0 men 1 | m0   92m in  --    pulling cable  | m1  106m in  --    pulling cable  | m2   53m in  -hide reaction: hide | m3   77m in  --    arrival       
+ 286.1 T -20 v3.5 men 1 | m0   92m in  --    pulling cable  | m1  106m in  --    pulling cable  | m2   53m in  -hide reaction: hide | m3   77m in  --    arrival       
+ 286.6 T -45 v3.9 men 1 | m0   92m in  --    pulling cable  | m1  105m in  --    pulling cable  | m2   54m in  -hide reaction: hide | m3   77m in  --    arrival       
+ 287.1 C -45 v4.5 men 1 | m0   91m in  --    pulling cable  | m1  104m in  --    pulling cable  | m2   53m in  Hhide reaction: hide | m3   77m in  --    arrival       
+ 287.6 T -20 v4.8 men 1 | m0   90m in  --    pulling cable  | m1  103m in  --    pulling cable  | m2   53m in  Hhide reaction: hide | m3   76m in  --    arrival       
+ 288.1 T -45 v3.8 men 1 | m0   89m in  --    pulling cable  | m1  102m in  --    moving on      | m2   53m in  Hhide reaction: hide | m3   75m in  --    arrival       
+ 288.6 C -45 v2.6 men 1 | m0   89m in  --    pulling cable  | m1  102m in  --    moving on      | m2   52m in  Hhide reaction: hide | m3   75m in  --    arrival       
+ 289.1 T -20 v1.7 men 1 | m0   88m in  --    pulling cable  | m1  101m in  --    moving on      | m2   52m in  Hhide reaction: hide | m3   74m in  --    arrival       
+ 289.6 T -45 v1.0 men 1 | m0   88m in  --    pulling cable  | m1  100m in  --    moving on      | m2   51m in  Hhide reaction: hide | m3   73m in  --    arrival       
+ 290.1 C -45 v1.1 men 1 | m0   87m in  --    pulling cable  | m1  100m in  --    moving on      | m2   51m in  Hhide reaction: hide | m3   72m in  --    arrival       
+ 290.6 T -20 v2.1 men 1 | m0   87m in  --    pulling cable  | m1  101m in  --    moving on      | m2   50m in  Hhide reaction: hide | m3   71m in  --    arrival       
+ 291.1 T -45 v2.8 men 1 | m0   87m in  --    pulling cable  | m1  101m in  --    moving on      | m2   50m in  Hhide reaction: hide | m3   71m in  --    arrival       
+ 291.6 C -45 v4.0 men 1 | m0   88m in  --    pulling cable  | m1  102m in  --    moving on      | m2   50m in  Hhide reaction: hide | m3   70m in  --    arrival       
+ 292.1 T -20 v4.8 men 1 | m0   88m in  --    pulling cable  | m1  103m in  --    moving on      | m2   49m in  Hhide reaction: hide | m3   69m in  --    arrival       
+ 292.6 T -45 v4.9 men 1 | m0   89m in  --    pulling cable  | m1  104m in  --    moving on      | m2   49m in  Hhide reaction: hide | m3   68m in  --    arrival       
+ 293.1 C -45 v4.0 men 1 | m0   89m in  --    pulling cable  | m1  105m in  --    moving on      | m2   49m in  Hhide reaction: hide | m3   68m in  --    arrival       
+ 293.6 T -20 v2.8 men 1 | m0   90m in  --    pulling cable  box   2px (no track) | m1  106m in  --    moving on      | m2   50m in  Hhide reaction: hide | m3   68m in  --    arrival        box  13px trk67 sc 0.36 iou 0.51 err  4.0m man None z0
+ 294.1 T -45 v1.6 men 1 | m0   91m in  --    pulling cable  | m1  108m in  --    moving on      | m2   50m in  Hhide reaction: hide | m3   68m in  --    arrival       
+ 294.6 C -45 v1.2 men 1 | m0   91m in  --    pulling cable  | m1  109m in  --    moving on      | m2   51m in  Hhide reaction: hide | m3   68m in  --    arrival       
+ 295.1 T -20 v2.1 men 1 | m0   92m in  --    pulling cable  | m1  110m in  --    moving on      | m2   52m in  Hhide reaction: hide | m3   68m in  --    arrival       
+ 295.6 T -45 v3.0 men 1 | m0   93m in  --    pulling cable  | m1  110m in  --    moving on      | m2   52m in  Hhide reaction: hide | m3   69m in  --    arrival       
+ 296.1 C -45 v3.0 men 1 | m0   93m in  --    pulling cable  | m1  111m in  --    moving on      | m2   52m in  Hhide reaction: hide | m3   69m in  --    arrival       
+ 296.6 T -20 v3.6 men 1 | m0   92m in  --    pulling cable  | m1  111m in  --    moving on      | m2   52m in  Hhide reaction: hide | m3   68m in  --    arrival       
+ 297.1 T -45 v4.5 men 1 | m0   91m in  --    pulling cable  | m1  110m in  --    moving on      | m2   52m in  Hhide reaction: hide | m3   68m in  --    arrival       
+ 297.6 C -45 v4.8 men 1 | m0   90m in  --    pulling cable  | m1  109m in  --    moving on      | m2   51m in  Hhide reaction: hide | m3   67m in  --    arrival       
+ 298.1 T -20 v3.9 men 1 | m0   89m in  --    pulling cable  box   2px (no track) | m1  109m in  --    moving on      | m2   51m in  Hhide reaction: hide | m3   66m in  --    arrival       
+ 298.6 T -45 v2.8 men 1 | m0   89m in  --    pulling cable  | m1  108m in  --    moving on      | m2   50m in  Hhide reaction: hide | m3   66m in  --    arrival       
+ 299.1 C -45 v1.9 men 1 | m0   88m in  --    pulling cable  | m1  107m in  --    moving on      | m2   50m in  Hhide reaction: hide | m3   65m in  --    arrival       
+ 299.6 T -20 v1.2 men 1 | m0   87m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   49m in  Hhide reaction: hide | m3   64m in  --    arrival       
+ 300.1 T -45 v1.2 men 1 | m0   87m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   63m in  --    arrival       
+ 300.6 C -45 v1.8 men 1 | m0   87m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   62m in  --    arrival       
+ 301.1 T -20 v2.7 men 1 | m0   87m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 301.6 T -45 v3.9 men 1 | m0   87m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   47m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 302.1 C -45 v4.8 men 1 | m0   87m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   47m in  Hhide reaction: hide | m3   60m in  --    arrival       
+ 302.6 T -20 v4.9 men 1 | m0   88m in  --    pulling cable  | m1  107m in  --    cutting cable  | m2   47m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 303.1 T -45 v4.5 men 1 | m0   89m in  --    pulling cable  | m1  108m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 303.6 C -45 v3.4 men 1 | m0   90m in  --    pulling cable  | m1  109m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 304.1 T -20 v2.3 men 1 | m0   91m in  --    pulling cable  | m1  110m in  --    cutting cable  | m2   49m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 304.6 T -45 v1.5 men 1 | m0   92m in  --    pulling cable  | m1  111m in  --    cutting cable  | m2   50m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 305.1 C -45 v1.5 men 1 | m0   93m in  --    pulling cable  | m1  111m in  --    cutting cable  | m2   50m in  Hhide reaction: hide | m3   60m in  --    arrival       
+ 305.6 T -20 v2.6 men 1 | m0   93m in  --    pulling cable  | m1  112m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   60m in  --    arrival       
+ 306.1 T -45 v3.5 men 1 | m0   94m in  --    pulling cable  | m1  112m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 306.6 C -45 v3.7 men 1 | m0   94m in  --    pulling cable  | m1  112m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 307.1 T -20 v4.3 men 1 | m0   94m in  --    pulling cable  | m1  111m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 307.6 T -45 v4.9 men 1 | m0   93m in  --    pulling cable  | m1  111m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 308.1 C -45 v4.5 men 1 | m0   92m in  --    pulling cable  | m1  110m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 308.6 T -20 v3.5 men 1 | m0   91m in  --    pulling cable  | m1  109m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 309.1 T -45 v2.5 men 1 | m0   91m in  --    pulling cable  | m1  108m in  --    cutting cable  | m2   50m in  Hhide reaction: hide | m3   60m in  --    arrival       
+ 309.6 C -45 v1.6 men 1 | m0   90m in  --    pulling cable  | m1  107m in  --    cutting cable  | m2   50m in  Hhide reaction: hide | m3   60m in  --    arrival       
+ 310.1 T -20 v0.8 men 1 | m0   90m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   49m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 310.6 T -45 v1.6 men 1 | m0   89m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   49m in  Hhide reaction: hide | m3   58m in  --    arrival       
+ 311.1 C -45 v2.9 men 1 | m0   89m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   57m in  --    arrival       
+ 311.6 T -20 v3.5 men 1 | m0   89m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   47m in  Hhide reaction: hide | m3   56m in  --    arrival       
+ 312.1 T -45 v4.1 men 1 | m0   89m in  --    pulling cable  | m1  106m in  --    cutting cable  | m2   47m in  Hhide reaction: hide | m3   55m in  --    arrival       
+ 312.6 C -45 v4.8 men 1 | m0   90m in  --    pulling cable  | m1  107m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   55m in  --    arrival       
+ 313.1 T -20 v4.9 men 1 | m0   91m in  --    pulling cable  | m1  108m in  --    cutting cable  | m2   48m in  Hhide reaction: hide | m3   55m in  --    arrival       
+ 313.6 T -45 v3.9 men 1 | m0   93m in  --    pulling cable  | m1  110m in  --    cutting cable  | m2   49m in  Hhide reaction: hide | m3   55m in  --    arrival       
+ 314.1 C -45 v2.9 men 1 | m0   94m in  --    pulling cable  | m1  111m in  --    cutting cable  | m2   50m in  Hhide reaction: hide | m3   55m in  --    arrival       
+ 314.6 T -20 v2.0 men 1 | m0   95m in  --    pulling cable  | m1  112m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   56m in  --    arrival       
+ 315.1 T -45 v1.8 men 1 | m0   96m in  --    pulling cable  | m1  113m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   57m in  --    arrival       
+ 315.6 C -45 v2.2 men 1 | m0   97m in  --    pulling cable  | m1  113m in  --    cutting cable  | m2   53m in  -hide reaction: hide | m3   57m in  --    arrival       
+ 316.1 T -20 v2.9 men 1 | m0   97m in  --    pulling cable  | m1  114m in  --    cutting cable  | m2   53m in  -hide reaction: hide | m3   58m in  --    arrival       
+ 316.6 T -45 v3.7 men 1 | m0   98m in  --    pulling cable  | m1  114m in  --    cutting cable  | m2   54m in  -hide reaction: hide | m3   59m in  --    arrival       
+ 317.1 C -45 v4.4 men 1 | m0   98m in  --    pulling cable  | m1  114m in  --    cutting cable  | m2   55m in  -hide reaction: hide | m3   60m in  --    arrival       
+ 317.6 T -20 v4.8 men 1 | m0   98m in  --    pulling cable  | m1  114m in  --    cutting cable  | m2   55m in  -hide reaction: hide | m3   61m in  --    arrival       
+ 318.1 T -45 v4.7 men 1 | m0   98m in  --    pulling cable  | m1  113m in  --    cutting cable  | m2   55m in  -hide reaction: hide | m3   61m in  --    arrival       
+ 318.6 C -45 v3.9 men 1 | m0   97m in  --    pulling cable  | m1  112m in  --    cutting cable  | m2   55m in  -hide reaction: hide | m3   61m in  --    arrival       
+ 319.1 T -20 v2.8 men 1 | m0   96m in  --    pulling cable  | m1  111m in  --    cutting cable  | m2   54m in  Hhide reaction: hide | m3   61m in  --    arrival       
+ 319.6 T -45 v1.9 men 1 | m0   95m in  --    moving on      | m1  111m in  --    cutting cable  | m2   53m in  Hhide reaction: hide | m3   60m in  --    arrival       
+ 320.1 C -45 v1.1 men 1 | m0   95m in  --    moving on      | m1  110m in  --    cutting cable  | m2   53m in  Hhide reaction: hide | m3   60m in  --    arrival       
+ 320.6 T -20 v1.8 men 1 | m0   94m in  --    moving on      | m1  109m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 321.1 T -45 v2.8 men 1 | m0   92m in  --    moving on      | m1  109m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   57m in  --    arrival       
+ 321.6 C -45 v3.2 men 1 | m0   92m in  --    moving on      | m1  109m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   56m in  --    arrival       
+ 322.1 T -20 v3.8 men 1 | m0   91m in  --    moving on      | m1  109m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   55m in  --    arrival       
+ 322.6 T -45 v4.5 men 1 | m0   92m in  --    moving on      | m1  110m in  --    cutting cable  | m2   51m in  Hhide reaction: hide | m3   54m in  --    arrival       
+ 323.1 C -45 v4.8 men 1 | m0   92m in  --    moving on      | m1  111m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   54m in  --    arrival       
+ 323.6 T -20 v3.9 men 1 | m0   93m in  --    moving on      | m1  113m in  --    cutting cable  | m2   52m in  Hhide reaction: hide | m3   54m in  --    arrival       
+ 324.1 T -45 v2.8 men 1 | m0   93m in  --    moving on      | m1  114m in  --    cutting cable  | m2   53m in  -hide reaction: hide | m3   54m in  --    arrival       
+ 324.6 C -45 v2.0 men 1 | m0   94m in  --    moving on      | m1  115m in  --    cutting cable  | m2   54m in  -hide reaction: hide | m3   54m in  --    arrival       
+ 325.1 T -20 v1.7 men 1 | m0   94m in  --    moving on      | m1  116m in  --    cutting cable  | m2   55m in  -hide reaction: hide | m3   54m in  --    arrival       
+ 325.6 T -45 v2.1 men 1 | m0   94m in  --    moving on      | m1  116m in  --    cutting cable  | m2   56m in  -hide reaction: hide | m3   55m in  --    arrival       
+ 326.1 C -45 v2.9 men 1 | m0   94m in  --    moving on      | m1  117m in  --    cutting cable  | m2   57m in  -hide reaction: hide | m3   55m in  --    arrival       
+ 326.6 T -20 v3.7 men 1 | m0   94m in  --    moving on      | m1  117m in  --    cutting cable  | m2   57m in  -hide reaction: hide | m3   56m in  --    arrival       
+ 327.1 T -45 v3.8 men 1 | m0   94m in  --    moving on      | m1  117m in  --    cutting cable  | m2   58m in  -hide reaction: hide | m3   57m in  --    arrival       
+ 327.6 C -45 v2.5 men 1 | m0   94m in  --    moving on      | m1  117m in  --    cutting cable  | m2   58m in  -hide reaction: hide | m3   57m in  --    arrival       
+ 328.1 T -20 v1.3 men 1 | m0   93m in  --    moving on      | m1  117m in  --    cutting cable  | m2   59m in  -hide reaction: hide | m3   58m in  --    arrival       
+ 328.6 T -45 v0.6 men 1 | m0   93m in  --    moving on      | m1  117m in  --    cutting cable  | m2   59m in  -hide reaction: hide | m3   57m in  --    arrival       
+ 329.1 C -45 v1.6 men 1 | m0   92m in  --    moving on      | m1  117m in  --    cutting cable  | m2   58m in  -hide reaction: hide | m3   56m in  --    arrival       
+ 329.6 T -20 v3.1 men 1 | m0   91m in  --    cutting cable  | m1  115m in  --    cutting cable  | m2   57m in  -hide reaction: hide | m3   55m in  --    arrival       
+ 330.1 T -45 v4.4 men 1 | m0   89m in  --    cutting cable  | m1  113m in  --    pulling cable  | m2   55m in  -hide reaction: hide | m3   53m in  --    arrival       
+ 330.6 C -45 v4.5 men 1 | m0   86m in  --    cutting cable  | m1  111m in  --    pulling cable  | m2   53m in  Hhide reaction: hide | m3   51m in  --    arrival       
+ 331.1 T -20 v4.6 men 1 | m0   84m in  --    cutting cable  | m1  109m in  --    pulling cable  | m2   51m in  Hhide reaction: hide | m3   49m in  --    arrival       
+ 331.6 T -45 v4.9 men 1 | m0   82m in  --    cutting cable  | m1  106m in  --    pulling cable  | m2   49m in  Hhide reaction: hide | m3   47m in  --    arrival       
+ 332.1 C -45 v4.9 men 1 | m0   80m in  --    cutting cable  | m1  104m in  --    pulling cable  | m2   46m in  Hhide reaction: hide | m3   45m in  --    arrival       
+ 332.6 T -20 v4.9 men 1 | m0   77m in  --    cutting cable  | m1  101m in  --    pulling cable  | m2   44m in  Hhide reaction: hide | m3   44m in  --    arrival       
+ 333.1 T -45 v4.9 men 1 | m0   75m in  --    cutting cable  | m1   99m in  --    pulling cable  | m2   42m in  Hhide reaction: hide | m3   42m in  --    arrival       
+ 333.6 C -45 v4.9 men 1 | m0   72m in  --    cutting cable  | m1   96m in  --    pulling cable  | m2   40m in  Hhide reaction: hide | m3   40m in  --    arrival        box   5px (no track)
+ 334.1 T -20 v4.9 men 1 | m0   70m in  --    cutting cable  | m1   94m in  --    pulling cable  | m2   37m in  Hhide reaction: hide | m3   38m in  --    arrival       
+ 334.6 T -45 v4.8 men 1 | m0   67m in  --    cutting cable  | m1   91m in  --    pulling cable  | m2   35m in  Hhide reaction: hide | m3   37m in  --    arrival       
+ 335.1 C -45 v3.8 men 1 | m0   65m in  --    cutting cable  | m1   89m in  --    pulling cable  | m2   34m in  Hhide reaction: hide | m3   36m in  --    arrival       
+ 335.6 T -20 v2.4 men 1 | m0   64m in  --    cutting cable  | m1   87m in  --    pulling cable  box   9px trk73 sc 0.46 iou 0.72 err  5.7m man None z0 | m2   33m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 336.1 T -45 v1.3 men 1 | m0   63m in  --    cutting cable  | m1   87m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 336.6 C -45 v0.3 men 1 | m0   63m in  --    cutting cable  | m1   86m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   36m in  --    arrival       
+ 337.1 T -20 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   86m in  --    pulling cable  box  10px trk73 sc 0.39 iou 0.78 err  5.0m man None z1 | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 337.6 T -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   86m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 338.1 C -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   86m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 338.6 T -20 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   86m in  --    pulling cable  box  13px (no track) | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 339.1 T -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   86m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 339.6 C -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   86m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 340.1 T -20 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  box  16px (no track) | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 340.6 T -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 341.1 C -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  box   6px (no track) | m2   32m in  Hhide reaction: hide box  20px trk77 sc 0.36 iou 0.41 err  1.0m man None z0 | m3   35m in  --    arrival       
+ 341.6 T -20 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  box  20px trk73 sc 0.51 iou 0.72 err  3.0m man None z1 | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 342.1 T -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 342.6 C -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  box  11px (no track) | m2   32m in  Hhide reaction: hide box  20px trk77 sc 0.59 iou 0.37 err  1.0m man None z0 | m3   35m in  --    arrival       
+ 343.1 T -20 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  box  20px trk73 sc 0.69 iou 0.84 err  1.8m man None z1 | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 343.6 T -45 v0.0 men 1 | m0   63m in  --    cutting cable  | m1   85m in  --    pulling cable  | m2   32m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 344.1 C -45 v1.0 men 1 | m0   63m in  --    cutting cable  | m1   84m in  --    pulling cable  box  11px (no track) | m2   32m in  Hhide reaction: hide box  20px (no track) | m3   35m in  --    arrival       
+ 344.6 T -20 v2.5 men 1 | m0   61m in  --    cutting cable  | m1   83m in  --    pulling cable  box  20px (no track) | m2   31m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 345.1 T -45 v3.4 men 1 | m0   60m in  --    cutting cable  | m1   82m in  --    pulling cable  | m2   30m in  Hhide reaction: hide | m3   35m in  --    arrival       
+ 345.6 C -45 v4.2 men 1 | m0   58m in  --    cutting cable  | m1   80m in  --    pulling cable  box  11px (no track) | m2   28m in  Hhide reaction: hide box  22px trk77 sc 0.62 iou 0.34 err  1.0m man None z0 | m3   35m in  --    arrival       
+ 346.1 T -20 v4.9 men 1 | m0   56m in  --    cutting cable  | m1   77m in  --    pulling cable  box  21px trk73 sc 0.30 iou 0.83 err  1.2m man None z1 | m2   27m in  Hhide reaction: hide | m3   36m in  --    arrival       
+ 346.6 T -45 v4.9 men 1 | m0   54m in  --    cutting cable  | m1   75m in  --    pulling cable  | m2   26m in  Hhide reaction: hide | m3   38m in  --    arrival       
+ 347.1 C -45 v4.9 men 1 | m0   52m in  --    cutting cable  | m1   72m in  --    pulling cable  box  11px (no track) | m2   25m in  Hhide reaction: hide | m3   39m in  --    arrival       
+ 347.6 T -20 v4.9 men 1 | m0   49m in  --    cutting cable  | m1   70m in  --    pulling cable  box  23px trk73 sc 0.90 iou 0.78 err  0.8m man None z1 | m2   25m in  Hhide reaction: hide | m3   41m in  --    arrival       
+ 348.1 T -45 v4.9 men 1 | m0   47m in  --    cutting cable  | m1   68m in  --    pulling cable  | m2   24m in  Hhide reaction: hide | m3   42m in  --    arrival       
+ 348.6 C -45 v4.9 men 1 | m0   45m in  --    cutting cable  box   3px (no track) | m1   65m in  --    pulling cable  box  12px trk73 sc 0.53 iou 0.69 err  0.7m man None z1 | m2   24m in  Hhide reaction: hide | m3   44m in  --    arrival       
+ 349.1 T -20 v4.9 men 1 | m0   43m in  --    cutting cable  | m1   63m in  --    pulling cable  box  26px trk73 sc 0.91 iou 0.85 err  0.6m man None z1 | m2   24m in  Hhide reaction: hide | m3   46m in  --    arrival       
+ 349.6 T -45 v4.9 men 1 | m0   41m in  --    cutting cable  | m1   61m in  --    pulling cable  | m2   25m in  Hhide reaction: hide | m3   48m in  --    arrival       
+ 350.1 C -45 v4.9 men 1 | m0   39m in  --    cutting cable  box   5px trk83 sc 0.54 iou 0.56 err  1.9m man None z0 | m1   58m in  --    pulling cable  box  12px trk73 sc 0.67 iou 0.57 err  0.6m man None z1 | m2   25m in  Hhide reaction: hide | m3   50m in  --    arrival       
+ 350.6 T -20 v4.9 men 1 | m0   38m in  --    cutting cable  | m1   56m in  --    pulling cable  box  27px trk73 sc 0.70 iou 0.90 err  0.6m man None z1 | m2   26m in  Hhide reaction: hide | m3   52m in  --    arrival       
+ 351.1 T -45 v4.9 men 1 | m0   36m in  --    cutting cable  | m1   54m in  --    pulling cable  box  30px trk73 sc 0.67 iou 0.92 err  0.5m man None z1 | m2   27m in  Hhide reaction: hide | m3   55m in  --    arrival       
+ 351.6 C -45 v4.9 men 1 | m0   34m in  --    cutting cable  box  11px trk83 sc 0.34 iou 0.59 err  0.6m man None z0 | m1   51m in  --    pulling cable  box  13px trk73 sc 0.83 iou 0.42 err  0.6m man None z1 | m2   28m in  Hhide reaction: hide | m3   57m in  --    arrival       
+ 352.1 T -20 v4.9 men 1 | m0   32m in  --    cutting cable  | m1   49m in  --    pulling cable  | m2   30m in  Hhide reaction: hide | m3   59m in  --    arrival       
+ 352.6 T -45 v4.9 men 1 | m0   31m in  --    cutting cable  | m1   47m in  --    pulling cable  | m2   31m in  Hhide reaction: hide | m3   62m in  --    arrival       
+ 353.1 C -45 v4.9 men 1 | m0   30m in  --    cutting cable  box  14px trk83 sc 0.66 iou 0.61 err  0.4m man None z0 | m1   45m in  --    pulling cable  box  15px trk73 sc 0.80 iou 0.61 err  0.8m man None z1 | m2   33m in  Hhide reaction: hide | m3   64m in  --    arrival       
+ 353.6 T -20 v4.9 men 1 | m0   28m in  --    cutting cable  | m1   42m in  --    pulling cable  | m2   35m in  Hhide reaction: hide | m3   66m in  --    arrival       
+ 354.1 T -45 v4.9 men 1 | m0   27m in  --    cutting cable  | m1   40m in  --    pulling cable  | m2   36m in  Hhide reaction: hide | m3   69m in  --    arrival       
+ 354.6 C -45 v4.9 men 1 | m0   26m in  --    cutting cable  box  15px trk83 sc 0.37 iou 0.63 err  0.4m man None z0 | m1   38m in  --    pulling cable  box  15px trk73 sc 0.81 iou 0.57 err  0.9m man None z1 | m2   38m in  -hide reaction: hide | m3   71m in  --    arrival       
+ 355.1 T -20 v4.9 men 1 | m0   26m in  --    cutting cable  | m1   36m in  --    pulling cable  | m2   40m in  -hide reaction: hide | m3   74m in  --    arrival       
+ 355.6 T -45 v4.9 men 1 | m0   25m in  --    cutting cable  | m1   34m in  --    pulling cable  | m2   42m in  -hide reaction: hide | m3   76m in  --    arrival       
+ 356.1 C -45 v4.9 men 1 | m0   25m in  --    cutting cable  | m1   32m in  --    pulling cable  box  15px trk73 sc 0.82 iou 0.61 err  0.8m man None z1 | m2   44m in  -hide reaction: hide | m3   79m in  --    arrival       
+ 356.6 T -20 v4.9 men 1 | m0   25m in  --    cutting cable  | m1   31m in  --    pulling cable  | m2   46m in  -hide reaction: hide | m3   81m in  --    arrival       
+ 357.1 T -45 v4.9 men 1 | m0   25m in  --    cutting cable  | m1   29m in  --    pulling cable  | m2   48m in  -hide reaction: hide | m3   84m in  --    arrival       
+ 357.6 C -45 v4.9 men 1 | m0   26m in  --    cutting cable  | m1   28m in  --    pulling cable  box  16px trk73 sc 0.65 iou 0.63 err  0.8m man None z1 | m2   51m in  -hide reaction: hide | m3   87m in  --    arrival       
+ 358.1 T -20 v4.9 men 1 | m0   27m in  --    cutting cable  | m1   26m in  --    pulling cable  | m2   53m in  -hide reaction: hide | m3   89m in  --    arrival       
+ 358.6 T -45 v4.9 men 1 | m0   28m in  --    cutting cable  | m1   25m in  --    pulling cable  | m2   55m in  -hide reaction: hide | m3   92m in  --    arrival       
+ 359.1 C -45 v4.9 men 1 | m0   29m in  --    cutting cable  | m1   24m in  --    pulling cable  box  16px trk73 sc 0.49 iou 0.49 err  0.8m man None z1 | m2   57m in  -hide reaction: hide | m3   94m in  --    arrival       
+ 359.6 T -20 v4.9 men 1 | m0   30m in  --    cutting cable  | m1   24m in  --    moving on      | m2   59m in  -hide reaction: hide | m3   97m in  --    arrival       
+ 360.1 T -45 v4.9 men 1 | m0   31m in  --    cutting cable  | m1   23m in  --    moving on      | m2   62m in  -hide reaction: hide | m3  100m in  --    arrival       
+ 360.6 C -45 v4.9 men 1 | m0   33m in  --    cutting cable  | m1   23m in  --    moving on      | m2   64m in  -hide reaction: hide | m3  102m in  --    arrival       
+ 361.1 T -20 v4.9 men 1 | m0   35m in  --    cutting cable  | m1   23m in  --    moving on      | m2   66m in  -hide reaction: hide | m3  105m in  --    arrival       
+ 361.6 T -45 v4.9 men 1 | m0   36m in  --    cutting cable  | m1   23m in  --    moving on      | m2   69m in  -hide reaction: hide | m3  108m in  --    arrival       
+ 362.1 C -45 v4.9 men 1 | m0   38m in  --    cutting cable  | m1   24m in  --    moving on      | m2   71m in  -hide reaction: hide | m3  111m in  --    arrival       
+ 362.6 T -20 v4.9 men 1 | m0   40m in  --    cutting cable  | m1   24m in  --    moving on      | m2   73m in  -hide reaction: hide | m3  113m in  --    arrival       
+ 363.1 T -45 v4.9 men 1 | m0   42m in  --    cutting cable  | m1   25m in  --    moving on      | m2   75m in  -hide reaction: hide | m3  116m in  --    arrival       
+ 363.6 C -45 v4.9 men 1 | m0   44m in  --    cutting cable  | m1   26m in  --    moving on      | m2   78m in  -hide reaction: hide | m3  119m in  --    arrival       
+ 364.1 T -20 v4.9 men 1 | m0   46m in  --    cutting cable  | m1   28m in  --    moving on      | m2   80m in  -hide reaction: hide | m3  122m in  --    arrival       
+ 364.6 T -45 v4.9 men 1 | m0   48m in  --    cutting cable  | m1   29m in  --    moving on      | m2   83m in  -hide reaction: hide | m3  124m in  --    arrival       
+ 365.1 C -45 v4.9 men 1 | m0   50m in  --    cutting cable  | m1   31m in  --    moving on      | m2   85m in  -hide reaction: hide | m3  127m in  --    arrival       
+ 365.6 T -20 v4.9 men 1 | m0   52m in  --    cutting cable  | m1   33m in  --    moving on      | m2   87m in  -hide reaction: hide | m3  130m in  --    arrival       
+ 366.1 T -45 v4.9 men 1 | m0   55m in  --    cutting cable  | m1   35m in  --    moving on      | m2   90m in  -hide reaction: hide | m3  132m in  --    arrival       
+ 366.6 C -45 v4.9 men 1 | m0   57m in  --    cutting cable  | m1   37m in  --    moving on      | m2   92m in  -hide reaction: hide | m3  135m in  --    arrival       
+ 367.1 T -20 v4.9 men 1 | m0   59m in  --    cutting cable  | m1   39m in  --    moving on      | m2   94m in  -hide reaction: hide | m3  138m in  --    arrival       
+ 367.6 T -45 v4.9 men 1 | m0   61m in  --    cutting cable  | m1   41m in  --    moving on      | m2   97m in  -hide reaction: hide | m3  141m in  --    arrival       
+ 368.1 C -45 v4.9 men 1 | m0   64m in  --    cutting cable  | m1   43m in  --    moving on      | m2   99m in  -hide reaction: hide | m3  143m in  --    arrival       
+ 368.6 T -20 v4.9 men 1 | m0   66m in  --    cutting cable  | m1   46m in  --    moving on      | m2  102m in  -hide reaction: hide | m3  146m in  --    arrival       
+ 369.1 T -45 v4.9 men 1 | m0   68m in  --    cutting cable  | m1   48m in  --    moving on      | m2  104m in  -hide reaction: hide | m3  149m in  --    arrival       
+ 369.6 C -45 v4.9 men 1 | m0   70m in  --    cutting cable  | m1   50m in  --    moving on      | m2  106m in  -hide reaction: hide | m3  152m in  --    arrival       
+ 370.1 T -20 v4.9 men 1 | m0   73m in  --    cutting cable  | m1   53m in  --    moving on      | m2  109m in  -hide reaction: hide | m3  154m in  --    arrival       
+ 370.6 T -45 v4.9 men 1 | m0   75m in  --    cutting cable  | m1   55m in  --    moving on      | m2  111m in  -hide reaction: hide | m3  157m in  --    arrival       
+ 371.1 C -45 v4.9 men 1 | m0   77m in  --    cutting cable  | m1   58m in  --    moving on      | m2  114m in  -hide reaction: hide | m3  160m in  --    arrival       
+ 371.6 T -20 v4.3 men 1 | m0   80m in  --    cutting cable  | m1   60m in  --    moving on      | m2  116m in  -hide reaction: hide | m3  162m in  --    arrival       
+ 372.1 T -45 v3.5 men 1 | m0   81m in  --    cutting cable  | m1   62m in  --    moving on      | m2  118m in  -hide reaction: hide | m3  165m in  --    arrival       
+ 372.6 C -45 v2.5 men 1 | m0   83m in  --    cutting cable  | m1   63m in  --    moving on      | m2  119m in  -hide reaction: hide | m3  166m in  --    arrival       
+ 373.1 T -20 v1.4 men 1 | m0   83m in  --    cutting cable  | m1   64m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  168m in  --    arrival       
+ 373.6 T -45 v0.5 men 1 | m0   84m in  --    cutting cable  | m1   65m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  168m in  --    arrival       
+ 374.1 C -45 v0.2 men 1 | m0   84m in  --    cutting cable  | m1   65m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  169m in  --    arrival       
+ 374.6 T -20 v0.1 men 1 | m0   84m in  --    cutting cable  | m1   65m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  169m in  --    arrival       
+ 375.1 T -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   65m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  170m in  --    arrival       
+ 375.6 C -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   65m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  170m in  --    arrival       
+ 376.1 T -20 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   65m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  170m in  --    arrival       
+ 376.6 T -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   65m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  170m in  --    arrival       
+ 377.1 C -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  171m in  --    arrival       
+ 377.6 T -20 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  171m in  --    arrival       
+ 378.1 T -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  171m in  --    arrival       
+ 378.6 C -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    moving on      | m2  120m in  -hide reaction: hide | m3  171m in  --    arrival       
+ 379.1 T -20 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  -hide reaction: hide | m3  171m in  --    arrival       
+ 379.6 T -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  -hide reaction: hide | m3  171m in  --    arrival       
+ 380.1 C -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  -hide reaction: hide | m3  172m in  --    arrival       
+ 380.6 T -20 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  --    arrival        | m3  172m in  --    arrival       
+ 381.1 T -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  --    arrival        | m3  172m in  --    arrival       
+ 381.6 C -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  --    arrival        | m3  172m in  --    arrival       
+ 382.1 T -20 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  --    arrival        | m3  172m in  --    arrival       
+ 382.6 T -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  --    arrival        | m3  172m in  --    arrival       
+ 383.1 C -45 v0.0 men 1 | m0   84m in  --    cutting cable  | m1   66m in  --    cutting cable  | m2  121m in  --    arrival        | m3  172m in  --    arrival       
+ 383.6 T -20 v0.0 men 1 | m0   84m in  --    pulling cable  | m1   66m in  --    cutting cable  | m2  122m in  --    arrival        | m3  173m in  --    arrival       
+ 384.1 T -45 v0.0 men 1 | m0   84m in  --    pulling cable  | m1   66m in  --    cutting cable  | m2  122m in  --    arrival        | m3  173m in  --    arrival       
+ 384.6 C -45 v0.0 men 1 | m0   84m in  --    pulling cable  | m1   66m in  --    cutting cable  | m2  122m in  --    arrival        | m3  173m in  --    arrival       
+ 385.1 T -20 v0.0 men 1 | m0   84m in  --    pulling cable  | m1   66m in  --    cutting cable  | m2  122m in  --    arrival        | m3  173m in  --    arrival       
+ 385.6 T -45 v0.0 men 1 | m0   84m in  --    pulling cable  | m1   66m in  --    cutting cable  | m2  122m in  --    arrival        | m3  173m in  --    arrival       
+{"night": true, "threats": 4, "valid": 1, "false_alarms": 0, "missed": 3, "end": "landed", "time_s": 386.0}

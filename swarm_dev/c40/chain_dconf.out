@@ -1,0 +1,3 @@
+2026-12-08 07:23:50 UTC workspace-86: follow-up dev arms complete; re-weighted diff vs v228 per 2000 on the dev seeds: v233 -11.2 +- 7.1 (n 204), v239 -10.7 +- 7.0 (n 204); best v233
+wrote c40/jobs_conf1208_s1.txt: 900 flights, candidate v233 sha 8047352bfa8c, baseline v228 sha 77117dedd114
+named v233 8047352bfa8c and launched stage 1

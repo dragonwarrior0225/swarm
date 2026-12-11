@@ -1,0 +1,20 @@
+{
+ "made": "2026-12-08 13:32 UTC, before any flight of v241/v242",
+ "purpose": "dev screen: does standing nearer to the crew than v233's 50 m cut more night mistakes? (v233 stage-1 mistake kinds: identity ~25 of 42, fence/short ~11)",
+ "seeds": "the 204 night theft seeds of c40/dev_crew1208.json (stratified by crew); v228 and v233 already flown there (c40/dcrew_v228, c40/dcrew_v233). These seeds picked v233, so v233's level there is flattered: a conservative base for the new arms.",
+ "arms": {
+  "v241": {
+   "dir": "c40/dnear_v241",
+   "near_m": 40,
+   "sha256_12": "ae6552d135fa"
+  },
+  "v242": {
+   "dir": "c40/dnear_v242",
+   "near_m": 35,
+   "sha256_12": "20637812bcac"
+  }
+ },
+ "read": "python3 dbg/an1208/cmp_dev2.py c40/dcrew_v233 c40/dnear_v241 c40/dnear_v242 (and c40/dcrew_v228 as base for levels)",
+ "rule": "When all 408 flights exist: statistic = re-weighted paired diff vs v233 per 2000. Candidate = the arm with the most negative diff, only if that diff <= -3.0 per 2000 and its z <= -1.0; ties within 2 per 2000 go to the arm losing less coverage, then to 40 m. A candidate then gets a fresh-seed two-stage confirmation (new crew-stratified seeds never flown, same ship rule as c40/confirm1208.json) against the live local zip at that time (v233 if it ships from stage 2, else v228). Otherwise: nearer stands do not help beyond 50 m; stop this line.",
+ "note": "dev only; no zip change from this screen"
+}

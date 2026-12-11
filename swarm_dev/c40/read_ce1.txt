@@ -1,0 +1,59 @@
+
+$ python3 dbg/an1209d/cmp_day.py c40/tmp_ce1_plan.json c40/tmp_ce1_cand c40/tmp_ce1_base
+== c40/tmp_ce1_cand vs c40/tmp_ce1_base: 1000 paired day theft seeds
+   crew 1: seeds  300 | base   8 missed +   7 FA =  15 | cand   9 +   9 =  18 | diff +0.010 +- 0.006/seed
+   crew 2: seeds  340 | base  27 missed +  10 FA =  37 | cand  20 +  11 =  31 | diff -0.018 +- 0.014/seed
+   crew 3: seeds  200 | base  21 missed +  17 FA =  38 | cand  21 +  11 =  32 | diff -0.030 +- 0.035/seed
+   crew 4: seeds  100 | base  32 missed +  10 FA =  42 | cand  20 +   5 =  25 | diff -0.170 +- 0.062/seed
+   crew 5: seeds   60 | base  21 missed +   7 FA =  28 | cand  20 +   8 =  28 | diff +0.000 +- 0.101/seed
+   re-weighted per 2000 seeds: base 46.2 -> cand 40.6 | diff -5.6 +- 3.3 (z -1.73)
+   coverage 0.9995 -> 0.9997 | not landed 1 | cand verdicts {'valid': 2190, 'no_object': 11, 'repeat': 28, 'not_threat': 2, 'wrong_class': 3} | base verdicts {'valid': 2171, 'repeat': 30, 'no_object': 16, 'not_threat': 2, 'wrong_class': 3}
+
+$ python3 dbg/an1209d/day_funnel.py c40/tmp_ce1_base --crew
+day theft seeds 1000 {1: 300, 2: 340, 3: 200, 4: 100, 5: 60}
+total per 2000: 46.2  (missed 30.6, FA 15.7)
+per 2000 by crew: {1: 9.0, 2: 15.2, 3: 9.9, 4: 8.4, 5: 3.7}
+   52  13.2  MISS held as a reported man   1:1.2 2:4.1 3:3.1 4:3.0 5:1.7
+   30   8.7  FA repeat   1:1.8 2:2.1 3:2.9 4:1.4 5:0.5
+   18   5.2  MISS never close-up'd   1:1.2 2:1.6 3:0.5 4:1.4 5:0.4
+   16   4.9  FA no_object   1:1.2 2:1.6 3:1.3 4:0.4 5:0.4
+    7   2.7  MISS sure only while outside the fence   1:1.2 2:0.8 3:0.5 4:0.2 5:0.0
+    8   2.1  MISS other   1:0.0 2:0.8 3:0.5 4:0.6 5:0.1
+    5   1.9  MISS half hidden veto   1:0.0 2:1.6 3:0.3 4:0.0 5:0.0
+    8   1.7  MISS unsure, never settled   1:0.0 2:0.4 3:0.3 4:0.6 5:0.4
+    3   1.6  MISS put off (fence / far) and not taken up   1:1.2 2:0.4 3:0.0 4:0.0 5:0.0
+    5   1.1  MISS close-up never sure (p < 0.6)   1:0.0 2:0.4 3:0.0 4:0.6 5:0.1
+    3   1.1  FA wrong_class   1:0.6 2:0.0 3:0.3 4:0.2 5:0.0
+    2   1.0  FA not_threat   1:0.6 2:0.4 3:0.0 4:0.0 5:0.0
+    2   0.8  MISS never close-up'd, inside <= 20 s   1:0.0 2:0.8 3:0.0 4:0.0 5:0.0
+    1   0.3  MISS reported, judged bad (his own report failed)   1:0.0 2:0.0 3:0.3 4:0.0 5:0.0
+
+$ python3 dbg/an1209d/day_funnel.py c40/tmp_ce1_cand --crew
+day theft seeds 1000 {1: 300, 2: 340, 3: 200, 4: 100, 5: 60}
+total per 2000: 40.6  (missed 25.8, FA 14.9)
+per 2000 by crew: {1: 10.8, 2: 12.8, 3: 8.3, 4: 5.0, 5: 3.7}
+   37   8.8  MISS held as a reported man   1:1.8 2:1.2 3:2.3 4:1.6 5:1.9
+   28   8.1  FA repeat   1:1.8 2:2.5 3:2.1 4:0.8 5:0.9
+   17   4.8  MISS never close-up'd   1:1.2 2:1.2 3:0.8 4:1.2 5:0.4
+   11   4.5  FA no_object   1:2.4 2:1.2 3:0.5 4:0.2 5:0.1
+    8   3.2  MISS sure only while outside the fence   1:1.2 2:1.2 3:0.5 4:0.2 5:0.0
+    5   1.8  MISS half hidden veto   1:0.0 2:1.2 3:0.5 4:0.0 5:0.0
+    3   1.6  MISS put off (fence / far) and not taken up   1:1.2 2:0.4 3:0.0 4:0.0 5:0.0
+    6   1.5  MISS other   1:0.0 2:0.4 3:0.5 4:0.4 5:0.1
+    3   1.3  FA wrong_class   1:0.6 2:0.4 3:0.3 4:0.0 5:0.0
+    5   1.3  MISS unsure, never settled   1:0.0 2:0.4 3:0.5 4:0.2 5:0.1
+    2   1.0  FA not_threat   1:0.6 2:0.4 3:0.0 4:0.0 5:0.0
+    4   0.9  MISS close-up never sure (p < 0.6)   1:0.0 2:0.4 3:0.0 4:0.4 5:0.1
+    2   0.8  MISS box gate wait, never settled   1:0.0 2:0.8 3:0.0 4:0.0 5:0.0
+    2   0.8  MISS never close-up'd, inside <= 20 s   1:0.0 2:0.8 3:0.0 4:0.0 5:0.0
+    1   0.3  MISS reported, judged bad (his own report failed)   1:0.0 2:0.0 3:0.3 4:0.0 5:0.0
+
+== side conditions
+theft flights not landed: cand 1 base 2
+cand act p99 per flight: median 173 ms, worst 324 ms | act max: median 495, worst 10895 (machine fully loaded)
+score mean: base 0.9645 cand 0.9684
+empties 100: false alarms 1 in 1 flights | not landed 0 | coverage 1.0000 | night flights among them 0
+night seeds identical to v246: 20 of 20 []
+c40/ce1_v271 Tracebacks in log: 0
+c40/cee_v271 Tracebacks in log: 0
+c40/cen_v271 Tracebacks in log: 0
