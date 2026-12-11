@@ -1,0 +1,1 @@
+{"route":"rings","insets":[7,19,7],"dir":-1,"tilt":-45,"takeoff_s":0,"speed":5,"height":17,"weave":0,"lens":"thermal"}

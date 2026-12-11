@@ -1,0 +1,1 @@
+{"takeoff_s": 0, "speed": 5, "height": 17, "route": "seq", "parts": [{"kind": "ring", "inset": 19.5, "dir": 1}, {"kind": "ring", "inset": 19.5, "dir": 1}], "feeds": "W", "lens": "wide", "tilt": -30, "weave": 0}

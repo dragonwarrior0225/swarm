@@ -1,0 +1,1 @@
+{"seed": "80929089773087847551565121927354777886", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 1.0, "verdicts": [], "truth_reports": [], "end": "landed", "landed": true, "coverage": 1.0, "max_h": 20.52, "act_ms_p99": 137.4, "act_ms_max": 497.7, "stages": {}, "mode": "legacy", "hear": {}, "timeline": []}

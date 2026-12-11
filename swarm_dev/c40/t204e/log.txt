@@ -1,0 +1,61 @@
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "3454850562152791904559854593105128419", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9891, "verdicts": [], "end": "landed", "coverage": 0.9879, "max_h": 20.52, "act_ms_p99": 201.0, "act_ms_max": 293.2, "mode": "night"}
+{"seed": "250846129832599208184193870982865083398", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9893, "verdicts": [], "end": "landed", "coverage": 0.9882, "max_h": 20.53, "act_ms_p99": 202.7, "act_ms_max": 273.8, "mode": "night"}
+{"seed": "295308181741561241676981665598882887588", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9874, "verdicts": [], "end": "landed", "coverage": 0.986, "max_h": 20.51, "act_ms_p99": 190.9, "act_ms_max": 270.9, "mode": "night"}
+{"seed": "95673984393115150741006251805074723439", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9919, "verdicts": [], "end": "landed", "coverage": 0.991, "max_h": 20.54, "act_ms_p99": 198.1, "act_ms_max": 300.9, "mode": "night"}
+{"seed": "259551394859148086550350499870165915496", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9933, "verdicts": [], "end": "landed", "coverage": 0.9925, "max_h": 20.52, "act_ms_p99": 189.8, "act_ms_max": 274.9, "mode": "night"}
+{"seed": "246103416138614847152653822769881043212", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9938, "verdicts": [], "end": "landed", "coverage": 0.9931, "max_h": 20.47, "act_ms_p99": 198.8, "act_ms_max": 301.1, "mode": "night"}
+{"seed": "123036327762438426909249185471748026081", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9966, "verdicts": [], "end": "landed", "coverage": 0.9963, "max_h": 20.48, "act_ms_p99": 202.4, "act_ms_max": 538.9, "mode": "night"}
+{"seed": "5896664643799438831600999918837984618", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9888, "verdicts": [], "end": "landed", "coverage": 0.9875, "max_h": 20.52, "act_ms_p99": 203.9, "act_ms_max": 288.0, "mode": "night"}
+{"seed": "27092945236085034045368224517931023216", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9955, "verdicts": [], "end": "landed", "coverage": 0.995, "max_h": 20.49, "act_ms_p99": 188.5, "act_ms_max": 300.5, "mode": "night"}
+{"seed": "202481609259330476801789191503518538884", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9961, "verdicts": [], "end": "landed", "coverage": 0.9956, "max_h": 20.51, "act_ms_p99": 189.7, "act_ms_max": 325.7, "mode": "night"}
+{"seed": "236929549496343449018982029257939232636", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9961, "verdicts": [], "end": "landed", "coverage": 0.9956, "max_h": 20.55, "act_ms_p99": 203.3, "act_ms_max": 308.6, "mode": "night"}
+{"seed": "143426725081960249191477616147542353892", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9837, "verdicts": [], "end": "landed", "coverage": 0.9819, "max_h": 20.53, "act_ms_p99": 198.4, "act_ms_max": 290.9, "mode": "night"}
+{"seed": "67387024480179920843947322292772025129", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9905, "verdicts": [], "end": "landed", "coverage": 0.9894, "max_h": 20.54, "act_ms_p99": 194.6, "act_ms_max": 323.0, "mode": "night"}
+{"seed": "184378052883364975217592143330155505166", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.979, "verdicts": [], "end": "landed", "coverage": 0.9766, "max_h": 20.52, "act_ms_p99": 199.8, "act_ms_max": 309.4, "mode": "night"}
+{"seed": "290844615306648984261291829533264485381", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9818, "verdicts": [], "end": "landed", "coverage": 0.9798, "max_h": 20.52, "act_ms_p99": 199.7, "act_ms_max": 306.9, "mode": "night"}
+{"seed": "121549505676500618568693036979089115594", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9936, "verdicts": [], "end": "landed", "coverage": 0.9928, "max_h": 20.48, "act_ms_p99": 202.6, "act_ms_max": 310.7, "mode": "night"}
+{"seed": "278974772206165344055835952617002020392", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9448, "verdicts": [], "end": "landed", "coverage": 0.9387, "max_h": 20.52, "act_ms_p99": 194.5, "act_ms_max": 275.7, "mode": "night"}
+{"seed": "23112711644427591048230232495418445738", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9854, "verdicts": [], "end": "landed", "coverage": 0.9838, "max_h": 20.5, "act_ms_p99": 193.6, "act_ms_max": 262.2, "mode": "night"}
+{"seed": "239620258167155530806788966549321679614", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9924, "verdicts": [], "end": "landed", "coverage": 0.9916, "max_h": 20.52, "act_ms_p99": 197.0, "act_ms_max": 282.7, "mode": "night"}
+{"seed": "265906583882861234544270826538920487054", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9899, "verdicts": [], "end": "landed", "coverage": 0.9888, "max_h": 20.51, "act_ms_p99": 196.1, "act_ms_max": 328.1, "mode": "night"}
+{"seed": "164475530595603368613423945220426233780", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9809, "verdicts": [], "end": "landed", "coverage": 0.9788, "max_h": 20.52, "act_ms_p99": 186.4, "act_ms_max": 288.0, "mode": "night"}
+{"seed": "227845169666180666050447785891580472357", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9865, "verdicts": [], "end": "landed", "coverage": 0.985, "max_h": 20.53, "act_ms_p99": 193.3, "act_ms_max": 289.9, "mode": "night"}
+{"seed": "182757439671927269849926784502888058161", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.8871, "verdicts": [], "end": "landed", "coverage": 0.8746, "max_h": 20.52, "act_ms_p99": 195.3, "act_ms_max": 296.4, "mode": "night"}
+{"seed": "265119514818637947603970932206327808107", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9801, "verdicts": [], "end": "landed", "coverage": 0.9778, "max_h": 20.52, "act_ms_p99": 198.1, "act_ms_max": 353.4, "mode": "night"}
+{"seed": "993084577973315624061777381293619917", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9851, "verdicts": [], "end": "landed", "coverage": 0.9835, "max_h": 20.53, "act_ms_p99": 193.4, "act_ms_max": 300.9, "mode": "night"}
+{"seed": "160638270112216805987188543501372404710", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.995, "verdicts": [], "end": "landed", "coverage": 0.9944, "max_h": 20.52, "act_ms_p99": 191.2, "act_ms_max": 311.0, "mode": "night"}
+{"seed": "305385652692379018990252973704852307409", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9935, "verdicts": [], "end": "landed", "coverage": 0.9928, "max_h": 20.53, "act_ms_p99": 199.4, "act_ms_max": 335.4, "mode": "night"}
+{"seed": "262324582196204613741675546892538637898", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9823, "verdicts": [], "end": "landed", "coverage": 0.9803, "max_h": 20.5, "act_ms_p99": 198.4, "act_ms_max": 270.9, "mode": "night"}
+{"seed": "37441714913816048556432186265927267320", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9879, "verdicts": [], "end": "landed", "coverage": 0.9866, "max_h": 20.53, "act_ms_p99": 193.8, "act_ms_max": 276.6, "mode": "night"}
+{"seed": "238729154287948110058026414551588255126", "night": true, "threats": 0, "valid": 0, "fa": 0, "missed": 0, "score": 0.9961, "verdicts": [], "end": "landed", "coverage": 0.9956, "max_h": 20.46, "act_ms_p99": 198.0, "act_ms_max": 294.8, "mode": "night"}
+done

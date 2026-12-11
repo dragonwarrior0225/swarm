@@ -1,0 +1,361 @@
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "135854676065692437837884867158594101828", "night": true, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 362.1, "t_fly": 11.8, "t_home": 339.4, "route_m": 543.4, "coverage": 0.9894, "cpu_s": 96.2, "wall_s": 102.3}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "281635902678093510944630162004954667484", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 366.1, "t_fly": 11.8, "t_home": 344.5, "route_m": 536.9, "coverage": 0.995, "cpu_s": 98.7, "wall_s": 105.1}
+{"seed": "136961571106238855312682637935565180099", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.7, "t_fly": 11.8, "t_home": 338.9, "route_m": 543.1, "coverage": 0.9947, "cpu_s": 98.8, "wall_s": 106.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "215986841345382255287302957413272703290", "night": true, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 367.2, "t_fly": 11.8, "t_home": 341.4, "route_m": 545.4, "coverage": 0.986, "cpu_s": 99.4, "wall_s": 106.9}
+{"seed": "165014863490994529801913579317483509371", "night": true, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 357.3, "t_fly": 11.8, "t_home": 340.4, "route_m": 533.4, "coverage": 0.9913, "cpu_s": 91.8, "wall_s": 107.8}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "234540244887170957508134395870169260860", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 367.0, "t_fly": 11.8, "t_home": 340.3, "route_m": 545.1, "coverage": 0.9819, "cpu_s": 102.0, "wall_s": 110.6}
+{"seed": "309203447389695959696840933578421662188", "night": true, "wind": "none", "threats": 2, "end": "landed", "landed": true, "t_end": 366.1, "t_fly": 11.8, "t_home": 339.6, "route_m": 545.6, "coverage": 0.9941, "cpu_s": 104.0, "wall_s": 111.0}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "222498139562955765250385777511176701554", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 358.6, "t_fly": 11.8, "t_home": 336.4, "route_m": 539.5, "coverage": 0.9928, "cpu_s": 106.7, "wall_s": 113.4}
+{"seed": "103410354230687143444784674186404593001", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 365.4, "t_fly": 11.8, "t_home": 339.3, "route_m": 544.8, "coverage": 0.9922, "cpu_s": 102.2, "wall_s": 113.4}
+{"seed": "48608876794138681037034208809422602898", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 360.4, "t_fly": 11.8, "t_home": 342.8, "route_m": 530.8, "coverage": 0.9888, "cpu_s": 99.4, "wall_s": 113.4}
+{"seed": "321516969026120506144815072051669907881", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.2, "t_fly": 11.8, "t_home": 343.0, "route_m": 531.5, "coverage": 0.9857, "cpu_s": 99.9, "wall_s": 115.1}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "147258562975059124155920853308903798209", "night": true, "wind": "none", "threats": 2, "end": "landed", "landed": true, "t_end": 364.3, "t_fly": 11.8, "t_home": 345.9, "route_m": 532.9, "coverage": 0.9919, "cpu_s": 110.4, "wall_s": 115.5}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "175689297426532473221062055787539845917", "night": true, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 364.4, "t_fly": 11.8, "t_home": 345.8, "route_m": 532.8, "coverage": 0.9938, "cpu_s": 102.3, "wall_s": 115.6}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "297196796130987063047062341339146431370", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 361.0, "t_fly": 11.8, "t_home": 343.2, "route_m": 530.6, "coverage": 0.9866, "cpu_s": 113.3, "wall_s": 120.1}
+{"seed": "303123532610294228159479169884715694856", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 368.3, "t_fly": 11.8, "t_home": 342.9, "route_m": 545.7, "coverage": 0.9944, "cpu_s": 105.5, "wall_s": 121.0}
+{"seed": "152393410823626167246216482313442964438", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 363.1, "t_fly": 11.8, "t_home": 338.6, "route_m": 544.8, "coverage": 0.9931, "cpu_s": 105.3, "wall_s": 121.3}
+{"seed": "221033763326754163669842495409175858503", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.8, "t_fly": 11.8, "t_home": 343.2, "route_m": 532.3, "coverage": 0.9906, "cpu_s": 114.0, "wall_s": 121.1}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "1116177260563689780490645636859433646", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.5, "t_fly": 11.8, "t_home": 337.9, "route_m": 544.7, "coverage": 0.9935, "cpu_s": 115.0, "wall_s": 124.0}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "243535597278960584443714459993288599692", "night": false, "wind": "strong", "threats": 3, "end": "landed", "landed": true, "t_end": 360.8, "t_fly": 11.8, "t_home": 339.1, "route_m": 542.2, "coverage": 0.9981, "cpu_s": 117.6, "wall_s": 126.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "161637367800556050516985252353624691556", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 359.7, "t_fly": 11.8, "t_home": 341.8, "route_m": 532.3, "coverage": 0.9956, "cpu_s": 116.8, "wall_s": 131.6}
+{"seed": "236815862524846803979871935724054454310", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 364.2, "t_fly": 11.8, "t_home": 338.7, "route_m": 545.7, "coverage": 0.9941, "cpu_s": 121.0, "wall_s": 131.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "134220719358340782339964611499394518631", "night": false, "wind": "strong", "threats": 3, "end": "landed", "landed": true, "t_end": 360.8, "t_fly": 11.8, "t_home": 342.9, "route_m": 530.3, "coverage": 0.9919, "cpu_s": 123.7, "wall_s": 133.8}
+{"seed": "35208818038511695547754680832380234031", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 358.9, "t_fly": 11.8, "t_home": 341.5, "route_m": 533.5, "coverage": 0.9935, "cpu_s": 117.3, "wall_s": 133.8}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "212550610479992571258280533601692781621", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 366.5, "t_fly": 11.8, "t_home": 340.1, "route_m": 545.6, "coverage": 0.9838, "cpu_s": 138.2, "wall_s": 143.0}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "25614840181572151533986489017431624673", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 369.2, "t_fly": 11.8, "t_home": 341.1, "route_m": 545.9, "coverage": 0.9854, "cpu_s": 116.4, "wall_s": 144.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "161662282427848989169725514494729924142", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 362.7, "t_fly": 11.8, "t_home": 344.8, "route_m": 533.6, "coverage": 0.9931, "cpu_s": 132.9, "wall_s": 152.3}
+{"seed": "32396910024028260025890927885221011039", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 367.7, "t_fly": 11.8, "t_home": 347.4, "route_m": 534.0, "coverage": 0.9947, "cpu_s": 117.0, "wall_s": 152.6}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "75116036503556121756823806406906609473", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 367.4, "t_fly": 11.8, "t_home": 341.7, "route_m": 545.7, "coverage": 0.9822, "cpu_s": 120.1, "wall_s": 154.7}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "181020339816744066057058878460360705624", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 367.4, "t_fly": 11.8, "t_home": 341.2, "route_m": 544.3, "coverage": 0.9869, "cpu_s": 145.9, "wall_s": 162.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "69307802351373549178906234297686787773", "night": false, "wind": "none", "threats": 4, "end": "landed", "landed": true, "t_end": 364.9, "t_fly": 11.8, "t_home": 338.6, "route_m": 545.1, "coverage": 0.9875, "cpu_s": 155.3, "wall_s": 193.5}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "126668005007589445064219966581773208924", "night": false, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 359.5, "t_fly": 11.8, "t_home": 337.2, "route_m": 541.5, "coverage": 0.9966, "cpu_s": 96.3, "wall_s": 108.2}
+{"seed": "173670095173432254128517798487716745085", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 363.5, "t_fly": 11.8, "t_home": 345.4, "route_m": 532.1, "coverage": 0.9919, "cpu_s": 106.2, "wall_s": 116.8}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "171173517361041426369237297803357659917", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 357.5, "t_fly": 11.8, "t_home": 334.8, "route_m": 542.9, "coverage": 0.9869, "cpu_s": 99.1, "wall_s": 103.7}
+{"seed": "331207019521597114307286347369776056746", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 362.7, "t_fly": 11.8, "t_home": 343.2, "route_m": 531.5, "coverage": 0.9894, "cpu_s": 105.1, "wall_s": 115.0}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "91626851131222573810189155229225960586", "night": true, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 360.5, "t_fly": 11.8, "t_home": 342.4, "route_m": 532.5, "coverage": 0.99, "cpu_s": 106.9, "wall_s": 121.6}
+{"seed": "281617922069534142563579501403562526385", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 358.9, "t_fly": 11.8, "t_home": 335.0, "route_m": 544.2, "coverage": 0.9869, "cpu_s": 103.0, "wall_s": 113.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "314703293344253589342154197429078147809", "night": true, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 366.0, "t_fly": 11.8, "t_home": 339.2, "route_m": 545.3, "coverage": 0.9885, "cpu_s": 102.1, "wall_s": 109.8}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "259204203413781572532999649864457566498", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 360.8, "t_fly": 11.8, "t_home": 338.5, "route_m": 543.0, "coverage": 0.9922, "cpu_s": 121.3, "wall_s": 134.2}
+{"seed": "291645315340910729508739523299539837166", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 360.5, "t_fly": 11.8, "t_home": 342.3, "route_m": 532.4, "coverage": 0.9947, "cpu_s": 119.6, "wall_s": 132.9}
+{"seed": "3492932284550524966782397251502984169", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 368.0, "t_fly": 11.8, "t_home": 341.9, "route_m": 542.4, "coverage": 0.9916, "cpu_s": 111.5, "wall_s": 126.9}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "286563136229195219238436933281312170021", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 361.1, "t_fly": 11.8, "t_home": 344.3, "route_m": 530.7, "coverage": 0.9894, "cpu_s": 122.7, "wall_s": 136.3}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "313887108823762818023968353783232883060", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.3, "t_fly": 11.8, "t_home": 344.3, "route_m": 538.3, "coverage": 0.9922, "cpu_s": 127.4, "wall_s": 140.4}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "128959482192258325070790816335434305174", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 362.8, "t_fly": 11.8, "t_home": 343.5, "route_m": 534.8, "coverage": 0.9916, "cpu_s": 110.8, "wall_s": 125.3}
+{"seed": "224248750384771143187847870156251258774", "night": false, "wind": "none", "threats": 3, "end": "landed", "landed": true, "t_end": 362.2, "t_fly": 11.8, "t_home": 340.3, "route_m": 543.4, "coverage": 0.9928, "cpu_s": 121.9, "wall_s": 131.4}
+{"seed": "154826920590709482085129769818401816372", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 359.5, "t_fly": 11.8, "t_home": 336.8, "route_m": 542.7, "coverage": 0.9906, "cpu_s": 128.7, "wall_s": 145.6}
+{"seed": "289799927463033096963984705420513405574", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 365.0, "t_fly": 11.8, "t_home": 339.1, "route_m": 545.6, "coverage": 0.9916, "cpu_s": 108.9, "wall_s": 121.4}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "37700522347178433928251475195179324794", "night": false, "wind": "strong", "threats": 3, "end": "landed", "landed": true, "t_end": 358.5, "t_fly": 11.8, "t_home": 341.1, "route_m": 532.7, "coverage": 0.9944, "cpu_s": 127.1, "wall_s": 139.0}
+{"seed": "231391123864535341782397919720082618560", "night": true, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 365.9, "t_fly": 11.8, "t_home": 340.2, "route_m": 544.5, "coverage": 0.9953, "cpu_s": 120.1, "wall_s": 133.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "216696330386749874999183178875539264300", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 362.5, "t_fly": 11.8, "t_home": 343.9, "route_m": 532.3, "coverage": 0.9931, "cpu_s": 111.8, "wall_s": 126.5}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "174515761885487488894344735709006677473", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 358.7, "t_fly": 11.8, "t_home": 341.3, "route_m": 531.4, "coverage": 0.9928, "cpu_s": 105.4, "wall_s": 121.0}
+{"seed": "210075527728548690420834321278299826233", "night": true, "wind": "light", "threats": 4, "end": "landed", "landed": true, "t_end": 367.3, "t_fly": 11.8, "t_home": 341.5, "route_m": 543.1, "coverage": 0.9807, "cpu_s": 134.9, "wall_s": 151.7}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "4544391649029256868930039100536628465", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 358.9, "t_fly": 11.8, "t_home": 336.0, "route_m": 542.3, "coverage": 0.9885, "cpu_s": 112.1, "wall_s": 119.2}
+{"seed": "187712882911544516564514118126828778362", "night": false, "wind": "strong", "threats": 3, "end": "landed", "landed": true, "t_end": 365.3, "t_fly": 11.9, "t_home": 339.5, "route_m": 544.7, "coverage": 0.9919, "cpu_s": 116.2, "wall_s": 135.2}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "14782112705737717489117068850074999056", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 367.3, "t_fly": 11.8, "t_home": 340.9, "route_m": 545.0, "coverage": 0.9841, "cpu_s": 107.1, "wall_s": 118.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "265863280380638178159869398201777833019", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 363.5, "t_fly": 11.8, "t_home": 343.1, "route_m": 537.5, "coverage": 0.9894, "cpu_s": 122.7, "wall_s": 134.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "211551114489449267695886092528799082880", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 367.6, "t_fly": 11.8, "t_home": 341.8, "route_m": 545.8, "coverage": 0.9935, "cpu_s": 128.4, "wall_s": 148.0}
+{"seed": "204912180913751033801126823802641099789", "night": false, "wind": "light", "threats": 4, "end": "landed", "landed": true, "t_end": 367.9, "t_fly": 11.8, "t_home": 342.0, "route_m": 545.8, "coverage": 0.9922, "cpu_s": 147.7, "wall_s": 169.0}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "113605761832811890096153018352978563208", "night": true, "wind": "light", "threats": 4, "end": "landed", "landed": true, "t_end": 366.9, "t_fly": 11.8, "t_home": 341.5, "route_m": 544.5, "coverage": 0.9804, "cpu_s": 165.4, "wall_s": 186.8}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "249094413299131597844561596805483692935", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 360.7, "t_fly": 11.8, "t_home": 342.3, "route_m": 535.2, "coverage": 0.9916, "cpu_s": 103.8, "wall_s": 110.0}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "289335358395816434502097595192366013388", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 367.2, "t_fly": 11.8, "t_home": 341.6, "route_m": 545.8, "coverage": 0.9894, "cpu_s": 97.8, "wall_s": 107.3}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "316319927482030291151464687909441530274", "night": true, "wind": "light", "threats": 4, "end": "landed", "landed": true, "t_end": 362.1, "t_fly": 11.8, "t_home": 343.5, "route_m": 532.0, "coverage": 0.9869, "cpu_s": 163.1, "wall_s": 194.8}
+{"seed": "298774377560883910230430939883460638174", "night": true, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 365.4, "t_fly": 11.8, "t_home": 339.7, "route_m": 544.3, "coverage": 0.9929, "cpu_s": 108.0, "wall_s": 116.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "104771974049460397692492124157682923099", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 366.9, "t_fly": 11.8, "t_home": 345.0, "route_m": 539.2, "coverage": 0.9963, "cpu_s": 130.4, "wall_s": 166.7}
+{"seed": "285580921546294902347043830662493072073", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.6, "t_fly": 11.8, "t_home": 340.1, "route_m": 544.9, "coverage": 0.9857, "cpu_s": 119.0, "wall_s": 136.8}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "42293671786303436381401269902116480244", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 367.2, "t_fly": 11.8, "t_home": 340.9, "route_m": 544.5, "coverage": 0.985, "cpu_s": 128.2, "wall_s": 139.1}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "330099829007558977014590990113219077275", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 365.9, "t_fly": 11.8, "t_home": 345.5, "route_m": 536.9, "coverage": 0.9956, "cpu_s": 102.9, "wall_s": 114.3}
+{"seed": "290265962029289761540104233907647689561", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 364.2, "t_fly": 11.8, "t_home": 341.0, "route_m": 542.3, "coverage": 0.9944, "cpu_s": 99.1, "wall_s": 107.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "145022245509604986019168454640704034961", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 368.1, "t_fly": 11.8, "t_home": 342.5, "route_m": 543.5, "coverage": 0.991, "cpu_s": 105.6, "wall_s": 116.1}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "253429451449443383270263466116995293999", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 362.5, "t_fly": 11.8, "t_home": 344.9, "route_m": 532.1, "coverage": 0.9897, "cpu_s": 100.4, "wall_s": 108.1}
+{"seed": "123326450268666447797582614006115269323", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 362.2, "t_fly": 11.8, "t_home": 344.1, "route_m": 535.2, "coverage": 0.9966, "cpu_s": 117.9, "wall_s": 147.7}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "329855117548932897463018268540662315218", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.2, "t_fly": 11.8, "t_home": 343.1, "route_m": 542.1, "coverage": 0.9891, "cpu_s": 111.8, "wall_s": 120.5}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "157039127172908224255506702634268698030", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 366.5, "t_fly": 11.8, "t_home": 344.7, "route_m": 537.0, "coverage": 0.9963, "cpu_s": 124.6, "wall_s": 135.4}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "192944637929721159230836980222219085386", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 365.4, "t_fly": 11.8, "t_home": 345.9, "route_m": 533.6, "coverage": 0.9863, "cpu_s": 121.1, "wall_s": 144.5}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "308366429543017412296855515552761347829", "night": true, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 361.2, "t_fly": 11.8, "t_home": 343.2, "route_m": 530.8, "coverage": 0.9885, "cpu_s": 123.7, "wall_s": 143.3}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "217175688476424816390519302855706258829", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 361.0, "t_fly": 11.8, "t_home": 335.5, "route_m": 544.7, "coverage": 0.9844, "cpu_s": 117.5, "wall_s": 127.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "112711595576784894493434541307128172033", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.4, "t_fly": 11.8, "t_home": 340.0, "route_m": 545.6, "coverage": 0.9844, "cpu_s": 120.7, "wall_s": 144.3}
+{"seed": "306044759925871152227120199324463158490", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 358.8, "t_fly": 11.8, "t_home": 335.8, "route_m": 542.2, "coverage": 0.9891, "cpu_s": 126.7, "wall_s": 149.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "73654732002306807627665297562445036722", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 366.9, "t_fly": 11.8, "t_home": 340.7, "route_m": 544.1, "coverage": 0.9851, "cpu_s": 103.2, "wall_s": 127.1}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "64950817671199902606498473497701087161", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.6, "t_fly": 11.8, "t_home": 344.2, "route_m": 531.9, "coverage": 0.9947, "cpu_s": 129.3, "wall_s": 171.3}
+{"seed": "40412588184881838549917194157564074030", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 369.0, "t_fly": 11.8, "t_home": 342.3, "route_m": 545.8, "coverage": 0.9919, "cpu_s": 130.9, "wall_s": 159.8}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "315247073811834920978533056849172981323", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 360.4, "t_fly": 11.8, "t_home": 342.2, "route_m": 532.3, "coverage": 0.995, "cpu_s": 129.4, "wall_s": 172.0}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "134034130242814911874673161262647254197", "night": false, "wind": "strong", "threats": 3, "end": "landed", "landed": true, "t_end": 364.2, "t_fly": 11.8, "t_home": 338.5, "route_m": 545.1, "coverage": 0.9931, "cpu_s": 166.0, "wall_s": 204.8}
+{"seed": "153472010210876802420768351425771191569", "night": true, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 360.7, "t_fly": 11.8, "t_home": 342.3, "route_m": 534.5, "coverage": 0.9894, "cpu_s": 98.6, "wall_s": 119.7}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "199514394585182664116909874611511161787", "night": false, "wind": "none", "threats": 2, "end": "landed", "landed": true, "t_end": 358.8, "t_fly": 11.8, "t_home": 341.1, "route_m": 533.5, "coverage": 0.9931, "cpu_s": 130.4, "wall_s": 172.0}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "308829905364273788088838421026954472626", "night": false, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 368.9, "t_fly": 11.8, "t_home": 341.8, "route_m": 541.8, "coverage": 0.9897, "cpu_s": 134.5, "wall_s": 167.1}
+{"seed": "19412706492369889730455110542055827078", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 358.8, "t_fly": 11.8, "t_home": 341.3, "route_m": 531.6, "coverage": 0.9935, "cpu_s": 137.3, "wall_s": 180.9}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "160487946811245714046195999278711440061", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 358.6, "t_fly": 11.8, "t_home": 341.1, "route_m": 533.6, "coverage": 0.9888, "cpu_s": 112.4, "wall_s": 146.9}
+{"seed": "168428386878959929510580949010212235490", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 363.1, "t_fly": 11.8, "t_home": 340.8, "route_m": 543.5, "coverage": 0.9931, "cpu_s": 136.7, "wall_s": 153.8}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "55310822939675786467004676985543896240", "night": false, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 366.2, "t_fly": 11.8, "t_home": 340.4, "route_m": 546.0, "coverage": 0.9835, "cpu_s": 106.5, "wall_s": 125.0}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "163648870744769629197584405393235490908", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 362.0, "t_fly": 11.8, "t_home": 337.1, "route_m": 541.9, "coverage": 0.9935, "cpu_s": 108.9, "wall_s": 134.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "158992406992525438832593117216324613121", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 359.6, "t_fly": 11.8, "t_home": 338.0, "route_m": 543.0, "coverage": 0.9932, "cpu_s": 115.4, "wall_s": 136.5}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "261577171749157304852251915074425605225", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 364.2, "t_fly": 11.8, "t_home": 340.8, "route_m": 541.2, "coverage": 0.9947, "cpu_s": 108.0, "wall_s": 129.1}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "235674785570742087276648917280702227769", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.8, "t_fly": 11.8, "t_home": 343.9, "route_m": 533.0, "coverage": 0.9904, "cpu_s": 104.8, "wall_s": 129.7}
+{"seed": "299383582184610687443294080888589621890", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.8, "t_fly": 11.8, "t_home": 338.5, "route_m": 543.4, "coverage": 0.9947, "cpu_s": 129.8, "wall_s": 159.5}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "28290471436089879490556584863169578374", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 366.2, "t_fly": 11.8, "t_home": 342.4, "route_m": 540.4, "coverage": 0.9891, "cpu_s": 106.1, "wall_s": 124.4}
+{"seed": "125318807748047231266585919365903883187", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.7, "t_fly": 11.8, "t_home": 340.4, "route_m": 545.0, "coverage": 0.9838, "cpu_s": 115.8, "wall_s": 137.8}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "228972058485414249720835977005716877276", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 361.6, "t_fly": 11.8, "t_home": 337.4, "route_m": 541.9, "coverage": 0.9844, "cpu_s": 110.4, "wall_s": 125.3}
+{"seed": "332289088618469231850629673251101965080", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 360.4, "t_fly": 11.8, "t_home": 336.3, "route_m": 543.6, "coverage": 0.9866, "cpu_s": 115.4, "wall_s": 140.0}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "19251900345325291060745919325852638194", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.2, "t_fly": 11.8, "t_home": 342.6, "route_m": 529.6, "coverage": 0.9956, "cpu_s": 115.5, "wall_s": 139.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "1976303563902893319685103951893579699", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 363.6, "t_fly": 11.8, "t_home": 342.3, "route_m": 543.7, "coverage": 0.9969, "cpu_s": 108.9, "wall_s": 126.1}
+{"seed": "234105432741888883751735113736041558804", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.1, "t_fly": 11.8, "t_home": 343.4, "route_m": 532.4, "coverage": 0.9888, "cpu_s": 111.0, "wall_s": 132.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "108357514854478363786040343315105242642", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.1, "t_fly": 11.8, "t_home": 340.1, "route_m": 542.8, "coverage": 0.9919, "cpu_s": 119.0, "wall_s": 142.5}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "202329956827922128958402050855664786320", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.3, "t_fly": 11.8, "t_home": 338.2, "route_m": 542.8, "coverage": 0.9941, "cpu_s": 105.9, "wall_s": 121.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "322184728603789877444311118835120148491", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 364.6, "t_fly": 11.8, "t_home": 338.9, "route_m": 545.4, "coverage": 0.991, "cpu_s": 103.2, "wall_s": 115.0}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "269667198995374043944040618163302504052", "night": false, "wind": "light", "threats": 5, "end": "landed", "landed": true, "t_end": 359.0, "t_fly": 11.8, "t_home": 336.4, "route_m": 542.9, "coverage": 0.9935, "cpu_s": 156.5, "wall_s": 180.9}
+{"seed": "314804132824128915560462912645783822261", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 365.0, "t_fly": 11.8, "t_home": 339.2, "route_m": 545.7, "coverage": 0.9941, "cpu_s": 107.4, "wall_s": 125.4}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "146536961230624008547518225620211406912", "night": false, "wind": "none", "threats": 2, "end": "landed", "landed": true, "t_end": 358.5, "t_fly": 11.8, "t_home": 341.3, "route_m": 531.5, "coverage": 0.9928, "cpu_s": 115.8, "wall_s": 140.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "80074136299255448146145315090987530477", "night": false, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 367.3, "t_fly": 11.8, "t_home": 341.7, "route_m": 545.9, "coverage": 0.9944, "cpu_s": 116.7, "wall_s": 137.1}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "332978465841694571560470884620482592166", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.3, "t_fly": 11.8, "t_home": 344.4, "route_m": 539.3, "coverage": 0.9953, "cpu_s": 115.0, "wall_s": 134.7}
+{"seed": "297566773210229060637193193548085538057", "night": false, "wind": "light", "threats": 4, "end": "landed", "landed": true, "t_end": 365.6, "t_fly": 11.8, "t_home": 343.2, "route_m": 537.5, "coverage": 0.9956, "cpu_s": 146.1, "wall_s": 179.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "30682266767206247563352130492133960880", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 359.2, "t_fly": 11.8, "t_home": 341.6, "route_m": 532.3, "coverage": 0.9956, "cpu_s": 123.9, "wall_s": 149.1}
+{"seed": "234282427958143650260980757265611586112", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 361.7, "t_fly": 11.8, "t_home": 344.8, "route_m": 530.4, "coverage": 0.9947, "cpu_s": 116.6, "wall_s": 139.1}
+{"seed": "266268319103677984522951382856879509378", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 360.6, "t_fly": 11.8, "t_home": 342.5, "route_m": 530.9, "coverage": 0.9913, "cpu_s": 116.8, "wall_s": 137.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "270765265418767847135508147964321650567", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.0, "t_fly": 11.8, "t_home": 337.7, "route_m": 543.0, "coverage": 0.996, "cpu_s": 121.2, "wall_s": 141.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "132393990898613747951086245558549770799", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 364.9, "t_fly": 11.8, "t_home": 339.1, "route_m": 545.1, "coverage": 0.9919, "cpu_s": 114.1, "wall_s": 135.7}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "231247015414126280089841728362366107293", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 359.5, "t_fly": 11.8, "t_home": 341.7, "route_m": 532.3, "coverage": 0.995, "cpu_s": 117.9, "wall_s": 143.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "227528440643121163200758398044262813317", "night": false, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 366.7, "t_fly": 11.8, "t_home": 342.5, "route_m": 541.9, "coverage": 0.9975, "cpu_s": 119.8, "wall_s": 137.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "75109516800793771566383314461143647086", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 368.0, "t_fly": 11.8, "t_home": 341.5, "route_m": 545.6, "coverage": 0.9913, "cpu_s": 104.8, "wall_s": 121.8}
+{"seed": "67845640835383308180100142324911672436", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 365.0, "t_fly": 11.8, "t_home": 343.1, "route_m": 540.5, "coverage": 0.9879, "cpu_s": 117.6, "wall_s": 143.1}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "56566469402472018632044525820733318544", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.9, "t_fly": 11.8, "t_home": 344.0, "route_m": 531.5, "coverage": 0.9969, "cpu_s": 107.1, "wall_s": 132.5}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "49422121188260260121024942764904710722", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 361.6, "t_fly": 11.8, "t_home": 343.1, "route_m": 534.3, "coverage": 0.9925, "cpu_s": 118.0, "wall_s": 140.2}
+{"seed": "86133941797741293886978843428917274099", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 362.5, "t_fly": 11.8, "t_home": 343.5, "route_m": 532.3, "coverage": 0.9885, "cpu_s": 113.8, "wall_s": 133.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "217869420216516816780033112527752320328", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.7, "t_fly": 11.8, "t_home": 340.5, "route_m": 545.9, "coverage": 0.9844, "cpu_s": 126.6, "wall_s": 146.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "154811009529178747318137471176994317827", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 367.3, "t_fly": 11.8, "t_home": 341.5, "route_m": 545.3, "coverage": 0.982, "cpu_s": 132.3, "wall_s": 154.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "4980642914771446360306251208530951357", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 364.4, "t_fly": 11.8, "t_home": 338.5, "route_m": 545.5, "coverage": 0.9773, "cpu_s": 121.5, "wall_s": 146.6}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "31434201882035181354434084090170024307", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 368.1, "t_fly": 11.8, "t_home": 342.5, "route_m": 543.6, "coverage": 0.9922, "cpu_s": 107.9, "wall_s": 123.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "264793190271987374122546168255309463168", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 365.5, "t_fly": 11.8, "t_home": 340.1, "route_m": 545.0, "coverage": 0.9941, "cpu_s": 100.0, "wall_s": 115.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "90410899765831630212205065877048386970", "night": false, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 358.4, "t_fly": 11.8, "t_home": 340.6, "route_m": 534.4, "coverage": 0.9919, "cpu_s": 111.6, "wall_s": 130.3}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "227796160345613562989279361831983637431", "night": true, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 361.9, "t_fly": 11.8, "t_home": 337.2, "route_m": 543.9, "coverage": 0.9882, "cpu_s": 114.1, "wall_s": 131.5}
+{"seed": "191588232086587380353275484402198896583", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 362.2, "t_fly": 11.8, "t_home": 344.2, "route_m": 532.5, "coverage": 0.9947, "cpu_s": 126.2, "wall_s": 150.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "91058811747657866882497881293285530631", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 367.2, "t_fly": 11.8, "t_home": 340.8, "route_m": 544.8, "coverage": 0.9935, "cpu_s": 111.3, "wall_s": 130.4}
+{"seed": "141696032199882398960094453087939581954", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.0, "t_fly": 11.8, "t_home": 342.4, "route_m": 535.0, "coverage": 0.9925, "cpu_s": 102.6, "wall_s": 122.6}
+{"seed": "92250072761186869153262944138087721264", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 362.8, "t_fly": 11.8, "t_home": 338.7, "route_m": 543.3, "coverage": 0.9956, "cpu_s": 145.0, "wall_s": 169.1}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "300491743238336128501049261302963016390", "night": false, "wind": "none", "threats": 4, "end": "landed", "landed": true, "t_end": 361.1, "t_fly": 11.8, "t_home": 336.9, "route_m": 544.0, "coverage": 0.9872, "cpu_s": 149.3, "wall_s": 175.9}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "322404653451526489588728793324710265538", "night": false, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 360.4, "t_fly": 11.8, "t_home": 342.0, "route_m": 535.5, "coverage": 0.9925, "cpu_s": 99.2, "wall_s": 111.9}
+{"seed": "335893704105377248157125986527919109051", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 366.4, "t_fly": 11.8, "t_home": 340.4, "route_m": 545.1, "coverage": 0.9935, "cpu_s": 107.1, "wall_s": 123.3}
+{"seed": "165882171384166309797607758266010957347", "night": false, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 357.5, "t_fly": 11.8, "t_home": 340.6, "route_m": 533.3, "coverage": 0.9903, "cpu_s": 115.4, "wall_s": 141.1}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "54658926130456153799975795552327061270", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 365.3, "t_fly": 11.8, "t_home": 341.2, "route_m": 542.1, "coverage": 0.9845, "cpu_s": 112.3, "wall_s": 132.1}
+{"seed": "264276398027136149757409287956116327934", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 365.4, "t_fly": 11.8, "t_home": 339.5, "route_m": 544.4, "coverage": 0.9919, "cpu_s": 115.1, "wall_s": 136.5}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "336217465909779925912931037651732311187", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 364.8, "t_fly": 11.8, "t_home": 345.4, "route_m": 530.3, "coverage": 0.996, "cpu_s": 112.1, "wall_s": 134.3}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "164727327500894004940144486552034373109", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 364.9, "t_fly": 11.8, "t_home": 339.5, "route_m": 545.6, "coverage": 0.9919, "cpu_s": 112.0, "wall_s": 133.9}
+{"seed": "79397674178828396968262529216601875510", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 365.2, "t_fly": 11.8, "t_home": 339.2, "route_m": 545.1, "coverage": 0.9928, "cpu_s": 124.7, "wall_s": 147.8}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "90658213594400793161815619701832170157", "night": true, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 364.0, "t_fly": 11.8, "t_home": 341.6, "route_m": 543.6, "coverage": 0.9978, "cpu_s": 102.8, "wall_s": 121.8}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "326133237489664992576556583297458549684", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 365.8, "t_fly": 11.8, "t_home": 339.3, "route_m": 546.1, "coverage": 0.9832, "cpu_s": 124.3, "wall_s": 141.4}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "125732387484962600313984582034553219774", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 366.2, "t_fly": 11.8, "t_home": 339.9, "route_m": 545.5, "coverage": 0.9816, "cpu_s": 202.3, "wall_s": 241.1}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "195358220093392937223414649947098923962", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 367.3, "t_fly": 11.8, "t_home": 340.5, "route_m": 545.2, "coverage": 0.9826, "cpu_s": 128.7, "wall_s": 156.2}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "144628179539346567586394552611296787305", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 363.9, "t_fly": 11.8, "t_home": 342.9, "route_m": 538.2, "coverage": 0.9963, "cpu_s": 131.7, "wall_s": 153.6}
+{"seed": "85794697576844810901517075777974101763", "night": false, "wind": "none", "threats": 3, "end": "landed", "landed": true, "t_end": 364.1, "t_fly": 11.8, "t_home": 338.2, "route_m": 543.1, "coverage": 0.9834, "cpu_s": 123.1, "wall_s": 144.2}
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "172871089920248210544648510983153230858", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 361.7, "t_fly": 11.8, "t_home": 337.5, "route_m": 542.0, "coverage": 0.9885, "cpu_s": 124.5, "wall_s": 149.8}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "105102590769542884599510526086125906316", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 360.9, "t_fly": 11.8, "t_home": 342.2, "route_m": 532.7, "coverage": 0.9894, "cpu_s": 108.0, "wall_s": 128.0}
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "97783488357875861951807468976233884678", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 362.3, "t_fly": 11.8, "t_home": 343.7, "route_m": 529.5, "coverage": 0.9922, "cpu_s": 105.2, "wall_s": 119.3}
+{"seed": "250995855862832885873750012663697208957", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 367.9, "t_fly": 11.8, "t_home": 341.9, "route_m": 545.9, "coverage": 0.9903, "cpu_s": 108.5, "wall_s": 124.4}
+{"seed": "63836665312235374337150720121700210783", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.3, "t_fly": 11.8, "t_home": 337.9, "route_m": 542.3, "coverage": 0.9938, "cpu_s": 104.0, "wall_s": 124.1}
+{"seed": "59264640671112449964416909022865933943", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 362.7, "t_fly": 11.8, "t_home": 345.4, "route_m": 533.4, "coverage": 0.9938, "cpu_s": 98.9, "wall_s": 114.7}
+{"seed": "132922192887976124049546992363009964694", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 360.7, "t_fly": 11.8, "t_home": 342.0, "route_m": 533.9, "coverage": 0.99, "cpu_s": 129.6, "wall_s": 144.2}
+{"seed": "40471968140340328570373502745377117679", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 358.6, "t_fly": 11.8, "t_home": 341.2, "route_m": 531.7, "coverage": 0.9907, "cpu_s": 102.3, "wall_s": 114.7}
+{"seed": "28271962803695870239258758234756546945", "night": false, "wind": "strong", "threats": 3, "end": "landed", "landed": true, "t_end": 360.7, "t_fly": 11.8, "t_home": 342.5, "route_m": 535.0, "coverage": 0.9894, "cpu_s": 130.6, "wall_s": 156.5}
+{"seed": "103024518783241752363746359078100165797", "night": true, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 367.5, "t_fly": 11.8, "t_home": 341.2, "route_m": 544.6, "coverage": 0.9848, "cpu_s": 144.7, "wall_s": 157.4}
+{"seed": "206042871247835707269404512351349989629", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 358.7, "t_fly": 11.8, "t_home": 341.1, "route_m": 534.0, "coverage": 0.9904, "cpu_s": 121.0, "wall_s": 138.5}
+{"seed": "242594400779561619034667071103653326313", "night": true, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 360.5, "t_fly": 11.8, "t_home": 342.8, "route_m": 530.1, "coverage": 0.9941, "cpu_s": 114.7, "wall_s": 137.6}
+{"seed": "334812431808703135625684655095872419526", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 360.4, "t_fly": 11.8, "t_home": 342.2, "route_m": 534.4, "coverage": 0.995, "cpu_s": 103.3, "wall_s": 117.2}
+{"seed": "110135407868633975311894110347953678250", "night": false, "wind": "none", "threats": 1, "end": "landed", "landed": true, "t_end": 362.1, "t_fly": 11.8, "t_home": 337.6, "route_m": 544.3, "coverage": 0.9881, "cpu_s": 98.3, "wall_s": 104.9}
+{"seed": "208085931454075529931299262242001261950", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 359.5, "t_fly": 11.8, "t_home": 336.0, "route_m": 543.8, "coverage": 0.9925, "cpu_s": 105.6, "wall_s": 120.5}
+{"seed": "67630969554907777820434633410226989426", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 366.5, "t_fly": 11.8, "t_home": 344.9, "route_m": 538.7, "coverage": 0.9922, "cpu_s": 124.1, "wall_s": 152.8}
+{"seed": "111014165999890082548551465750624495912", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 366.0, "t_fly": 11.8, "t_home": 339.9, "route_m": 545.9, "coverage": 0.9813, "cpu_s": 109.3, "wall_s": 121.3}
+{"seed": "84083540468166579471254722715046902129", "night": false, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 364.0, "t_fly": 11.8, "t_home": 340.8, "route_m": 542.3, "coverage": 0.986, "cpu_s": 118.3, "wall_s": 135.8}
+{"seed": "199834030717817744305758820278991315696", "night": false, "wind": "none", "threats": 2, "end": "landed", "landed": true, "t_end": 363.9, "t_fly": 11.8, "t_home": 338.2, "route_m": 545.3, "coverage": 0.9872, "cpu_s": 129.6, "wall_s": 153.8}
+{"seed": "42306330333299282799731177051751120611", "night": false, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 363.7, "t_fly": 11.8, "t_home": 343.9, "route_m": 537.7, "coverage": 0.995, "cpu_s": 129.5, "wall_s": 154.9}
+{"seed": "252993292139854621269235521208077729052", "night": true, "wind": "light", "threats": 2, "end": "landed", "landed": true, "t_end": 360.4, "t_fly": 11.8, "t_home": 341.7, "route_m": 533.9, "coverage": 0.9866, "cpu_s": 131.7, "wall_s": 155.6}
+{"seed": "276602128570722611258359335937650591272", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 361.9, "t_fly": 11.8, "t_home": 344.2, "route_m": 531.5, "coverage": 0.996, "cpu_s": 112.3, "wall_s": 134.1}
+{"seed": "83949405702307312196097798661689048983", "night": false, "wind": "strong", "threats": 2, "end": "landed", "landed": true, "t_end": 358.1, "t_fly": 11.8, "t_home": 335.1, "route_m": 542.5, "coverage": 0.9897, "cpu_s": 122.3, "wall_s": 137.1}
+{"seed": "114453019788548024342844791086709669150", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 368.3, "t_fly": 11.8, "t_home": 341.9, "route_m": 542.7, "coverage": 0.99, "cpu_s": 114.9, "wall_s": 133.0}
+{"seed": "26553300884504494536402662865366241686", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 362.6, "t_fly": 11.8, "t_home": 344.6, "route_m": 532.4, "coverage": 0.9941, "cpu_s": 134.3, "wall_s": 152.1}
+{"seed": "306193790359183121998964269458264426708", "night": false, "wind": "light", "threats": 4, "end": "landed", "landed": true, "t_end": 362.6, "t_fly": 11.8, "t_home": 337.8, "route_m": 543.5, "coverage": 0.9866, "cpu_s": 123.2, "wall_s": 129.2}
+{"seed": "256221767687835698031097976685313838238", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 362.7, "t_fly": 11.8, "t_home": 342.9, "route_m": 532.8, "coverage": 0.9885, "cpu_s": 96.4, "wall_s": 100.1}
+{"seed": "74457380729738149656769141979479704313", "night": true, "wind": "light", "threats": 5, "end": "landed", "landed": true, "t_end": 362.7, "t_fly": 11.8, "t_home": 344.0, "route_m": 531.7, "coverage": 0.9944, "cpu_s": 145.8, "wall_s": 174.7}
+{"seed": "316090036128059519911500070013987836619", "night": false, "wind": "strong", "threats": 1, "end": "landed", "landed": true, "t_end": 364.1, "t_fly": 11.8, "t_home": 344.0, "route_m": 539.4, "coverage": 0.9903, "cpu_s": 103.4, "wall_s": 115.2}
+{"seed": "174867033599018790585184637848589465853", "night": true, "wind": "light", "threats": 4, "end": "landed", "landed": true, "t_end": 366.5, "t_fly": 11.8, "t_home": 344.6, "route_m": 536.6, "coverage": 0.9956, "cpu_s": 127.7, "wall_s": 147.6}
+{"seed": "255911246595185770410666317589929382108", "night": false, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 363.4, "t_fly": 11.8, "t_home": 343.5, "route_m": 535.7, "coverage": 0.9913, "cpu_s": 107.0, "wall_s": 126.0}
+{"seed": "44223790542662866088248769191542949000", "night": true, "wind": "light", "threats": 1, "end": "landed", "landed": true, "t_end": 368.2, "t_fly": 11.8, "t_home": 342.4, "route_m": 545.5, "coverage": 0.9928, "cpu_s": 113.7, "wall_s": 134.7}
+done

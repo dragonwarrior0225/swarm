@@ -1,0 +1,1 @@
+{"seed": 156185773327917930810109357117313350463, "night": true, "threats": 2, "missed": 0, "fa": 0, "verdicts": ["valid", "valid"], "truth_of_man": {"0": 0, "1": 1}, "thieves": {"0": {"seen": 8, "none": 2, "free": 2, "own": 4, "other": 0, "hop_to": [], "reported": true}, "1": {"seen": 22, "none": 4, "free": 2, "own": 16, "other": 0, "hop_to": [], "reported": true}}}

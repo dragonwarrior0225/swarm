@@ -1,0 +1,2 @@
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "192823870098696947022844484723156115325", "night": true, "decisions": 3677, "speed_factor": 1.0, "act_ms_p50": 0.7, "act_ms_p99": 182.0, "act_ms_max": 206.9, "window_ms_max": 212.4, "strikes": 0, "hard_caps": 0, "fails_seed": false, "strike_steps": [], "threats": 3, "sim_s": 367.7}

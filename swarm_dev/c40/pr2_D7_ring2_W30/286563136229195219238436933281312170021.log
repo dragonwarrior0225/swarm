@@ -1,0 +1,2 @@
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "286563136229195219238436933281312170021", "night": false, "wind": "light", "threats": 3, "end": "landed", "landed": true, "t_end": 230.4, "t_fly": 11.8, "t_home": 216.3, "route_m": 930.6, "coverage": 0.9604, "cpu_s": 81.5, "wall_s": 108.2}

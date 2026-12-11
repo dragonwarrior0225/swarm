@@ -1,0 +1,18 @@
+pybullet build time: Nov 22 2026 16:11:21
+t  173.6 IN  arrival                   hears 0 d  47.4 h 34.1 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  174.6 IN  arrival                   hears 0 d  46.3 h 34.2 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  175.6 IN  arrival                   hears 0 d  45.6 h 34.3 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  176.6 IN  arrival                   hears 0 d  46.0 h 34.6 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  177.6 IN  arrival                   hears 0 d  46.4 h 34.8 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  178.6 IN  arrival                   hears 0 d  46.6 h 34.9 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  179.6 IN  arrival                   hears 0 d  46.4 h 34.9 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  180.6 IN  arrival                   hears 0 d  44.9 h 34.6 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  181.6 IN  reaction: run  run        hears 1 d  43.1 h 34.4 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  182.6 IN  reaction: run  run        hears 1 d  40.0 h 34.2 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  183.6 IN  reaction: run  run        hears 1 d  42.3 h 34.1 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  184.6 IN  reaction: run  run        hears 0 d  46.1 h 34.1 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  185.6 IN  reaction: run  run        hears 0 d  49.7 h 34.0 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  186.6 out reaction: run  run        hears 0 d  52.3 h 34.0 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  187.6 out reaction: run  run        hears 0 d  53.1 h 34.2 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+t  188.6 out reaction: run  run        hears 0 d  53.0 h 34.6 feed colour hpx None | zl 71 wait False lg False home False | tracks []
+{'valid': 2, 'missed': 1, 'false_alarms': 0, 'end': 'landed'}

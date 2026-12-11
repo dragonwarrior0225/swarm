@@ -1,0 +1,2 @@
+pybullet build time: Nov 22 2026 16:11:21
+{"samples": 5716, "p50_ms": 183.9, "p90_ms": 228.0, "owner_p90_ms": 260.8, "speed_factor": 0.874}

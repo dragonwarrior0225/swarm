@@ -1,0 +1,4 @@
+owner=workspace-86 [118f62] (conversation 4f0303d0 resumed again 2026-12-09 01:04 UTC; earlier processes 416586, 4023760)
+taken=2026-12-07 15:11:19 UTC
+previous=workspace-38 (process 3937644) - process gone and not listed by ListAgents at 15:11 UTC
+rule=only the owner runs actions after stage 1 (cmp_k223.py read-out, stage 2 launch, timing check, zip swap, k228 flights) and logs each one to c40/k223_actions.log; any other session only reads that log and reports. If the owner session is no longer listed by ListAgents, another session may remove this lock and take over.

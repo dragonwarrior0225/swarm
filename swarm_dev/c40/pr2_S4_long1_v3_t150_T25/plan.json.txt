@@ -1,0 +1,1 @@
+{"height": 17, "feeds": "T", "tilt": -25, "weave": 30, "weave_s": 4, "route": "seq", "parts": [{"kind": "lanes", "heading": "long", "spacing": 39}], "speed": 3, "takeoff_s": 150}

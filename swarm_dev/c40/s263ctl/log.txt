@@ -1,0 +1,6 @@
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "35350194550610065348007121413608611758", "night": false, "threats": 1, "valid": 1, "fa": 0, "missed": 0, "score": 1.0, "verdicts": ["valid"], "end": "landed", "coverage": 1.0, "max_h": 20.51, "act_ms_p99": 171.1, "act_ms_max": 467.8, "mode": "legacy"}
+{"seed": "155584636352355901077890978086877618470", "night": false, "threats": 1, "valid": 0, "fa": 0, "missed": 1, "score": 0.3, "verdicts": [], "end": "landed", "coverage": 1.0, "max_h": 20.5, "act_ms_p99": 173.7, "act_ms_max": 372.6, "mode": "legacy"}
+{"seed": "113045429783812324472879579226268080863", "night": false, "threats": 1, "valid": 0, "fa": 0, "missed": 1, "score": 0.3, "verdicts": [], "end": "landed", "coverage": 1.0, "max_h": 20.73, "act_ms_p99": 153.6, "act_ms_max": 347.0, "mode": "legacy"}

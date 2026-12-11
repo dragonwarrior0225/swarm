@@ -1,0 +1,2 @@
+pybullet build time: Nov 22 2026 16:11:21
+{"seed": "309159136937431619742727242651026379845", "night": true, "threats": 4, "valid": 3, "fa": 0, "missed": 1, "score": 0.8233, "verdicts": ["valid", "valid", "valid"], "end": "landed", "coverage": 0.9916, "max_h": 20.53, "act_ms_p99": 615.7, "act_ms_max": 797.9, "mode": "night"}

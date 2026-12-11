@@ -1,0 +1,12 @@
+pybullet build time: Nov 22 2026 16:11:21
+t   89.0 IN  getting in                hears 1 d  27.3 h 52.3 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   90.0 IN  getting in                hears 1 d  26.8 h 51.9 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   91.0 IN  getting in                hears 1 d  26.7 h 51.2 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   92.0 IN  reaction: run  run        hears 1 d  27.5 h 50.6 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   93.0 IN  reaction: run  run        hears 1 d  29.2 h 49.9 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   94.0 IN  reaction: run  run        hears 1 d  31.8 h 49.3 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   95.0 out reaction: run  run        hears 1 d  37.9 h 48.7 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   96.0 out reaction: run  run        hears 1 d  44.5 h 48.1 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   97.0 out reaction: run  run        hears 0 d  52.3 h 47.5 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+t   98.0 out reaction: run  run        hears 0 d  59.7 h 46.7 feed colour hpx None | zl 76 wait False lg False home False | tracks []
+{'valid': 1, 'missed': 1, 'false_alarms': 0, 'end': 'landed'}
